@@ -1,5 +1,82 @@
 [
   {
+    "id": "dzlidi1wVkFpYVcxUkNoVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1ZXV0VoS1YwbDRiVkJ1ZFRNdE1HZDBNakZ0Ym1KeE1FdHVjM1JOVWxocVRuaFNWa1JKZG1KTk1IUlRabGt0ZEVkVVVGQllkelJVUjBjM1pVZGtkVGxHUm1wSlRUZEJWR1pUU25SSllreGljRmt6VG05RGVYZHhRVFU0ZURGVlN6bDNjVUZtV1c5bVVFbEJkemt4VTBVek0wcFBZbTFLV0VKZlRsQlpjRUZyZWw5RWF6RVNGM2RUYjB4aFgzRnhSVkJJYWpWT2IxQjFaRWh4TUZFMEdpSkJTRTR3UlRkRk1VaFFZMU5vTlhObmFYQmFTa3BHYjBJNFNXNXRURE5IWWtOUjoyYTBmZTE3YQ",
+    "fingerprint": "senior product manager retention 5m to 50m users|jerry ai|lyaffg",
+    "title": "Senior Product Manager, Retention (5M to 50M users)",
+    "company": "Jerry.ai",
+    "location": "Boston, Massachusetts",
+    "locations": [
+      "Boston, Massachusetts"
+    ],
+    "remote": false,
+    "posted": "2026-11-27T20:00:00.000Z",
+    "salaryMin": 160000,
+    "salaryMax": 210000,
+    "url": "https://www.indeed.com/viewjob?jk=31b9edc9628e8f73",
+    "source": "Indeed",
+    "score": 38,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (marketplace, supply)",
+      "AI signal (AI, ML, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~16%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-11-28T19:26:21.850Z"
+  },
+  {
+    "id": "ZVNtczlSRWFDaXhOa2Q1eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXBNVVY5aFNWUlliWFpPYzI1dlNWRkdkbkY0TTBKeWJTMXdYekZvYlhOVVJVSldSSGhqVjJvMVQwRjBlbFpJYUZFeFMya3hUbDh3VTBwVFJteGZTMkZSYWsxMVdrbFphbE5sTWtKSVJVaElUVGR6U2xOQ1gycEdMUzA1Y2xJM2NHZHpUMXByUVZwV04zWlVXbkpmZUVWbWRWZGlkM1Z6WkZwcmMzaEJWVGxVU1ZOS1NGVVNGM1o1YjB4aFgyWktTWEpsZWpWT2IxQjZPR0psYlZGakdpSkJTRTR3UlRkR1ZreHBkelZDYkVORGNtdzJNWE4zUTFwNmFteGlWR3B0TTBWMzo3YjUzODcyZQ",
+    "fingerprint": "senior product manager control plane platform|good remote jobs|53zsob",
+    "title": "Senior Product Manager, Control Plane - Platform",
+    "company": "Good Remote Jobs",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": false,
+    "posted": "2026-11-28T01:00:00.000Z",
+    "salaryMin": 133000,
+    "salaryMax": 211000,
+    "url": "https://www.indeed.com/viewjob?jk=2a012387566ef62d",
+    "source": "Indeed",
+    "score": 31,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, ML, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~13%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-11-28T19:26:21.848Z"
+  },
+  {
+    "id": "dnB2TVh3VWNHN2tYZE54aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGwzTFhGRFQwdG1RbTVEUkRGQ1pEWTNZVmxJVkdOS1pWOU9TbFIzY1RCRk1VaHpOV2h2V0RkbFRGSnNiVTlVWVd0cU5FSk9VRzFSWlhKRUxUTnhkMnMyWlVwd1lqSTFabDlrZDI5QmFIcEhjREF5VkV4c1RuWlFXRmRHUlV4cldHeEJSek5uWVVSUFIwTnZSWFpTUW1JNFUxcEZiR0l0YzBZMmJXUktOMDh4VDBOM1FqTVNGM1o1YjB4aFgyWktTWEpsZWpWT2IxQjZPR0psYlZGakdpSkJTRTR3UlRkSFpuUXpaeTFaVnpGMVEwVk5SV2RDWDBWclNGTlRiRXROZEhWbjo5Mjc4MDNjYQ",
+    "fingerprint": "healthcare interoperability product manager|actionet|ryzm1g",
+    "title": "Healthcare Interoperability Product Manager",
+    "company": "ActioNet",
+    "location": "Vienna, Virginia",
+    "locations": [
+      "Vienna, Virginia"
+    ],
+    "remote": false,
+    "posted": "2026-11-28T00:00:00.000Z",
+    "salaryMin": 148000,
+    "salaryMax": 189000,
+    "url": "https://www.indeed.com/viewjob?jk=d45ab5bdb5ccd5da",
+    "source": "Indeed",
+    "score": 23,
+    "reasons": [
+      "Positioning fit (platform, vendor)",
+      "AI signal (AI, LLM)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~21%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-11-28T19:26:21.847Z"
+  },
+  {
     "id": "RkVwMUhSM0kwOUJuU1RKLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTkyYlVwU2NEbDBSaTB6V2xOWlJsWkNaMFozUjFSdFQxTlVhbXQzZEU5VFRrdFlUMDkzYVhNdGQycGFla2x3WkRoeVpYaFNZMnhvWDNreVJIZHVaRE5NWm1SWGNtRXhTa3RTZVRCTGJqVnZNMU5JZGxvMGNWTnJYek5hWWtaRlZWaFRYemxRWVdwTmJWcEpjV1pRYldOWGJXTm9NazVUY1hWeFNYcEdOSGw2WDNKclVYZ1NGekJQWjBwaE5XSnFUbkZZWmpRdFJWQnNiekl0Y1ZFMEdpSkJTRTR3UlRkRmJsTjJNMjUyUzJaSE0xZENOV2h0YTNwemFYaFdlRVJDWnpWMzo2NTZlOTFkYg",
     "fingerprint": "sr product manager quantitative growth remote chicago|jobgether|56q5e8",
     "title": "Sr Product Manager - Quantitative Growth Remote (Chicago)",
@@ -4864,78 +4941,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-10-17T14:47:13.379Z"
-  },
-  {
-    "id": "T1lHdHR2cHRoY3NOVEI4REFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBURk5qUkhNNFNFSnlNa0p2VWpscGJXMUdRM2x1VDB4SFkzRjNkR2hQVlRGck56SnRXakZVTlc1MkxYUkhXV1UxT1hscmNWaFVNekpVVWt4bWVUTkxaV2RpZUVoV1ExQkNlREZYTTNkTFMwUXhXVTlVWXpOcFFVaDJOUzFGTjNCalZHVmxORmxVZWtoTE1DMW9UMXBZU0Y5Qk1scEZWREV3TUdkSmRUSmFZVVZaVFc5amVtVVNGMWh2Y2xSaGMycDVSaTB0YURWT2IxQm9aSEpLZDBGbkdpSkJSSE55T1daUlNGRkxMWFJvVm1sUWJsOXVkeTE2TWpOT01XOXJObmswUmpoUg",
-    "fingerprint": "group product manager cloud dedicated|google|-vsftyo",
-    "title": "Group Product Manager, Cloud Dedicated",
-    "company": "Google",
-    "location": "Reston, Virginia",
-    "locations": [
-      "Reston, Virginia"
-    ],
-    "remote": false,
-    "posted": "2026-10-16T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/group-product-manager-cloud-dedicated-at-google-4479360785",
-    "source": "LinkedIn",
-    "score": 91,
-    "reasons": [
-      "Target company (Google)",
-      "Senior/Group title",
-      "Positioning fit (platform, operations, SaaS)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~14%"
-    ],
-    "fetchedAt": "2026-10-17T14:47:13.377Z"
-  },
-  {
-    "id": "RUFnY3o2MlJ1amZOTVdObEFBQUFBQT09OkVzc0JDb3dCUVVwcFZEUjBTamRYVjFWdE5tUlNVMGhwYkVSZk1WVnNYMFI2V2xSRVZUSnhXWEpyT0MwdE9VeExUWE5RT0RoTmEwUnpaME5sZDBVeVdUUlFVM1JCUlhkbGJHVnNZa0oyVTFsMlluaFJlVEUwVWswd2VXZGtWMm95WkMxSVVsOWZSeTB6WTBWUWFGOUZNa1F6Um5kVmJqSktaMjFWTTJkMlYxTlBZemhGWlZGME4xbERWa2xtVGxGUmMwUVNGbkJyYWxOaGRIQm1kMkl0ZFRSUkxYazFiM3BLUWxFYUlrRkVjM0k1WmxGdk9ITmZlVTh0U0VkTFVqRmhUWGxMVEZKTFRqSkpOak5oUkdj",
-    "fingerprint": "agile team product manager payments|u s bank|-oihbxv",
-    "title": "Agile Team Product Manager - Payments",
-    "company": "U.S. Bank",
-    "location": "Hopkins, Minnesota",
-    "locations": [
-      "Hopkins, Minnesota"
-    ],
-    "remote": false,
-    "posted": "2026-10-16T01:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/agile-team-product-manager-payments-at-u-s-bank-4480191972",
-    "source": "LinkedIn",
-    "score": 7,
-    "reasons": [
-      "AI signal (AI, ML, RAG)",
-      "Resume fit ~20%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-16T15:54:16.352Z"
-  },
-  {
-    "id": "X1lwMUMycXVqRVNheTBlUUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTbTFaYlRWdFVGQjVWVmx4TUZJMlgycGhUWGRDYTFkVFlYRlBWbmg1TFhwS1QzaGpOV0pNWDFKSWRHdE1aaTFpV0hONmVEbDBkRFY2YldwdlJFY3RjMGhVWTJaU1N6WnhiVk5ZUlV4TlpHSnBlWHBsYzBwdFVrOUtNM0YyVkRsWGMyWmhjV3hVU2xKUVlVVm5UbDl2YmpobmRsUnRNazlrYkRndFFVWkRSM0l5TkRZdGQwZ1NGMjVWYWxOaGNtSXdUbU5ZUnpRdFJWQXRaRzVzZFVGM0dpSkJSSE55T1daU1VFdEVWVXhFTkVaQ1gzbzBTRTlNVEdKa05rTTJSVlZoVHpWMw",
-    "fingerprint": "sr product manager oil gas|zeitview|-4he6lb",
-    "title": "Sr. Product Manager (Oil & Gas)",
-    "company": "Zeitview",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-10-15T21:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-oil-gas-at-zeitview-4479175476",
-    "source": "LinkedIn",
-    "score": 77,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations, enterprise)",
-      "AI signal (AI, ML, RAG)",
-      "Resume fit ~22%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-16T15:54:16.351Z"
   }
 ]
