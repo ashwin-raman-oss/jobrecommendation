@@ -1,5 +1,30 @@
 [
   {
+    "id": "S2hpTERTN1Z6Y1p1LThjTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1JLZUU5b2RVVkhkRnBYU1RGMFNrMURhVzR4Y0ZnemFIbExNVXRaV0hwd05HWkxhVWxKVVY4NFVVTTJRa0ZpTTA1RVNYUnFVbVpIWVVSWlUxUkxOVnBhWWxCaU1GZzBSbkUyYTFFNFYwdGZjbVY2UkZVNU5VSndaVlJLTFhOR1JsaFBlbWN5Y21GR1YwZHJhbVJEWVRBNVMzVXhOSEZrYUdKb05IbGtNM0JGYjNKNGVEY1NGMmhaUlUxaE5TMWZRell6U0RRdFJWQnlTV3BNTFZGTkdpSkJTRTR3UlRkRlIyTldPRk16V0VFd1dVSnhPWHBzWVd4UlgxZFVOV1pvZEd0MzplMjFlNjk5MA",
+    "fingerprint": "senior product manager trust safety integrity and fraud|doordash|5py620",
+    "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
+    "company": "DoorDash",
+    "location": "New York, New York",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "posted": "2026-11-29T08:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-trust-safety-integrity-and-fraud-at-doordash-4266868558",
+    "source": "LinkedIn",
+    "score": 69,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (marketplace, platform, operations)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~20%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-11-29T19:49:30.645Z"
+  },
+  {
     "id": "dzlidi1wVkFpYVcxUkNoVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1ZXV0VoS1YwbDRiVkJ1ZFRNdE1HZDBNakZ0Ym1KeE1FdHVjM1JOVWxocVRuaFNWa1JKZG1KTk1IUlRabGt0ZEVkVVVGQllkelJVUjBjM1pVZGtkVGxHUm1wSlRUZEJWR1pUU25SSllreGljRmt6VG05RGVYZHhRVFU0ZURGVlN6bDNjVUZtV1c5bVVFbEJkemt4VTBVek0wcFBZbTFLV0VKZlRsQlpjRUZyZWw5RWF6RVNGM2RUYjB4aFgzRnhSVkJJYWpWT2IxQjFaRWh4TUZFMEdpSkJTRTR3UlRkRk1VaFFZMU5vTlhObmFYQmFTa3BHYjBJNFNXNXRURE5IWWtOUjoyYTBmZTE3YQ",
     "fingerprint": "senior product manager retention 5m to 50m users|jerry ai|lyaffg",
     "title": "Senior Product Manager, Retention (5M to 50M users)",
@@ -4914,30 +4939,6 @@
       "Positioning fit (platform, operations, network)",
       "AI signal (AI, agent)",
       "Resume fit ~30%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-17T14:47:13.379Z"
-  },
-  {
-    "id": "TVdoYTdxRXJFalJRYWxGOEFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTakl5VlhWVGIybHRUMnRpTVZWUVNHZGpSVzlRUnpOblIyMTNTMGs1YlZGVlJWZGxNMlEyZGt4MFlVNUhTMnRyZEZCSFpuaElhbE14YlZOa2VIazVVM294U1ZGcWNWZGlMVlJLVVZZdFUzVktjR1ZXUVhkVlNucGZRVEZDV1dGcVp6RTJjM2hxUW1NM1ZVdHJZMDFOVVVwSWEwWk9ZMlZNVDBGek9HaFRSMlJtZEVNMVlYQVNGMWh2Y2xSaGMycDVSaTB0YURWT2IxQm9aSEpLZDBGbkdpSkJSSE55T1daVFVXOU5WM2h6WDJ0emQzTlpkbFJTY1doS05XTkRRVlp0YTBOQg",
-    "fingerprint": "product manager e commerce|solomon page|2t9ntq",
-    "title": "Product Manager(e-commerce)",
-    "company": "Solomon Page",
-    "location": "Kissimmee, Florida",
-    "locations": [
-      "Kissimmee, Florida"
-    ],
-    "remote": false,
-    "posted": "2026-10-16T23:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-e-commerce-at-solomon-page-4477735487",
-    "source": "LinkedIn",
-    "score": 9,
-    "reasons": [
-      "Positioning fit (platform, operations)",
-      "AI signal (AI, ML)",
-      "Resume fit ~17%",
       "Outside target markets"
     ],
     "fetchedAt": "2026-10-17T14:47:13.379Z"
