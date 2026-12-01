@@ -1,5 +1,105 @@
 [
   {
+    "id": "bmJUQ29Qc1Jfek1aZGpDS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2xxWjJWdGJWRnFlVU10VmxaRFEwWlJOM1ZHYlhWT05IaGhTMUpGY1RCVFkzSkRTVUprZW5veGRUQTNNRTVCY1dVNWN6bEJjVWRsVWtKNmVreElSRmR2Y25Oa1dsOWFhVU5xVVd4R05XSXlSMjlwTm5SV1dHNXZWMEpTVEd4b1RrOU5kR0pJZW1NM1MwNVVVbFJYVVU1RU1rZE9RVGhITkdkclQydERNRFZqYVRKZldtOFNGMHA0YTA5aE5XMVNTVGRoZW5kamMxQXpaRzQwZVVFNEdpSkJTRTR3UlRkR2IwSm5aa1k0WTFwa1RIUnViM2c1TkV4cE1VTTJUVkZvVkZabjpkZDI5YjZkZg",
+    "fingerprint": "senior product manager workers ai|rolejob|w9pr5d",
+    "title": "Senior Product Manager, Workers AI",
+    "company": "Rolejob",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": false,
+    "posted": "2026-11-30T19:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-workers-ai-at-rolejob-4496216431",
+    "source": "LinkedIn",
+    "score": 30,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, network, enterprise)",
+      "AI signal (AI, agent, RAG)",
+      "Resume fit ~12%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-01T00:47:36.698Z"
+  },
+  {
+    "id": "NEVGQXpocE0zNTdxdkk0bUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbUl5WTFKWmNHRndOMDQ1VUdrMGFtOXZUamhFUVRGWGVHaG1SV0pSUkZoWVNUSXdlVGh4TFdSemRYVk5RV3RpZVd4d1RWUkhNM2M0ZEVkZlRHWktXbTlDYTFBM1NEVnlSRkJLTUhwMll6VlJUWHBpYW1SMFRVRlBSMHR4YlVSTU5WWjFSMkZKTTNGcWVrUnhNSFZaYmtsRGFXZEJOelpOZFRKdlozWlpRblZEWjFOMFZUWVNGMHA0YTA5aE5XMVNTVGRoZW5kamMxQXpaRzQwZVVFNEdpSkJTRTR3UlRkR1ZIZE9lRkJNTjFoYU1YbHpaMmRoWTFCaFlWRnhUazFTWWkxUjo4OTRmYjBkMQ",
+    "fingerprint": "lead product manager loyalty in payments|paypal|-t95wlu",
+    "title": "Lead Product Manager, Loyalty in Payments",
+    "company": "PayPal",
+    "location": "New York, New York",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "posted": "2026-11-30T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/lead-product-manager-loyalty-in-payments-at-paypal-4496548220",
+    "source": "LinkedIn",
+    "score": 46,
+    "reasons": [
+      "Positioning fit (platform, two-sided, network)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~17%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-01T00:47:36.697Z"
+  },
+  {
+    "id": "dFpUU2hxazZKdVZ6RXlUUEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1pUVDJJelRHVnFhMUZmY0hORFdHVmxTa05hTFZaUk1FRkJhblZCYlcxVVFVaGFkbVEyYUdod2VVaGpOWHBSWDAxc016aDRNRlZTUVdFeVNYZEVPSEZFZUdacVJVRTFORTlJYmt4RVUxRkVURnBaYzNGUExVcGlWVWx6U2pWWU1HOHhTbWhJVWpWTmNsbG1kRWwzZFd4dWVsRTRTV1JXYW1GVWNIUklaVkJRWVdkdVMxVVNGMHBvYTA5aE5IVTVSWEJwZG5GMGMxQjFOV1pwWjBGbkdpSkJTRTR3UlRkRk1EQkxVbEF3WlZKUkxWaEdkVjlvVERWU1EwcHBkWEZaY2tGUjozMmI1OWEzMQ",
+    "fingerprint": "senior technical product manager|alignment healthcare usa llc|q5pb3t",
+    "title": "Senior Technical Product Manager",
+    "company": "Alignment Healthcare USA, LLC",
+    "location": "Orange, California",
+    "locations": [
+      "Orange, California"
+    ],
+    "remote": false,
+    "posted": "2026-11-30T18:00:00.000Z",
+    "salaryMin": 130332,
+    "salaryMax": 195498,
+    "url": "https://www.indeed.com/viewjob?jk=fb05449aa72f88e9",
+    "source": "Indeed",
+    "score": 45,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, operations, vendor)",
+      "AI signal (AI, ML)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-01T00:47:36.696Z"
+  },
+  {
+    "id": "OU1Pb1RXUHZyalJJVWc1ZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1k0Vm5SQlpYY3hOekZVY1hNMkxXaEdhWE5IUkdoMVpXaHJXa0prZEZWWVRYZFlaVmxKUTNVd2JHcDRRVGt3Y3prMk5EQmtiRk5oZDJaM1pWRklhSGxaU2w5b2MzbEhhek5oUkhaQ00yMTBkVU5WTkdrMFYxRm9WbFIzVEZCTU1HSkdVMHN0TkcxTE1HZHZkelY0YVVaVVZrcGZlaTF0U1c1R1h6QmhTRU5hVUhKcVlWRVNGMHBDYTA5aE5ubGtUVjh0YW5GMGMxQjVkbUZrYVVFNEdpSkJTRTR3UlRkSE9XZExXa3hGTnpKS2NqTkhjR3R2VldReWJIQmthMDlHVUVkMzpkYzQxM2NkNg",
+    "fingerprint": "senior ai product manager product owner new york locals preferred|avi technologies inc|u5rklr",
+    "title": "Senior AI Product Manager/Product Owner - New York - Locals preferred",
+    "company": "Avi Technologies Inc.",
+    "location": "New York, New York",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "posted": "2026-11-30T18:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-ai-product-manager-product-owner-new-york-locals-preferred-at-avi-technologies-inc-4496506458",
+    "source": "LinkedIn",
+    "score": 56,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, agent)",
+      "Resume fit ~23%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-01T00:47:36.695Z"
+  },
+  {
     "id": "S2hpTERTN1Z6Y1p1LThjTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1JLZUU5b2RVVkhkRnBYU1RGMFNrMURhVzR4Y0ZnemFIbExNVXRaV0hwd05HWkxhVWxKVVY4NFVVTTJRa0ZpTTA1RVNYUnFVbVpIWVVSWlUxUkxOVnBhWWxCaU1GZzBSbkUyYTFFNFYwdGZjbVY2UkZVNU5VSndaVlJLTFhOR1JsaFBlbWN5Y21GR1YwZHJhbVJEWVRBNVMzVXhOSEZrYUdKb05IbGtNM0JGYjNKNGVEY1NGMmhaUlUxaE5TMWZRell6U0RRdFJWQnlTV3BNTFZGTkdpSkJTRTR3UlRkRlIyTldPRk16V0VFd1dVSnhPWHBzWVd4UlgxZFVOV1pvZEd0MzplMjFlNjk5MA",
     "fingerprint": "senior product manager trust safety integrity and fraud|doordash|5py620",
     "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
@@ -4845,102 +4945,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-10-21T16:25:14.166Z"
-  },
-  {
-    "id": "NHZicmFucFJuaGhVRG1PV0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTMkZoWm5GNWMzcElSamx2VWt0TGIxaFhWRVZ5UkRNNFpIcHJNakV4VFVkSUxYZDZjVVpIY1RCQlR6QlpOVGQ1T0VGRE9GOTZVM294YjFOZlRqbDNWbEp5U2xSWlVVZ3hWbUoyVFdWNU0wRnNUbWN4V214V0xTMHhObTUxYzI4elpYQnNjRVEwVVV4ME1VTlJjRkZMUWw5a2QzbzBVbkZXWVhSSE5XeFlRM2RTTUY5NU5GWVNGMDAxVEZoaGMzSlRSRzgyTlhKMVJWQnVUSG8yYzBGbkdpSkJSSE55T1daU2MyUnllbTVVTVRCbE4yczBSVTVOYkZWMFUwMUhkemhaUWkxQg",
-    "fingerprint": "sr cx product manager|workday|-n7bsjd",
-    "title": "Sr CX Product Manager",
-    "company": "Workday",
-    "location": "Frisco, Texas",
-    "locations": [
-      "Frisco, Texas"
-    ],
-    "remote": false,
-    "posted": "2026-10-19T19:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/sr-cx-product-manager-at-workday-4478614434",
-    "source": "LinkedIn",
-    "score": 13,
-    "reasons": [
-      "Positioning fit (platform, SaaS)",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-20T16:09:39.602Z"
-  },
-  {
-    "id": "d2hHaWRjZG44blpURUh3eEFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBUSGRKYTJkZlgzaFRVRkpqYVZoTVNHUkpZVE52YVcxU1pqTTFkMFpMU1hSc2QzcFdlWGRRZVhvNVdGSlVZemhYZHpabmFFaG9kRzAzVFc5SVptNDVaVUZMVDB4NVRYWlBSamxEY0RSQ1RscHJOa2RuVEZremJtY3hRakJJWnpsYVUxOXhZM0ZwTURVMVNtVTVYM0EwYlVWTk0wSTNWMmRVYXpST2NrVmpZWFJGZVY5TVp6a1NGMDAxVEZoaGMzSlRSRzgyTlhKMVJWQnVUSG8yYzBGbkdpSkJSSE55T1daUlZuQjVTVFJLV1daUlIybEZkMk5TWDB4d1VVSktURXhaUVZsMw",
-    "fingerprint": "product manager enterprise data|summit tech partners|-357tz0",
-    "title": "Product Manager, Enterprise Data",
-    "company": "Summit Tech Partners",
-    "location": "Easton, Pennsylvania",
-    "locations": [
-      "Easton, Pennsylvania"
-    ],
-    "remote": false,
-    "posted": "2026-10-19T20:00:00.000Z",
-    "salaryMin": 140000,
-    "salaryMax": 165000,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-enterprise-data-at-summit-tech-partners-4481256716",
-    "source": "LinkedIn",
-    "score": 14,
-    "reasons": [
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, LLM)",
-      "Resume fit ~26%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-20T16:09:39.600Z"
-  },
-  {
-    "id": "dE1SV1N0SFYzWFZwLXZkcUFBQUFBQT09OkVzc0JDb3dCUVVwcFZEUjBTMEpFTW05c2NIWnFRbE5KY0UwMmRXSlhlakZqZVdkSFN6UkhUMmd3Y1Y5TU4wVm9WVUpSVjJ0eVVqaFRaRkp5WWsxVVZXRlBUMTlUWXpOelNXRkpkRUpHU1VSSVUzaDRkRFZWZEdWa2NGWjBhMGR6UTFKMFJWaEZNM2gzVUdaNlJWOTVlSEJJTFd4ZldEVlFOa2h4ZW05YVdsQjJSbWxOYjNoMmRtaExSRmx5Vm1nek5ITVNGbHB2Y2xSaGMxaFVTa3RVV2pWT2IxQjFUWG8yUlVFYUlrRkVjM0k1WmxKbE5tbFZhV3QxVkdrNFptRkNSaTFqU0dOMmRsWmpPV0ZWWlVF",
-    "fingerprint": "sr software product manager|mmd services|qfd7ad",
-    "title": "Sr. Software Product Manager",
-    "company": "MMD Services",
-    "location": "Rosemont, Illinois",
-    "locations": [
-      "Rosemont, Illinois"
-    ],
-    "remote": false,
-    "posted": "2026-10-16T19:00:00.000Z",
-    "salaryMin": 130000,
-    "salaryMax": 160000,
-    "url": "https://www.linkedin.com/jobs/view/sr-software-product-manager-at-mmd-services-4479608799",
-    "source": "LinkedIn",
-    "score": 16,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (operations, vendor)",
-      "AI signal (AI)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-17T14:47:13.380Z"
-  },
-  {
-    "id": "S3UwUWtEeV9pNXVXSkdaS0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTbTVUZG5GUGFtaG1SMmcxT1ROWmNuUkJjSFpNT0VWYWJVRnBPRE56Y1cxNlFUbHVlVlpuUm5oa1luZHJlVWxQYWpCYWNEVXRTMDlTZEhoME4xSkpTMVp6YVd0TWNuSmtkRFZHU1RWSlUwcGhjakJ2Ym1sSUxYUnJZWEkwWkRkMVkwMUxYM2xIYjNsQlUzbFRha3hVTTIxMVJuTjZNbk5sUm1oQ1UxbEdhRWhxYjB0U2IxRVNGMWh2Y2xSaGMycDVSaTB0YURWT2IxQm9aSEpLZDBGbkdpSkJSSE55T1daVFVVWXhVamRaU1ZkUGFXaHRNVnBzYXpGcFYxWXlUSE0wWW1Kbg",
-    "fingerprint": "lead product manager salesforce platform p765|84 51|dsjqf0",
-    "title": "Lead Product Manager- Salesforce Platform (P765)",
-    "company": "84.51˚",
-    "location": "Cincinnati, Ohio",
-    "locations": [
-      "Cincinnati, Ohio"
-    ],
-    "remote": false,
-    "posted": "2026-10-16T17:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/lead-product-manager-salesforce-platform-p765-at-84-51%CB%9A-4480527291",
-    "source": "LinkedIn",
-    "score": 28,
-    "reasons": [
-      "Positioning fit (platform, operations, network)",
-      "AI signal (AI, agent)",
-      "Resume fit ~30%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-17T14:47:13.379Z"
   }
 ]
