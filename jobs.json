@@ -1,5 +1,78 @@
 [
   {
+    "id": "bGlua2VkaW46NDQ4ODYxOTgwMg",
+    "fingerprint": "sr product manager|global payments inc|xjovog",
+    "title": "Sr. Product Manager",
+    "company": "Global Payments Inc.",
+    "location": "Alpharetta, Georgia",
+    "locations": [
+      "Alpharetta, Georgia"
+    ],
+    "remote": false,
+    "posted": "2026-12-01T14:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-at-global-payments-inc-4488619802",
+    "source": "LinkedIn",
+    "score": 11,
+    "reasons": [
+      "Senior/Group title",
+      "AI signal (AI)",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-02T09:56:15.641Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ0MTg3NjgwMw",
+    "fingerprint": "senior product manager agentic ai platform|c3 ai|-79mgav",
+    "title": "Senior Product Manager, Agentic AI Platform",
+    "company": "C3 AI",
+    "location": "Redwood City, California",
+    "locations": [
+      "Redwood City, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-01T13:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-agentic-ai-platform-at-c3-ai-4441876803",
+    "source": "LinkedIn",
+    "score": 84,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, SaaS, enterprise)",
+      "AI signal (AI, ML, agent)",
+      "Resume fit ~29%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-02T09:56:15.640Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4OTQ4MTA3OQ",
+    "fingerprint": "sr product manager tech bess power generation solutions|amazon web services aws|k5c8x",
+    "title": "Sr Product Manager, Tech, BESS, Power Generation Solutions",
+    "company": "Amazon Web Services (AWS)",
+    "location": "Herndon, Virginia",
+    "locations": [
+      "Herndon, Virginia"
+    ],
+    "remote": false,
+    "posted": "2026-12-01T16:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-tech-bess-power-generation-solutions-at-amazon-web-services-aws-4489481079",
+    "source": "LinkedIn",
+    "score": 74,
+    "reasons": [
+      "Target company (Amazon)",
+      "Positioning fit (operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~21%"
+    ],
+    "fetchedAt": "2026-12-02T09:56:15.639Z"
+  },
+  {
     "id": "bmJUQ29Qc1Jfek1aZGpDS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2xxWjJWdGJWRnFlVU10VmxaRFEwWlJOM1ZHYlhWT05IaGhTMUpGY1RCVFkzSkRTVUprZW5veGRUQTNNRTVCY1dVNWN6bEJjVWRsVWtKNmVreElSRmR2Y25Oa1dsOWFhVU5xVVd4R05XSXlSMjlwTm5SV1dHNXZWMEpTVEd4b1RrOU5kR0pJZW1NM1MwNVVVbFJYVVU1RU1rZE9RVGhITkdkclQydERNRFZqYVRKZldtOFNGMHA0YTA5aE5XMVNTVGRoZW5kamMxQXpaRzQwZVVFNEdpSkJTRTR3UlRkR2IwSm5aa1k0WTFwa1RIUnViM2c1TkV4cE1VTTJUVkZvVkZabjpkZDI5YjZkZg",
     "fingerprint": "senior product manager workers ai|rolejob|w9pr5d",
     "title": "Senior Product Manager, Workers AI",
@@ -4873,77 +4946,5 @@
       "Remote"
     ],
     "fetchedAt": "2026-10-23T16:14:41.910Z"
-  },
-  {
-    "id": "ZTZVSUhObDdJSVpQOGk3MUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBUR2hJZEhWSFJrSjBhSGxXUzNWa1FXUkdjVUppWm1WTVdFVjNNWE5UUXpoaFIzUTNka3N4V1ZOcFozZEhNWGR1VDJoUldqVlNXVVZUU0VkeVZVdzFNVVF5ZW5kU2RpMVFMVUppU1cxbWRtOUdka1prYzE5SE1XWktSak5DUkdWalRYWm1TelJOT1ZGeldGb3lRV2xRU0ZOallYbHdVME5FUkd4TmFFTkxNWGhQTVZaYVpqZ1NGelp2Wm1KaGNEZElSRmxxT1RWUFZWQjJjMWhOYVVGM0dpSkJSSE55T1daU1FUZFpWMFpPY1dNd1VUTkNjbE5xYmw5TFYxTnpPVlZhYW1KUg",
-    "fingerprint": "product manager customer engagement solutions virtualization|hewlett packard enterprise|-crkbdm",
-    "title": "Product Manager, Customer Engagement & Solutions (Virtualization)",
-    "company": "Hewlett Packard Enterprise",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": false,
-    "posted": "2026-10-22T23:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-customer-engagement-solutions-virtualization-at-hewlett-packard-enterprise-4482781316",
-    "source": "LinkedIn",
-    "score": 14,
-    "reasons": [
-      "Positioning fit (vendor, network, enterprise)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~11%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-23T16:14:41.909Z"
-  },
-  {
-    "id": "N05RcVl0SXB4QXlJMjJZMkFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTV05vYW5rM01VSkNORFUxYURSNE9HbHBSMHRxVFZZd09ITnpjbEJIVlZGeGJuZHBYM0IxY2tSdlpUSnZURkF3T1hOU05USlZXRVZTU0ZGMU9FVnJiMGhNVHpWUlpIVk9SVFExWVRkTFdIUkhkbWRRWDBKRU5YbHpWRWxCU25jdFpGVkVVMlZFTmxCclNVdG9PVVF5TmtOd1RtbE1UREE0UkdzeVNtYzFORzVYY2tNMllYZ1NGMWgxWmxsaGIxOUxRbGxMTXpWUFZWQTRXVE5CYzBFd0dpSkJSSE55T1daU05tcE5VblV0YTJwek0wYzRZME5mWW1GR1gyNXlVbWhOUm5oUg",
-    "fingerprint": "telecom product manager contact center hybrid las vegas|alignment healthcare usa llc|ove0hu",
-    "title": "Telecom Product Manager – Contact Center (Hybrid - Las Vegas)",
-    "company": "Alignment Healthcare USA, LLC",
-    "location": "Las Vegas, Nevada",
-    "locations": [
-      "Las Vegas, Nevada"
-    ],
-    "remote": false,
-    "posted": "2026-10-20T20:00:00.000Z",
-    "salaryMin": 91651,
-    "salaryMax": 137477,
-    "url": "https://www.indeed.com/viewjob?jk=300e358bee5465e2",
-    "source": "Indeed",
-    "score": 21,
-    "reasons": [
-      "Positioning fit (platform, operations, vendor)",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~23%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-21T16:25:14.168Z"
-  },
-  {
-    "id": "ZVVvWGhybzJ6cGJnYU0zOUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTWHB6VUZCdE1uSkljRWR5ZWt4dVZWaEhiM2cwVVVKd1QwZFBWMlZqUkZvd1dscGFSRWRNV205WE5FcEhXVzVpZUZrMVZYTmFhamhWT1d0cFZHWjVjMjVtVmxGaU5tRjBUR2Q1WkRSaVUyeGxObkppU0Rsa1NESnFVVVZLUlZsbGJuSnlWbmt6VVRaTldVaENUVlpKVkd0UE0xWkdRMjFTTlRseFR6aHNUWEYyVGtWbGJWUVNGMWgxWmxsaGIxOUxRbGxMTXpWUFZWQTRXVE5CYzBFd0dpSkJSSE55T1daVVQxVlFTMTlyYnpCbWVESklibXBNWDBWUWIwVjNjR2xsY1ZOUg",
-    "fingerprint": "equity investment product manager|capital group|mtdpfy",
-    "title": "Equity Investment Product Manager",
-    "company": "Capital Group",
-    "location": "Los Angeles, California",
-    "locations": [
-      "Los Angeles, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-21T01:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/equity-investment-product-manager-at-capital-group-4480734905",
-    "source": "LinkedIn",
-    "score": 1,
-    "reasons": [
-      "Positioning fit (marketplace, operations)",
-      "AI signal (AI)",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-21T16:25:14.166Z"
   }
 ]
