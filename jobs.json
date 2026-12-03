@@ -1,5 +1,105 @@
 [
   {
+    "id": "TkV3YnhtRzJaaDlUa19fd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWxCVDNvdFFYaHpaVFJEUkZaVk1VeGFXRU10VFMxeU4zaFVWbGxaU1hObWNEZG5YMDk1VEV4aU1rSlBXRXB3VmtsT1VVTlZRVXRqVWxNek1FazBWbEZYYldoZmRYRkZSV2N6VFZkZmJtMHdiemhxTVRCS2JuTnBlbTFNTWtwTlRVWmxaa000Y1VsbFEwRlJORk53VWtrMVZHOUxVMlJaWjFScWVYQXROMHBEWVZCUWRXMFNGMDVJYjFKaExUWjJURTQyVjNKMVJWQTRURXhIYVVGakdpSkJTRTR3UlRkSWRIUm1TVEJpT0hKV1RHWkJVSEZTUkVOVGFrOVZPV1YzYWtkbjpiZDNmMjE0YQ",
+    "fingerprint": "product manager north america tecdatahub opticat mcp|tecalliance|rmd6yk",
+    "title": "Product Manager, North America TecDataHub & OptiCat MCP",
+    "company": "TecAlliance",
+    "location": "San Diego, California",
+    "locations": [
+      "San Diego, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-03T04:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-north-america-tecdatahub-opticat-mcp-at-tecalliance-4497102387",
+    "source": "LinkedIn",
+    "score": 29,
+    "reasons": [
+      "Positioning fit (platform, operations, SaaS)",
+      "AI signal (AI, LLM, ML)",
+      "Resume fit ~26%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-03T14:18:54.406Z"
+  },
+  {
+    "id": "Z0tNTlFvRlFab3A4ME5FbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV05XT0dGRWNGVm9kbU5oVFMxaWVtdFRiRjkyTUZnMlIwUlZVbU5oTUVsNFREWkxZM1Y2Tnpjd1dTMUhYekZOYWtOSWJXeFdhMGhyVFZOQ1YwaDNUREIyVFZaaVVUbG9RVkZ6VVdGTk56ZFhTM1pSV2s1YVdWQTNkbFYyT1dkWk5rZFRSbGM0UTI4MFltbG9kakpMVmpKVVIwRmpSMHBKZEhsU2RYWnlhV2xwZEhjM1dtUVNGMDR6YjFKaE5YWXhReTFITlhGMGMxQnJUQzFQTFVGRkdpSkJTRTR3UlRkR09VTmpXakpQTVZCME1GTkhlRVJCTnpOcFFYUlNSbXN5WVhabjozMDZkZDVkNQ",
+    "fingerprint": "sr manager product manager|charles schwab|5ruzbp",
+    "title": "Sr. Manager, Product Manager",
+    "company": "Charles Schwab",
+    "location": "Omaha, Nebraska",
+    "locations": [
+      "Omaha, Nebraska"
+    ],
+    "remote": false,
+    "posted": "2026-12-02T16:00:00.000Z",
+    "salaryMin": 117000,
+    "salaryMax": 165000,
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-product-manager-at-charles-schwab-4495198995",
+    "source": "LinkedIn",
+    "score": 29,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, workflow automation, enterprise)",
+      "AI signal (AI, ML)",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-03T14:18:54.406Z"
+  },
+  {
+    "id": "SUpkMC1DaHhsWGVPdmF3QUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTE1VGxJNWVqWjRValJ6Um5kallrOTZiWGszTURKRmEyOW1TVWh3TWpsbFlsOWpjakJLY2pjNGFYRmhXazFyZGkxdWNrOHpaMVJEVnpRM1JXdGtlbWx2UW1aRlJVMVJSSEV0VFhrMlIyZDRaM2RFYkhabFNqbEtNbkJxUm5oRExWZ3lhVzFOUjNaVE5WTlZWM2xTWmtOVGNGcDFhR2xhYUdsMWFYTjRUWFpFVlVKTWFUTVNGMDVJYjFKaExUWjJURTQyVjNKMVJWQTRURXhIYVVGakdpSkJTRTR3UlRkSGNtcExaa2R3ZEVRdFNXWldhMVp3V1ZWbU1XNWxkVWhvY1ZsQjpjYWM1YTBlNg",
+    "fingerprint": "product manager product innovation remote|csaa insurance services inc|htnjaw",
+    "title": "Product Manager, Product Innovation - Remote",
+    "company": "CSAA Insurance Services, Inc.",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-02T19:00:00.000Z",
+    "salaryMin": 136890,
+    "salaryMax": 182450,
+    "url": "https://www.indeed.com/viewjob?jk=375084b2a7c61a8c",
+    "source": "Indeed",
+    "score": 64,
+    "reasons": [
+      "Positioning fit (operations, enterprise)",
+      "AI signal (AI, ML, agent)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~20%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-03T14:18:54.405Z"
+  },
+  {
+    "id": "ZTBGQ3hxbUdGSnc4c09scUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFZpTmpCM2FqVk9aMHRKU2kxak4wMXhZV2QwU1dsVVVXSklibVJqTTJSUlJ6ZGxSVEpuYjNGV1pGODBiQzFOTkVoTFFrc3lWRFI1VG5WUmRrVTViVFZuZDFOTWJESjJiMnhyYkdGS1NuZFdTVEJOVDA1VmNWVlpSMWgxYWxsNU1FODVNWFo1TkVWNWIwdDFWSHB5UldsaGNsZFVjRlJVUWpKbFVFczJZelZvWDA1clJuUVNGMDVJYjFKaExUWjJURTQyVjNKMVJWQTRURXhIYVVGakdpSkJTRTR3UlRkSVpsSnpjMEpOZVhJMWNETjJlakJLUTNVelJHdGpZVzF1UzNGUjpiZWRmYTY2OA",
+    "fingerprint": "principal senior product manager threat intel|cloudflare|-f4axni",
+    "title": "Principal/Senior Product Manager - Threat Intel",
+    "company": "Cloudflare",
+    "location": "Atlanta, Georgia +1 more",
+    "locations": [
+      "Atlanta, Georgia",
+      "Austin, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-02T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/principal-senior-product-manager-threat-intel-at-cloudflare-4495430386",
+    "source": "LinkedIn",
+    "score": 35,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, network, enterprise)",
+      "AI signal (AI, agent, RAG)",
+      "Resume fit ~18%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-03T14:18:54.403Z"
+  },
+  {
     "id": "bGlua2VkaW46NDQ4ODYxOTgwMg",
     "fingerprint": "sr product manager|global payments inc|xjovog",
     "title": "Sr. Product Manager",
@@ -4848,103 +4948,5 @@
       "Resume fit ~17%"
     ],
     "fetchedAt": "2026-10-26T18:03:43.000Z"
-  },
-  {
-    "id": "YmluZzoxMjM1NDcxNjMwLlJldHJv",
-    "fingerprint": "remote senior product manager provider experience|parachute health|86zvzm",
-    "title": "Remote Senior Product Manager, Provider Experience",
-    "company": "Parachute Health",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": true,
-    "posted": "2026-10-25T09:22:18.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/remote-senior-product-manager-provider-experience-at-parachute-health-4481092443?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 73,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations, network)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~24%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-26T18:03:42.999Z"
-  },
-  {
-    "id": "YmluZzo3MTUwNDY0ODguUmV0cm8",
-    "fingerprint": "product manager product governance|ascensus|eeorvu",
-    "title": "Product Manager - Product Governance",
-    "company": "Ascensus",
-    "location": "KS, US",
-    "locations": [
-      "KS, US"
-    ],
-    "remote": false,
-    "posted": "2026-10-25T07:20:28.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-product-governance-at-ascensus-4466325668?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 16,
-    "reasons": [
-      "Positioning fit (platform, operations, enterprise)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~18%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-26T18:03:42.997Z"
-  },
-  {
-    "id": "YmluZzoyMTQwODM4OTM4LlJldHJv",
-    "fingerprint": "technology senior product manager|pjt partners|efu7a9",
-    "title": "Technology (Senior Product Manager)",
-    "company": "PJT Partners",
-    "location": "NY, US",
-    "locations": [
-      "NY, US"
-    ],
-    "remote": false,
-    "posted": "2026-10-25T09:02:07.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/technology-senior-product-manager-at-pjt-partners-4408902797?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 32,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, vendor, SaaS)",
-      "AI signal (AI, ML, RAG)",
-      "Resume fit ~15%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-26T18:03:42.996Z"
-  },
-  {
-    "id": "ZzBad3VYR3pua3VobWlVTUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTemh5ZURseGVYVTVhV1J0UVhGc09UVlViSGRGZG14Zk1HSkpRMEZPTlhBNWFtWndUekZwWkRWMVNHaEdSVzg1VEd4WlUyOXJiSEJETUZvMFYwVmZhbmRKZDBSeWRHeG9lRnBEY210NFNuaFRaRWRmZFU1ck9EVlFRakpRTlcxRFprUXlkemsxVkRsemNVaFpWMWxHYUd4S1IycDNORTFJVTFsdlQwNTZObE4wZEhkS1J6WVNGelp2Wm1KaGNEZElSRmxxT1RWUFZWQjJjMWhOYVVGM0dpSkJSSE55T1daU2VrUXlUMDk2VmxGbmRFWllUelUxWmpnNFdVTmxjelJOVjNaUg",
-    "fingerprint": "commercial product manager fermentation intelligence software us ethanol industry|keit industrial analytics|a6u1c2",
-    "title": "Commercial Product Manager – Fermentation Intelligence Software | US Ethanol Industry",
-    "company": "Keit Industrial Analytics",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-10-23T08:00:00.000Z",
-    "salaryMin": 140000,
-    "salaryMax": 170000,
-    "url": "https://www.linkedin.com/jobs/view/commercial-product-manager-%E2%80%93-fermentation-intelligence-software-us-ethanol-industry-at-keit-industrial-analytics-4482831803",
-    "source": "LinkedIn",
-    "score": 46,
-    "reasons": [
-      "Positioning fit (platform, operations, network)",
-      "AI signal (AI, ML)",
-      "Resume fit ~17%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-23T16:14:41.910Z"
   }
 ]
