@@ -1,5 +1,579 @@
 [
   {
+    "id": "bGlua2VkaW46NDQ4MjMxNDg5Nw",
+    "fingerprint": "lead product manager agentic tax|wolters kluwer|-stuj9y",
+    "title": "Lead Product Manager- Agentic Tax",
+    "company": "Wolters Kluwer",
+    "location": "Coppell, Texas",
+    "locations": [
+      "Coppell, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T17:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/lead-product-manager-agentic-tax-at-wolters-kluwer-4482314897",
+    "source": "LinkedIn",
+    "score": 25,
+    "reasons": [
+      "Positioning fit (platform, workflow automation, SaaS)",
+      "AI signal (AI, agent, RAG)",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.893Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ3NDUyMzMyNg",
+    "fingerprint": "group product manager customer engagement experience|coinbase|-m16rac",
+    "title": "Group Product Manager, Customer Engagement & Experience",
+    "company": "Coinbase",
+    "location": "San Francisco, California",
+    "locations": [
+      "San Francisco, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T16:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/group-product-manager-customer-engagement-experience-at-coinbase-4474523326",
+    "source": "LinkedIn",
+    "score": 62,
+    "reasons": [
+      "Senior/Group title",
+      "AI signal (AI, LLM, agent)",
+      "Resume fit ~23%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.892Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4OTg3NTIzOQ",
+    "fingerprint": "digital product manager advisor experience|archer|nyijj7",
+    "title": "Digital Product Manager, Advisor Experience",
+    "company": "Archer",
+    "location": "Charlotte, North Carolina",
+    "locations": [
+      "Charlotte, North Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T12:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/digital-product-manager-advisor-experience-at-archer-4489875239",
+    "source": "LinkedIn",
+    "score": 21,
+    "reasons": [
+      "Positioning fit (marketplace, platform, operations)",
+      "AI signal (AI, ML)",
+      "Resume fit ~23%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.891Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4MjgwOTE3Nw",
+    "fingerprint": "group product manager end to end membership|copart|-wwgupq",
+    "title": "Group Product Manager – End-to-End Membership",
+    "company": "Copart",
+    "location": "San Francisco, California",
+    "locations": [
+      "San Francisco, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T14:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/group-product-manager-%E2%80%93-end-to-end-membership-at-copart-4482809177",
+    "source": "LinkedIn",
+    "score": 68,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (marketplace, platform, operations)",
+      "AI signal (AI)",
+      "Resume fit ~24%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.891Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5MTAxMjEyMQ",
+    "fingerprint": "group product manager rewards|ford motor company|6u70ad",
+    "title": "Group Product Manager - Rewards",
+    "company": "Ford Motor Company",
+    "location": "Dearborn, Michigan",
+    "locations": [
+      "Dearborn, Michigan"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T12:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/group-product-manager-rewards-at-ford-motor-company-4491012121",
+    "source": "LinkedIn",
+    "score": 21,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, network)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~13%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.890Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5ODgzMDIwNw",
+    "fingerprint": "principal product manager general manager comparably|zoominfo|-jwct89",
+    "title": "Principal Product Manager & General Manager — Comparably",
+    "company": "ZoomInfo",
+    "location": "Austin, Texas",
+    "locations": [
+      "Austin, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-04T23:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/principal-product-manager-general-manager-%E2%80%94-comparably-at-zoominfo-4498830207",
+    "source": "LinkedIn",
+    "score": 55,
+    "reasons": [
+      "Positioning fit (marketplace, platform, B2B)",
+      "AI signal (AI, LLM, RAG)",
+      "Resume fit ~21%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.889Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4MzMxMTg0MQ",
+    "fingerprint": "spectrum core product manager|jpmorganchase|-sq2jwu",
+    "title": "Spectrum Core Product Manager",
+    "company": "JPMorganChase",
+    "location": "New York, New York",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T10:00:00.000Z",
+    "salaryMin": 133000,
+    "salaryMax": 215000,
+    "url": "https://www.linkedin.com/jobs/view/spectrum-core-product-manager-at-jpmorganchase-4483311841",
+    "source": "LinkedIn",
+    "score": 61,
+    "reasons": [
+      "Positioning fit (platform, network)",
+      "AI signal (AI, agent, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~22%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.889Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ3Mjk5NjcyMw",
+    "fingerprint": "usa distinguished product manager|sam s club connect|-wbhsjs",
+    "title": "(USA) Distinguished, Product Manager",
+    "company": "Sam’s Club Connect",
+    "location": "Bellevue, Washington",
+    "locations": [
+      "Bellevue, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T13:00:00.000Z",
+    "salaryMin": 156000,
+    "salaryMax": 312000,
+    "url": "https://www.linkedin.com/jobs/view/usa-distinguished-product-manager-at-sam%E2%80%99s-club-connect-4472996723",
+    "source": "LinkedIn",
+    "score": 31,
+    "reasons": [
+      "Positioning fit (B2B, enterprise)",
+      "AI signal (AI, ML, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~23%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.888Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4Njc4MTA4MA",
+    "fingerprint": "sr product manager|openlane|hklo6h",
+    "title": "Sr. Product Manager",
+    "company": "OPENLANE",
+    "location": "Carmel, Indiana",
+    "locations": [
+      "Carmel, Indiana"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T17:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-at-openlane-4486781080",
+    "source": "LinkedIn",
+    "score": 34,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (marketplace, operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~27%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.887Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4ODk4MzczNw",
+    "fingerprint": "senior product manager agentic engagement plane aep|nice|v73bs0",
+    "title": "Senior Product Manager - Agentic Engagement Plane (AEP)",
+    "company": "NiCE",
+    "location": "Sandy, Utah",
+    "locations": [
+      "Sandy, Utah"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T10:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-agentic-engagement-plane-aep-at-nice-4488983737",
+    "source": "LinkedIn",
+    "score": 39,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, SaaS, enterprise)",
+      "AI signal (AI, GenAI, ML)",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.886Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDM0ODY2MzI2NA",
+    "fingerprint": "sr product manager databricks repos|databricks|-ern6s6",
+    "title": "Sr. Product Manager, Databricks Repos",
+    "company": "Databricks",
+    "location": "San Francisco, California",
+    "locations": [
+      "San Francisco, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T10:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-databricks-repos-at-databricks-4348663264",
+    "source": "LinkedIn",
+    "score": 105,
+    "reasons": [
+      "Target company (Databricks)",
+      "Senior/Group title",
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI, ML, agent)",
+      "Resume fit ~16%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.885Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5NjE1MzU4Ng",
+    "fingerprint": "senior product manager context engineering platform|factset|-lf61ew",
+    "title": "Senior Product Manager, Context Engineering Platform",
+    "company": "FactSet",
+    "location": "Chicago, Illinois",
+    "locations": [
+      "Chicago, Illinois"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T00:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-context-engineering-platform-at-factset-4496153586",
+    "source": "LinkedIn",
+    "score": 77,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, vendor, enterprise)",
+      "AI signal (AI, agent, RAG)",
+      "Resume fit ~22%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.885Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5NzcyMjc1OQ",
+    "fingerprint": "senior ai server product manager|dell technologies|ykr5y5",
+    "title": "Senior AI Server Product Manager",
+    "company": "Dell Technologies",
+    "location": "Round Rock, Texas",
+    "locations": [
+      "Round Rock, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T08:00:00.000Z",
+    "salaryMin": 204000,
+    "salaryMax": 280500,
+    "url": "https://www.linkedin.com/jobs/view/senior-ai-server-product-manager-at-dell-technologies-4497722759",
+    "source": "LinkedIn",
+    "score": 33,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~21%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.884Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5ODgyNzIyOA",
+    "fingerprint": "sr product manager technical|t mobile|-4l7c84",
+    "title": "Sr Product Manager, Technical",
+    "company": "T-Mobile",
+    "location": "Atlanta, Georgia",
+    "locations": [
+      "Atlanta, Georgia"
+    ],
+    "remote": false,
+    "posted": "2026-12-04T23:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-technical-at-t-mobile-4498827228",
+    "source": "LinkedIn",
+    "score": 6,
+    "reasons": [
+      "Positioning fit (network)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.883Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5ODgxMDAzNA",
+    "fingerprint": "senior product manager cloud email security|abnormal ai|bdgc2d",
+    "title": "Senior Product Manager - Cloud Email Security",
+    "company": "Abnormal AI",
+    "location": "Las Vegas, Nevada",
+    "locations": [
+      "Las Vegas, Nevada"
+    ],
+    "remote": false,
+    "posted": "2026-12-04T20:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-cloud-email-security-at-abnormal-ai-4498810034",
+    "source": "LinkedIn",
+    "score": 35,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, B2B, operations)",
+      "AI signal (AI, ML, GPT)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.882Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ3NTA3ODU5NQ",
+    "fingerprint": "product manager|factory|k71f4h",
+    "title": "Product Manager",
+    "company": "Factory",
+    "location": "San Francisco, California",
+    "locations": [
+      "San Francisco, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T12:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-at-factory-4475078595",
+    "source": "LinkedIn",
+    "score": 53,
+    "reasons": [
+      "Positioning fit (platform, network, enterprise)",
+      "AI signal (AI, agent)",
+      "Resume fit ~18%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.882Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ2NTM1NTkyOA",
+    "fingerprint": "senior product manager platform magnet one|magnet forensics|-tsmn9z",
+    "title": "Senior Product Manager, Platform - Magnet One",
+    "company": "Magnet Forensics",
+    "location": "Atlanta, Georgia",
+    "locations": [
+      "Atlanta, Georgia"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T15:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-platform-magnet-one-at-magnet-forensics-4465355928",
+    "source": "LinkedIn",
+    "score": 41,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, B2B, SaaS)",
+      "AI signal (AI, LLM, ML)",
+      "Resume fit ~23%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.881Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4Mjc3NzYwNg",
+    "fingerprint": "senior product manager mylodgetax|avalara|-729iw5",
+    "title": "Senior Product Manager, MyLodgeTax",
+    "company": "Avalara",
+    "location": "Seattle, Washington",
+    "locations": [
+      "Seattle, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T15:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-mylodgetax-at-avalara-4482777606",
+    "source": "LinkedIn",
+    "score": 62,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~24%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.879Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5Nzc0NzkxNg",
+    "fingerprint": "product manager|evlo ai|vxpajl",
+    "title": "Product Manager",
+    "company": "Evlo AI",
+    "location": "Raleigh, North Carolina",
+    "locations": [
+      "Raleigh, North Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T18:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-at-evlo-ai-4497747916",
+    "source": "LinkedIn",
+    "score": 14,
+    "reasons": [
+      "Positioning fit (platform, B2B, SaaS)",
+      "AI signal (AI)",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.878Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4Mjc0MDMxMg",
+    "fingerprint": "senior product manager tech prime video personalization discovery|prime video amazon mgm studios|-vtstvw",
+    "title": "Senior Product Manager Tech, Prime Video Personalization & Discovery",
+    "company": "Prime Video & Amazon MGM Studios",
+    "location": "Seattle, Washington",
+    "locations": [
+      "Seattle, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T12:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-tech-prime-video-personalization-discovery-at-prime-video-amazon-mgm-studios-4482740312",
+    "source": "LinkedIn",
+    "score": 92,
+    "reasons": [
+      "Target company (Amazon)",
+      "Senior/Group title",
+      "Positioning fit (platform, operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~14%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.877Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ1NTc4OTg5NQ",
+    "fingerprint": "sr product manager aws kubernetes|amazon web services aws|rc92k9",
+    "title": "Sr. Product Manager, AWS Kubernetes",
+    "company": "Amazon Web Services (AWS)",
+    "location": "Seattle, Washington",
+    "locations": [
+      "Seattle, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T13:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-aws-kubernetes-at-amazon-web-services-aws-4455789895",
+    "source": "LinkedIn",
+    "score": 108,
+    "reasons": [
+      "Target company (Amazon)",
+      "Senior/Group title",
+      "Positioning fit (platform, operations, vendor)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~20%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.876Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDI5Nzc1MjAyNw",
+    "fingerprint": "sr product manager databricks ai|databricks|dl1ybt",
+    "title": "Sr. Product Manager, Databricks AI",
+    "company": "Databricks",
+    "location": "Seattle, Washington",
+    "locations": [
+      "Seattle, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T10:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-databricks-ai-at-databricks-4297752027",
+    "source": "LinkedIn",
+    "score": 103,
+    "reasons": [
+      "Target company (Databricks)",
+      "Senior/Group title",
+      "Positioning fit (platform, SaaS, enterprise)",
+      "AI signal (AI, ML, agent)",
+      "Resume fit ~15%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.876Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ1NTc5MDgxOQ",
+    "fingerprint": "senior product manager technical amazon elastic block store ebs|amazon web services aws|3d1339",
+    "title": "Senior Product Manager - Technical, Amazon Elastic Block Store (EBS)",
+    "company": "Amazon Web Services (AWS)",
+    "location": "Seattle, Washington",
+    "locations": [
+      "Seattle, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-05T13:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-technical-amazon-elastic-block-store-ebs-at-amazon-web-services-aws-4455790819",
+    "source": "LinkedIn",
+    "score": 100,
+    "reasons": [
+      "Target company (Amazon)",
+      "Senior/Group title",
+      "Positioning fit (platform, operations, SaaS)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~16%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-05T19:44:37.874Z"
+  },
+  {
     "id": "eG56LXFyb29JdS1VMEhxaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWh3ZFZjd01pMXRSRjlyVmxad2FGUmxVRmh2Y2w5TlUyVmllRzkyUjI5VE9FOU9hbGxZWHpCSGNFRktjSFZFTW10WmVrRnpPV3hUZFZrNVduaE5OR1ZRV0VveWRreFFRMlZXVG5BNGIyWlJURUl5WmxGU1IyODVibXcwTlhscmFuRnhhVWhQYTNkaGMwUnNNMGxDTUdSMGVsTmxZbEJmYkc5eVlVWTROWGN4Y21Vd2JVVVNGMmhvTkZSaE5WTlJUVjl4Vm1oMlkxQjFkVGRhTWxGRkdpSkJTRTR3UlRkRmREVnBiMjFLZVV0SWMxcFJaVXAzVjNkd2RFTkZRbVZEZWtGMzo5MDJjMTM0OQ",
     "fingerprint": "senior product manager indoor location rtls|geotab|dd6ua4",
     "title": "Senior Product Manager, Indoor Location (RTLS)",
@@ -4382,570 +4956,5 @@
       "Resume fit ~14%"
     ],
     "fetchedAt": "2026-10-28T17:45:42.978Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ0NjYwNDU5Mg",
-    "fingerprint": "product manager cmms|accruent|dmo9z6",
-    "title": "Product Manager CMMS",
-    "company": "Accruent",
-    "location": "Austin, Texas",
-    "locations": [
-      "Austin, Texas"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T10:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-cmms-at-accruent-4446604592",
-    "source": "LinkedIn",
-    "score": 50,
-    "reasons": [
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~21%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.977Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDM3MDY3NjQwMw",
-    "fingerprint": "staff product manager iot software linux|qualcomm|q79cve",
-    "title": "Staff Product Manager - IoT Software (Linux)",
-    "company": "Qualcomm",
-    "location": "San Diego, California",
-    "locations": [
-      "San Diego, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T12:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/staff-product-manager-iot-software-linux-at-qualcomm-4370676403",
-    "source": "LinkedIn",
-    "score": 2,
-    "reasons": [
-      "Positioning fit (operations)",
-      "AI signal (AI)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.976Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ4NDQ4MzQ4Mg",
-    "fingerprint": "principal senior product managers security idna|microsoft|-wnt7vu",
-    "title": "Principal + Senior Product Managers- Security IDNA",
-    "company": "Microsoft",
-    "location": "Redmond, Washington",
-    "locations": [
-      "Redmond, Washington"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T16:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/principal-%2B-senior-product-managers-security-idna-at-microsoft-4484483482",
-    "source": "LinkedIn",
-    "score": 85,
-    "reasons": [
-      "Target company (Microsoft)",
-      "Senior/Group title",
-      "Positioning fit (platform, network)",
-      "AI signal (AI, agent)",
-      "Resume fit ~13%"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.975Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ2NzI2OTk1NA",
-    "fingerprint": "product manager|real chemistry|-8bj2ed",
-    "title": "Product Manager",
-    "company": "Real Chemistry",
-    "location": "Chicago, Illinois",
-    "locations": [
-      "Chicago, Illinois"
-    ],
-    "remote": false,
-    "posted": "2026-10-27T17:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-at-real-chemistry-4467269954",
-    "source": "LinkedIn",
-    "score": 63,
-    "reasons": [
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI, LLM, RAG)",
-      "Resume fit ~23%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.973Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ0MDUwNTE0Mw",
-    "fingerprint": "product manager financial management|plaid|-uffcu",
-    "title": "Product Manager, Financial Management",
-    "company": "Plaid",
-    "location": "San Francisco Bay Area, US",
-    "locations": [
-      "San Francisco Bay Area, US"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T14:00:00.000Z",
-    "salaryMin": 190800,
-    "salaryMax": 262800,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-financial-management-at-plaid-4440505143",
-    "source": "LinkedIn",
-    "score": 66,
-    "reasons": [
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI, machine learning, ML)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~17%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.972Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ2NjgyMTEzMQ",
-    "fingerprint": "product manager api solutions|webull financial|-6zfcx0",
-    "title": "Product Manager, API Solutions",
-    "company": "Webull Financial",
-    "location": "St. Petersburg, Florida",
-    "locations": [
-      "St. Petersburg, Florida"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T16:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-api-solutions-at-webull-financial-4466821131",
-    "source": "LinkedIn",
-    "score": 8,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, ML, RAG)",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.971Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDMwOTIwNjg4Ng",
-    "fingerprint": "sr product manager compute platform|databricks|rngn0p",
-    "title": "Sr. Product Manager, Compute Platform",
-    "company": "Databricks",
-    "location": "San Francisco, California",
-    "locations": [
-      "San Francisco, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T10:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-compute-platform-at-databricks-4309206886",
-    "source": "LinkedIn",
-    "score": 111,
-    "reasons": [
-      "Target company (Databricks)",
-      "Senior/Group title",
-      "Positioning fit (platform, SaaS, enterprise)",
-      "AI signal (AI, agent)",
-      "Resume fit ~22%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.970Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ2NDI1NzU5Nw",
-    "fingerprint": "senior product manager email security|cloudflare|wq4kl9",
-    "title": "Senior Product Manager, Email Security",
-    "company": "Cloudflare",
-    "location": "Austin, Texas",
-    "locations": [
-      "Austin, Texas"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T11:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-email-security-at-cloudflare-4464257597",
-    "source": "LinkedIn",
-    "score": 65,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, network, enterprise)",
-      "AI signal (AI, machine learning, ML)",
-      "Resume fit ~17%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.969Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ4NDQ2NjI0OA",
-    "fingerprint": "senior product manager technical external services advanced scientific computing|amazon web services aws|2smxjm",
-    "title": "Senior Product Manager Technical - External Services, Advanced Scientific Computing",
-    "company": "Amazon Web Services (AWS)",
-    "location": "Seattle, Washington",
-    "locations": [
-      "Seattle, Washington"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T12:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-technical-external-services-advanced-scientific-computing-at-amazon-web-services-aws-4484466248",
-    "source": "LinkedIn",
-    "score": 92,
-    "reasons": [
-      "Target company (Amazon)",
-      "Senior/Group title",
-      "Positioning fit (network)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~19%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.968Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ2NzkzNTAyOA",
-    "fingerprint": "senior product manager technical aws certificate manager|amazon web services aws|-1cxutj",
-    "title": "Senior Product Manager (Technical), AWS Certificate Manager",
-    "company": "Amazon Web Services (AWS)",
-    "location": "Atlanta, Georgia",
-    "locations": [
-      "Atlanta, Georgia"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T16:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-technical-aws-certificate-manager-at-amazon-web-services-aws-4467935028",
-    "source": "LinkedIn",
-    "score": 81,
-    "reasons": [
-      "Target company (Amazon)",
-      "Senior/Group title",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~14%"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.966Z"
-  },
-  {
-    "id": "YmluZzoxNTk2OTEyNDA1LlJldHJv",
-    "fingerprint": "product manager shopify|new york technology partners|-lhcc23",
-    "title": "Product Manager (Shopify)",
-    "company": "New York Technology Partners",
-    "location": "New York metropolitan area, Pennsylvania",
-    "locations": [
-      "New York metropolitan area, Pennsylvania"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T06:25:09.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-shopify-at-new-york-technology-partners-4483578136?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 34,
-    "reasons": [
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI)",
-      "Resume fit ~16%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.970Z"
-  },
-  {
-    "id": "YmluZzoxNTkwNTM2MTgyLlJldHJv",
-    "fingerprint": "growth product manager us canada|trip com group|-gu13pi",
-    "title": "Growth Product Manager, US & Canada",
-    "company": "Trip.com Group",
-    "location": "Los Ángeles, California",
-    "locations": [
-      "Los Ángeles, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-25T20:31:18.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/growth-product-manager-us-canada-at-trip-com-group-4439841486?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": -2,
-    "reasons": [
-      "AI signal (AI, RAG)",
-      "Resume fit ~15%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.969Z"
-  },
-  {
-    "id": "YmluZzotMTY0MzAyNTUzMC5SZXRybw",
-    "fingerprint": "group product manager|prestige staffing|-7fnlao",
-    "title": "Group Product Manager",
-    "company": "Prestige Staffing",
-    "location": "Atlanta metropolitan area, Georgia",
-    "locations": [
-      "Atlanta metropolitan area, Georgia"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T07:00:38.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/group-product-manager-at-prestige-staffing-4482990666?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 31,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, SaaS, enterprise)",
-      "AI signal (AI)",
-      "Resume fit ~23%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.969Z"
-  },
-  {
-    "id": "YmluZzoxMDg2MDI2Njg0LlJldHJv",
-    "fingerprint": "senior product manager payments platform|talently|-9oem8o",
-    "title": "Senior Product Manager, Payments & Platform",
-    "company": "Talently",
-    "location": "New York, New York",
-    "locations": [
-      "New York, New York"
-    ],
-    "remote": false,
-    "posted": "2026-10-25T16:56:57.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-payments-platform-at-talently-4465886434?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 56,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations)",
-      "AI signal (AI)",
-      "Resume fit ~23%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.968Z"
-  },
-  {
-    "id": "YmluZzoxODkzMzg0MjY5LlJldHJv",
-    "fingerprint": "senior product manager warehouse execution systems wes material handling|stord|u1c74i",
-    "title": "Senior Product Manager, Warehouse Execution Systems (WES) & Material Handling",
-    "company": "Stord",
-    "location": "Atlanta, Georgia",
-    "locations": [
-      "Atlanta, Georgia"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T06:41:33.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-warehouse-execution-systems-wes-material-handling-at-stord-4466956648?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 45,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~27%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.967Z"
-  },
-  {
-    "id": "YmluZzotMTM1NDA5MTM3NC5SZXRybw",
-    "fingerprint": "senior product manager supply chain jde|staffworxs|hzl682",
-    "title": "Senior Product Manager – Supply Chain/JDE",
-    "company": "STAFFWORXS",
-    "location": "Houston, Texas",
-    "locations": [
-      "Houston, Texas"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T07:13:18.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-%E2%80%93-supply-chain-jde-at-staffworxs-4483573427?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 28,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations, vendor)",
-      "AI signal (AI)",
-      "Resume fit ~20%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.967Z"
-  },
-  {
-    "id": "YmluZzo1NjkxODY1MzAuUmV0cm8",
-    "fingerprint": "senior ai product manager|talently|jvi8eg",
-    "title": "Senior AI Product Manager",
-    "company": "Talently",
-    "location": "New York metropolitan area, Pennsylvania",
-    "locations": [
-      "New York metropolitan area, Pennsylvania"
-    ],
-    "remote": false,
-    "posted": "2026-10-25T16:56:59.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-ai-product-manager-at-talently-4465886206?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 74,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations, workflow automation)",
-      "AI signal (AI, LLM, agent)",
-      "Resume fit ~25%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.965Z"
-  },
-  {
-    "id": "YmluZzotODY4NDcwNDE1LlJldHJv",
-    "fingerprint": "senior product manager|talently|-jzpogb",
-    "title": "Senior Product Manager",
-    "company": "Talently",
-    "location": "Santa Clara, California",
-    "locations": [
-      "Santa Clara, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-25T16:55:12.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-at-talently-4477852046?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 22,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (network, enterprise)",
-      "AI signal (AI)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.964Z"
-  },
-  {
-    "id": "YmluZzotMjYwMTk5MjQ3LlJldHJv",
-    "fingerprint": "staff product manager meetings|calendly|lwcf4c",
-    "title": "Staff Product Manager, Meetings",
-    "company": "Calendly",
-    "location": "San Francisco, California",
-    "locations": [
-      "San Francisco, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T07:59:23.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/staff-product-manager-meetings-at-calendly-4479737529?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 57,
-    "reasons": [
-      "Positioning fit (platform, B2B, SaaS)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~22%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.963Z"
-  },
-  {
-    "id": "YmluZzo2ODI1MDM0NDEuUmV0cm8",
-    "fingerprint": "staff product manager expenses|brex|utqy6v",
-    "title": "Staff Product Manager, Expenses",
-    "company": "Brex",
-    "location": "San Francisco, California",
-    "locations": [
-      "San Francisco, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T06:55:12.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/staff-product-manager-expenses-at-brex-4447212692?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 92,
-    "reasons": [
-      "Target company (Brex)",
-      "Positioning fit (platform, operations, enterprise)",
-      "AI signal (AI)",
-      "Resume fit ~22%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.962Z"
-  },
-  {
-    "id": "YmluZzotMTY0MjI4NzU5LlJldHJv",
-    "fingerprint": "p c product manager|king s insurance staffing|-yfwmfu",
-    "title": "P&C Product Manager ",
-    "company": "King's Insurance Staffing",
-    "location": "PA, US",
-    "locations": [
-      "PA, US"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T07:51:47.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/p-c-product-manager-at-king-s-insurance-staffing-4476930350?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": -2,
-    "reasons": [
-      "AI signal (AI, RAG)",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.961Z"
-  },
-  {
-    "id": "YmluZzo2NjM5NDk2NC5SZXRybw",
-    "fingerprint": "contract role senior product manager ai powered partner experience platform remote california preferred|yochana|-nrd0c9",
-    "title": "Contract Role: Senior Product Manager – AI-Powered Partner Experience Platform  Remote – California Preferred",
-    "company": "Yochana",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": true,
-    "posted": "2026-10-26T07:45:37.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/contract-role-senior-product-manager-%E2%80%93-ai-powered-partner-experience-platform-remote-%E2%80%93-california-preferred-at-yochana-4482999340?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 76,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (marketplace, platform, operations)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~26%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.960Z"
-  },
-  {
-    "id": "YmluZzoxNjQ4Nzc2NjIxLlJldHJv",
-    "fingerprint": "product manager|coforge|-m075pa",
-    "title": "Product Manager",
-    "company": "Coforge",
-    "location": "NJ, US",
-    "locations": [
-      "NJ, US"
-    ],
-    "remote": false,
-    "posted": "2026-10-26T07:18:08.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-at-coforge-4480239615?trk=bingjobs",
-    "source": "LinkedIn",
-    "score": 12,
-    "reasons": [
-      "Positioning fit (platform, operations)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-27T17:11:27.959Z"
   }
 ]
