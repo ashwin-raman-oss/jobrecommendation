@@ -1,5 +1,29 @@
 [
   {
+    "id": "T3B2ZUdodkdnbkJNSHc1aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGxDTUZSYU1YTkljRVoyYWtaRVJXOWliR0Z4TVZKTU1sVkVVbEl5VEdoVFdVaFBXbFp3T0daVE1IYzVNMVptWlRCNFpsWmZRa3BJVVVweWFqWktZVWw0VkhOMVdHSjZhMEpxTVc5Tk9XZExiekJHV21oUmJEQklla0ZmYUZwek5sOUZOMjlNZDNKd2JuaGhWVzFVY0ZweE1qWlZZVVUwZUhWTFozRk1aamRXVmpGcVREWVNGMUppYzFaaExVUnpTMjlNVDJ0UVNWQm9jM0pIZVVGSkdpSkJTRTR3UlRkR1gzSkNjMng0YWpSNFZHSkJla2hGWmxCUGMzb3RZM2N3UTFwMzo1YzMxNTFkMA",
+    "fingerprint": "staff product manager biopharma platforms|roche|-4eu892",
+    "title": "Staff Product Manager, BioPharma Platforms",
+    "company": "Roche",
+    "location": "Amherst, Massachusetts",
+    "locations": [
+      "Amherst, Massachusetts"
+    ],
+    "remote": false,
+    "posted": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/staff-product-manager-biopharma-platforms-at-roche-4498927537",
+    "source": "LinkedIn",
+    "score": 23,
+    "reasons": [
+      "Positioning fit (platform, operations, SaaS)",
+      "AI signal (AI, machine learning, ML)",
+      "Resume fit ~20%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-06T19:45:10.742Z"
+  },
+  {
     "id": "bGlua2VkaW46NDQ4MjMxNDg5Nw",
     "fingerprint": "lead product manager agentic tax|wolters kluwer|-stuj9y",
     "title": "Lead Product Manager- Agentic Tax",
@@ -4931,30 +4955,5 @@
       "Visibility location"
     ],
     "fetchedAt": "2026-10-28T17:45:42.979Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ2Nzc0MDYwOQ",
-    "fingerprint": "senior technical product manager|microsoft|hw65uw",
-    "title": "Senior Technical Product Manager",
-    "company": "Microsoft",
-    "location": "Redmond, Washington",
-    "locations": [
-      "Redmond, Washington"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T17:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-technical-product-manager-at-microsoft-4467740609",
-    "source": "LinkedIn",
-    "score": 81,
-    "reasons": [
-      "Target company (Microsoft)",
-      "Senior/Group title",
-      "Positioning fit (platform, operations)",
-      "AI signal (AI)",
-      "Resume fit ~14%"
-    ],
-    "fetchedAt": "2026-10-28T17:45:42.978Z"
   }
 ]
