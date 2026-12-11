@@ -1,5 +1,276 @@
 [
   {
+    "id": "bGlua2VkaW46NDQ4MTAxMTQzMA",
+    "fingerprint": "principal technical product manager publishing platform content access platform|riot games|-5zauoe",
+    "title": "Principal Technical Product Manager - Publishing Platform, Content Access Platform",
+    "company": "Riot Games",
+    "location": "Los Angeles Metropolitan Area, US",
+    "locations": [
+      "Los Angeles Metropolitan Area, US"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T18:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/principal-technical-product-manager-publishing-platform-content-access-platform-at-riot-games-4481011430",
+    "source": "LinkedIn",
+    "score": 24,
+    "reasons": [
+      "Positioning fit (platform, operations, vendor)",
+      "AI signal (AI, LLM, ML)",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.809Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDUwMTA1MTU3Mw",
+    "fingerprint": "senior staff product manager kids|duolingo|-z4n56v",
+    "title": "Senior Staff Product Manager, Kids",
+    "company": "Duolingo",
+    "location": "Seattle, Washington",
+    "locations": [
+      "Seattle, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T23:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-staff-product-manager-kids-at-duolingo-4501051573",
+    "source": "LinkedIn",
+    "score": 47,
+    "reasons": [
+      "Senior/Group title",
+      "AI signal (AI, RAG)",
+      "Resume fit ~18%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.808Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5ODc4MzkxOQ",
+    "fingerprint": "workflow transformation product manager|slb|cw3wiz",
+    "title": "Workflow Transformation Product Manager",
+    "company": "SLB",
+    "location": "Houston, Texas",
+    "locations": [
+      "Houston, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T00:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/workflow-transformation-product-manager-at-slb-4498783919",
+    "source": "LinkedIn",
+    "score": -2,
+    "reasons": [
+      "Positioning fit (operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~11%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.807Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5ODc2MDIxNA",
+    "fingerprint": "sr principal product manager ai infrastructure|equinix|-52t0s0",
+    "title": "Sr Principal Product Manager, AI Infrastructure",
+    "company": "Equinix",
+    "location": "Redwood City, California",
+    "locations": [
+      "Redwood City, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T16:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-principal-product-manager-ai-infrastructure-at-equinix-4498760214",
+    "source": "LinkedIn",
+    "score": 47,
+    "reasons": [
+      "Positioning fit (marketplace, operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~18%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.805Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ4Mzg2MjY2Mw",
+    "fingerprint": "group product manager relevance geminiapp deepmind|google deepmind|x6dv8t",
+    "title": "Group Product Manager, Relevance, GeminiApp, DeepMind",
+    "company": "Google DeepMind",
+    "location": "New York, US",
+    "locations": [
+      "New York, US"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T13:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/group-product-manager-relevance-geminiapp-deepmind-at-google-deepmind-4483862663",
+    "source": "LinkedIn",
+    "score": 101,
+    "reasons": [
+      "Target company (Google)",
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, machine learning, ML)",
+      "Resume fit ~23%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.803Z"
+  },
+  {
+    "id": "bGlua2VkaW46NDQ5OTcwMTIxMw",
+    "fingerprint": "group product manager google messages|google|-z1cddf",
+    "title": "Group Product Manager, Google Messages",
+    "company": "Google",
+    "location": "Mountain View, California",
+    "locations": [
+      "Mountain View, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T15:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/group-product-manager-google-messages-at-google-4499701213",
+    "source": "LinkedIn",
+    "score": 104,
+    "reasons": [
+      "Target company (Google)",
+      "Senior/Group title",
+      "Positioning fit (platform, operations)",
+      "AI signal (AI, ML, agent)",
+      "Resume fit ~15%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.802Z"
+  },
+  {
+    "id": "dkF1MmJibUp2cG51UjFHc0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkIxWldOdFlYWXphVlJtWVZaM09WOVRXVEozUTJSdlRYRlVPRmxFZUdOZlZ6UkxUVzVCTUVGUVIycHlORUZQVTNGcmIzaDJNamN5ZGpFM2FqVlRabEJXTTJwck5rOUpkRVZXVWt4TldIUndPSEJwV2tWVFVWVkRSVzFQTlU1dlZHMVJSWHBsZVhVeGVYWktRV1pmU1ZoT1YyazBWV3d4UVRSak9HUnlaa0psVjI4MGNVb1NGelpaVVdKaE9WTXlRbkl5ZURRdFJWQXdVRkIxTUZGTkdpSkJTRTR3UlRkR1VXNUJjVkJNZVRsWFRGTmxSME14YUV0RVJFVnVTVjlRVGpkMzpjOWIxNDAyMQ",
+    "fingerprint": "senior product manager designer senior consultant business product delivery|fearless solutions|-bumwwr",
+    "title": "Senior Product Manager & Designer, (Senior Consultant, Business & Product Delivery)",
+    "company": "Fearless Solutions",
+    "location": "Washington, District of Columbia",
+    "locations": [
+      "Washington, District of Columbia"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T20:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=18a14a083dd9812a",
+    "source": "Indeed",
+    "score": 24,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.801Z"
+  },
+  {
+    "id": "azc1N3pOOHZhUlJENmxaaUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVmd0VUhsVGRtVTFiVFJLVmtWRk5WTlNNa1J1ZERKb09TMDBhM2htTVZvdE1EVllkRjlxUVd0dVdFVnRZVzVtVmpJeVp6SnpTbEV6ZDBWUk5IbGFjMVZmUmxONE1DMTFNVFJITVY5M09GaGpTelo1ZEZSclRWZEdkRGxET0hsRmNGUmtSMlIyYjNKblRsQm1ORFU1YW10aGNYaDJUMDV5T1c1TFEwdE5jVzUwZFV0aFl6QVNGbmcwVVdKaE5FeEZTM0F5ZUhGMGMxQXpjbGRoWlZFYUlrRklUakJGTjBoeVIzUnhSM0ZmYVc5allYRldiRzlXWlhkdGF6VnlYM0I1VlhjOmQ0Yzg1NTM0",
+    "fingerprint": "product manager|riverstone logistics|-lzupbb",
+    "title": "Product Manager",
+    "company": "Riverstone Logistics",
+    "location": "Rock Hill, South Carolina",
+    "locations": [
+      "Rock Hill, South Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T14:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-at-riverstone-logistics-4500828565",
+    "source": "LinkedIn",
+    "score": 21,
+    "reasons": [
+      "Positioning fit (marketplace, platform, B2B)",
+      "AI signal (AI, LLM, ML)",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.799Z"
+  },
+  {
+    "id": "dmpndlNJdVk3V1lHZ3pLNkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZakZmWjNReFNtMDJja3d3TkZOUVRsTklUak5vZWtGSVozUktjalI0U0ZKWFptUnJPVmhKWkd0eWRuTXpSMGhxY0V4VE1VMWxYM0J2T0hVd1owUkNXRFJWTmxKTE9FaDRWVjlCZG5CeFZWUkxTVUpaYlhGTWRuZG5lRUptTWxoU1RXWXdYMjF0U21STmIyMUNSMEpyYjFRdE5ucHljV2xYTVhwSmNsaGFSSGQyZDJFeGJHWVNGbmcwVVdKaE5FeEZTM0F5ZUhGMGMxQXpjbGRoWlZFYUlrRklUakJGTjBoUWRsaEVVa3RvVXpCWmVUUTFSRkZNY0hreVZuWlplamhJVjFFOmQ3MzliZDIy",
+    "fingerprint": "technical product manager|novant health|50m6dk",
+    "title": "Technical Product Manager",
+    "company": "Novant Health",
+    "location": "Oak Grove, North Carolina",
+    "locations": [
+      "Oak Grove, North Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T19:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/technical-product-manager-at-novant-health-4498786045",
+    "source": "LinkedIn",
+    "score": 12,
+    "reasons": [
+      "Positioning fit (operations)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~20%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.797Z"
+  },
+  {
+    "id": "dkF1MmJibUp2cG51UjFHc0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVEZRYlU4MGNFTk9hamM1V1doSVJrSkJTazF5WWxKb05qTjZVR2h6ZW1Kb1NTMUpjM2xMVmkxck1tdDVabk5VWmpoa1ZISXpObXRvYjBjeFMwbFVRVWd6U2tSemJrVTNSelpEY0Zodk5saGFaVlJwTkZOdFUzRjJSMWhvVGtGRFV6WTNkM3BFZURJeGRDMWFNRmg2YlUxalUyaEJNMHN5VVZkS1lXWkpRWGxOT0dsSWQxZ1NGbmcwVVdKaE5FeEZTM0F5ZUhGMGMxQXpjbGRoWlZFYUlrRklUakJGTjBWQlgzSnNlRWRIWDJrNFVWcERhVkZQVDFrM1NHRllVRkJ4WjJjOmM5YjE0MDIx",
+    "fingerprint": "senior product manager designer senior consultant business product delivery|fearless|-hqolt9",
+    "title": "Senior Product Manager & Designer, (Senior Consultant, Business & Product Delivery)",
+    "company": "Fearless",
+    "location": "Washington, District of Columbia",
+    "locations": [
+      "Washington, District of Columbia"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T18:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-designer-senior-consultant-business-product-delivery-at-fearless-4499713951",
+    "source": "LinkedIn",
+    "score": 24,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.796Z"
+  },
+  {
+    "id": "ODB6UkIyTTJyWHU5X3pVV0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVkF0ZGtwelFYTkhWMmxMY1dRNVFrRmtkM2x5TTE5MlkzQnRWbVJzV2xwUlgydEtSVFJ6U2tKcVJGUk5VbmhYVUdOaVMxSmtXRmRHVFZORFNUZERZV2x2VFhweWFGbHpPVlJsY1VWaWJYbFdaVEpxY0RjeVIxSnVOMEpPTFZRNFMyUk1UMVpUV1RSdVN6Rk9aamxpVjNrM1dXRmZUbXcyWXpSSlJFWjVSbVZIZUMxSFV6Z1NGbmcwVVdKaE5FeEZTM0F5ZUhGMGMxQXpjbGRoWlZFYUlrRklUakJGTjBWQmQyY3dMWFZyZGxkNWR6ZHpWbVZ6WWxJNE1VSlJaR2xZU21jOjM2YmMwNWJk",
+    "fingerprint": "senior product manager instructional design|nacd national association of corporate directors|lv5izg",
+    "title": "Senior Product Manager, Instructional Design",
+    "company": "NACD (National Association of Corporate Directors)",
+    "location": "Arlington, Virginia",
+    "locations": [
+      "Arlington, Virginia"
+    ],
+    "remote": false,
+    "posted": "2026-12-10T17:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-instructional-design-at-nacd-national-association-of-corporate-directors-4498756810",
+    "source": "LinkedIn",
+    "score": 11,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (operations)",
+      "AI signal (AI, ML)",
+      "Resume fit ~9%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-11T05:06:52.793Z"
+  },
+  {
     "id": "bGlua2VkaW46NDUwMDYwNjI2OA",
     "fingerprint": "global product manager hach advanced lab|hach|-6la3yb",
     "title": "Global Product Manager - Hach (Advanced Lab)",
@@ -4670,279 +4941,5 @@
       "Remote"
     ],
     "fetchedAt": "2026-10-30T17:35:43.880Z"
-  },
-  {
-    "id": "U3ZEbVVveEIxbUFVLURKSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbTk1Tm5kaWJXSXRWRXRHTkZKSVJEQnhhVUk0VWxkSFNXOW1SSEUzYmkwM01XMVlZMHN5T1d4QlREWTNaa3hQTlhONE1tcFRSa1ptTWpSV01WSm5RemQzTWxrNGFIVkRiVGhFZFRBNVVHWklaVmhmUlV0RVNUWjBTM3BzVFd0dk16UnpkVWRrV1ZaUmJ6QXhWbWhOYlVoTFMybExVRUZ4ZG5BNFVEQkhPVlpYYmpjeWRuTVNGMVprV0d0aGRHbFlSbk0yTUhKMVJWQndja3hRYjBFNEdpSkJTRTR3UlRkR2VVVmhaVVJETkZOWmFrNXlRMkphYXkwMk4wNVdOV0YzWkd4Ug",
-    "fingerprint": "senior product manager checkout|affirm|-q59vny",
-    "title": "Senior Product Manager, Checkout",
-    "company": "Affirm",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-10-30T10:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-checkout-at-affirm-4457990582",
-    "source": "LinkedIn",
-    "score": 54,
-    "reasons": [
-      "Senior/Group title",
-      "AI signal (AI, RAG)",
-      "Resume fit ~19%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-30T17:35:43.880Z"
-  },
-  {
-    "id": "dGl5cEFQTnJIcW4zTkhIZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFJXTkMxVWJXUjRhMDlIVms0M1JEbFlMVEpoWWpKNVVISldhbUoxVmpObWR5MTRjbmhZUVZCdWNYWklPSFJCZW1zM1RXNVNablJGZDJkYWMxOUthV0ZhVlVSUFYzSkJZVTVDUzNkelVUZDBTM1pWT1daemEySTNiVTVCVGtGaFptaG9URFp0U0hWaVpUUklVMXAxVXpZMVltbG1lV1JuWlc1alpEaHJielJsYW5RMFQyc1NGMVJPV0d0aGNVUnBUM1J5U0hKMVJWQjFaVlJxZVVFd0dpSkJTRTR3UlRkSFRUTndhblphYjBNeldEVXdjVEUzTUZSdlRXWkVOR3czYjNCbg",
-    "fingerprint": "regional product manager protein diagnostics|thermo fisher scientific|fayuh2",
-    "title": "Regional Product Manager (Protein Diagnostics)",
-    "company": "Thermo Fisher Scientific",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": false,
-    "posted": "2026-10-30T00:00:00.000Z",
-    "salaryMin": 103000,
-    "salaryMax": 155000,
-    "url": "https://www.indeed.com/viewjob?jk=d6304241bfd2879c",
-    "source": "Indeed",
-    "score": 7,
-    "reasons": [
-      "Positioning fit (operations, supply, network)",
-      "AI signal (AI)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-30T17:35:43.879Z"
-  },
-  {
-    "id": "Y1ZmdFZYdkVlUTluMDN5RUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZako0ZGtkUlVEQm1WakJUVm1weVEwMUVVak5GUTBGalowdFlRVWR1VkU1S1dUSnNTa2xKUzA5TE5qWjFkRGRhU2xSeFMwRnZhRlF0YUVSc2FuWlBaalpFUzBKeVdXaEtXWGhFVEhSMU5rWlVhVGRVT1U5R2FESkdYMWR2VlZwM0xXRmtNbGxtZVhrM2EwaFpUREJNVEVvNGRFbGpiVWROYlVVeVgzUjFaRzAxVldkSVFWTVNGMVJPV0d0aGNVUnBUM1J5U0hKMVJWQjFaVlJxZVVFd0dpSkJTRTR3UlRkRlFVbzJkR0pKVGxNM2JtMVRYMkpMUldjeVlUZHBjMEozZVRGMw",
-    "fingerprint": "convergeconsumer technical field facing product manager converge agentic framework caf products platforms|deloitte|obxe2g",
-    "title": "ConvergeCONSUMER, Technical Field-Facing Product Manager, Converge Agentic Framework (CAF)_Products & Platforms",
-    "company": "Deloitte",
-    "location": "Charlotte, North Carolina",
-    "locations": [
-      "Charlotte, North Carolina"
-    ],
-    "remote": false,
-    "posted": "2026-10-30T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/convergeconsumer-technical-field-facing-product-manager-converge-agentic-framework-caf-products-platforms-at-deloitte-4485268586",
-    "source": "LinkedIn",
-    "score": 6,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-30T17:35:43.878Z"
-  },
-  {
-    "id": "WDJJR19tZWpCMzlDWjFGUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTh5YjB3dFNUZDVPREJTT0ZKcWREbHdiblUzTW1wdWFFRkRUMlJ2TWsxalNITnhSekZHTFVKQlluTkhiVEpXUTFaR04yZHNOa0ZJZEVsUFZFOUpSME50ZG5OdFkxVTFiamQ0T1RZMU1FMVZhelEyZWxWUlpraE5NbFpOY2tkWWEyRlVRMDVNWkdKcFJEWmpZV1ZYVTFCalJGTkhSVE5rTldGMU5WOU5TRVZJU0RZd01Fc1NGMVJPV0d0aGNVUnBUM1J5U0hKMVJWQjFaVlJxZVVFd0dpSkJTRTR3UlRkRlVGVjZiRXhCUVZoQ1UxQm1UR3d5WjBwWVoycEVkRXRxVEdWbg",
-    "fingerprint": "servicenow product manager platform|corning|-qvn165",
-    "title": "ServiceNow Product Manager (Platform)",
-    "company": "Corning",
-    "location": "Charlotte, North Carolina",
-    "locations": [
-      "Charlotte, North Carolina"
-    ],
-    "remote": false,
-    "posted": "2026-10-30T07:00:00.000Z",
-    "salaryMin": 149110,
-    "salaryMax": 205027,
-    "url": "https://www.indeed.com/viewjob?jk=510bd81c2ea21e54",
-    "source": "Indeed",
-    "score": 29,
-    "reasons": [
-      "Positioning fit (platform, operations, enterprise)",
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~21%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-30T17:35:43.877Z"
-  },
-  {
-    "id": "Z1g3V3hvaW9TWWs4bGtWb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbEZKZEV0M1VuTkllbVZxU1ZSWFluTjRjVjh4ZEZCRmRqaHJUalJZVVdsTWRsaENVRlpwVVRsR2FIRnJla1prVG1ZMFRXY3lWa0V3ZDFSYVpDMVVkMHhJY0dKblkzbG9jSGxoT0ZRMVl6UXdjbTA1UTBsT05UQTFiaTFTVmpJNU1tRTBaSEJTUVZseVUzb3RZa2MyV25abVVUZE1Xa00zWVY5UFVrNXhiMjVoYkc1RVpUWVNGMVJPV0d0aGNVUnBUM1J5U0hKMVJWQjFaVlJxZVVFd0dpSkJTRTR3UlRkRlgwNTZYM0pHVlU1aWJWUTFkblppT0VaaVNsQlZjVzB5TTJkQg",
-    "fingerprint": "lead product manager agent runtime evals|juniper square|z8v35e",
-    "title": "Lead Product Manager, Agent Runtime & Evals",
-    "company": "Juniper Square",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-10-30T04:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/lead-product-manager-agent-runtime-evals-at-juniper-square-4484812381",
-    "source": "LinkedIn",
-    "score": 66,
-    "reasons": [
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI, LLM, agent)",
-      "Resume fit ~27%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-30T17:35:43.876Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ3NzEzOTcyMg",
-    "fingerprint": "group product manager frontier model protection deepmind|google deepmind|ejsxeu",
-    "title": "Group Product Manager, Frontier Model Protection, DeepMind",
-    "company": "Google DeepMind",
-    "location": "New York, US +1 more",
-    "locations": [
-      "New York, US",
-      "San Francisco, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-29T12:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/group-product-manager-frontier-model-protection-deepmind-at-google-deepmind-4477139722",
-    "source": "LinkedIn",
-    "score": 88,
-    "reasons": [
-      "Target company (Google)",
-      "Senior/Group title",
-      "AI signal (AI, LLM, machine learning)",
-      "Resume fit ~15%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-29T17:53:05.944Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ3NTQ0MTIyMw",
-    "fingerprint": "group product manager voice experiences on search|google|-etrctc",
-    "title": "Group Product Manager, Voice Experiences on Search",
-    "company": "Google",
-    "location": "New York, US +1 more",
-    "locations": [
-      "New York, US",
-      "San Francisco, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-29T11:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/group-product-manager-voice-experiences-on-search-at-google-4475441223",
-    "source": "LinkedIn",
-    "score": 88,
-    "reasons": [
-      "Target company (Google)",
-      "Senior/Group title",
-      "AI signal (AI, LLM, machine learning)",
-      "Resume fit ~15%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-29T17:53:05.944Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ3Njk1OTk0MA",
-    "fingerprint": "lead product manager uber health|uber|-h8n2vv",
-    "title": "Lead Product Manager - Uber Health",
-    "company": "Uber",
-    "location": "New York, New York",
-    "locations": [
-      "New York, New York"
-    ],
-    "remote": false,
-    "posted": "2026-10-29T12:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/lead-product-manager-uber-health-at-uber-4476959940",
-    "source": "LinkedIn",
-    "score": 91,
-    "reasons": [
-      "Target company (Uber)",
-      "Positioning fit (marketplace, platform, operations)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~22%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-29T17:53:05.944Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ0OTQ0NjM5NQ",
-    "fingerprint": "senior product manager core platform customer portal data delivery|fieldai|-hp9vb0",
-    "title": "Senior Product Manager, Core Platform (Customer Portal & Data Delivery)",
-    "company": "FieldAI",
-    "location": "Irvine, California",
-    "locations": [
-      "Irvine, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-29T11:00:00.000Z",
-    "salaryMin": 180000,
-    "salaryMax": 250000,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-core-platform-customer-portal-data-delivery-at-fieldai-4449446395",
-    "source": "LinkedIn",
-    "score": 45,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, B2B, SaaS)",
-      "AI signal (AI)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~27%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-29T17:53:05.943Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ4MjU3NjA1NQ",
-    "fingerprint": "sr product manager|sony interactive entertainment|-klpeum",
-    "title": "Sr. Product Manager",
-    "company": "Sony Interactive Entertainment",
-    "location": "San Diego, California",
-    "locations": [
-      "San Diego, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-28T23:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-at-sony-interactive-entertainment-4482576055",
-    "source": "LinkedIn",
-    "score": 27,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, network)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-29T17:53:05.943Z"
-  },
-  {
-    "id": "bGlua2VkaW46NDQ2NjIzNjQwOA",
-    "fingerprint": "senior product manager chronosphere|palo alto networks|3xa0bg",
-    "title": "Senior Product Manager (Chronosphere)",
-    "company": "Palo Alto Networks",
-    "location": "Austin, Texas",
-    "locations": [
-      "Austin, Texas"
-    ],
-    "remote": false,
-    "posted": "2026-10-29T16:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-chronosphere-at-palo-alto-networks-4466236408",
-    "source": "LinkedIn",
-    "score": 67,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, B2B, network)",
-      "AI signal (AI, GenAI, RAG)",
-      "Resume fit ~18%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-29T17:53:05.942Z"
   }
 ]
