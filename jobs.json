@@ -1,5 +1,174 @@
 [
   {
+    "id": "dV9wT1dUM0lxUktrTGhmYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2x3TUc5dFZFcFNUVVZQY0hKRGJFSkJkMUE1ZFV0VGVqVXpXblJ5TWs1alVXOHhhbVJ5YW1GalgzZGlUSGh4UlZKTlFsaENZMlJ4YVRGWWRXdDZNMUV5VUhOalZFbHlOR2xsVUhZdE5uaEZZbXRpWDJrdGNVSnZSREpDVjNsaE0yTjBaME56V0RobFpUVlpVWE5LVkVwaFFUUjJUVFpGYWpGdVJGY3dSMnhZV0RaRmFuWVNGemhrVFdOaE9UWldTSFJ5VlRWUFZWQXpZVU5LTkVGakdpSkJTRTR3UlRkRmEwZGlZMVpYWlhoTVQxOXpSRmxMWDNsa1IwVkhTRFJTWkRKQjpkOWRhYTcyYg",
+    "fingerprint": "principal product manager|pam|g3bu6r",
+    "title": "Principal Product Manager",
+    "company": "Pam",
+    "location": "Tysons, Virginia",
+    "locations": [
+      "Tysons, Virginia"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T17:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/principal-product-manager-at-pam-4497114061",
+    "source": "LinkedIn",
+    "score": 27,
+    "reasons": [
+      "Positioning fit (platform, B2B, operations)",
+      "AI signal (AI, LLM, agent)",
+      "Resume fit ~25%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-12T04:56:20.850Z"
+  },
+  {
+    "id": "ZE41dXRsd09VWGFsUVM2SEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGRoYzNadGN6TmhPVlpPUWxOSGFFNXRNREk1T1daemVEbHhhbTVXVmxFNU0xZHpiMDFUTkRNMmFUUklTa0U0UzAxVlJ6ZDRSVVJLVkdsaGJuTnVXVUl4VldOcllqQXljSEZKUjFOR1ZqUk9SWEZCUlY5RGJDMTZPR1E0U0dWQmFVbG1VVGxvVG1ST1p6RnNUVzF6V0dSWE1GTktOeko0TmtSSlRYaExSakZTVldGVlpXSVNGemhrVFdOaE9UWldTSFJ5VlRWUFZWQXpZVU5LTkVGakdpSkJTRTR3UlRkSE5GSlZjV1YzV1dZemJGTlhZMUpWTTJOeWMxVnpSRXc0WlRObjo1ZGE2MzNhOQ",
+    "fingerprint": "sr product manager digital ecommerce emerging experiences remote or hybrid|target|-twilfl",
+    "title": "Sr Product Manager - Digital eCommerce & Emerging Experiences(Remote Or Hybrid)",
+    "company": "Target",
+    "location": "Minneapolis, Minnesota",
+    "locations": [
+      "Minneapolis, Minnesota"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T10:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-digital-ecommerce-emerging-experiences-remote-or-hybrid-at-target-4501321135",
+    "source": "LinkedIn",
+    "score": 22,
+    "reasons": [
+      "Positioning fit (marketplace, platform, enterprise)",
+      "AI signal (AI, ML, agent)",
+      "Resume fit ~20%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-12T04:56:20.849Z"
+  },
+  {
+    "id": "UVZ4bGppQUVRWWVOc0J1d0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalp2WjA0NWRVeFZMVmhRU2t4MWFFSm1kVXhCVlhKeWVtVlpkM1o1TWsxSk5tSTVVVzQwUWxJdFNGRktXSGRZUldkMllsRnRlWGhwTjBKRFQycFlNVkp5WDFwUGIzVmhMWE5vWjNoTWFqRjZNWFl5VWpSWGFHOHpTamd0VG10ck1GVkNVV1pVWDFGd2IxWkZVRU0wU1ZkVmNtUXdRVVp5TlRRM04wOVhTMHBhUkhoSVNqUVNGelU1VFdOaFh6ZEhTbVZVWDNCMFVWQTBaRkIxYVVGM0dpSkJTRTR3UlRkRmFGUnJZMVpDUmxaVVFsQTJSbmgwYkRGWVlsZzFZbEJpZGtwMzoyYTAwMWU4OQ",
+    "fingerprint": "senior product manager payment clarity|cotiviti|idx9ra",
+    "title": "Senior Product Manager - Payment Clarity",
+    "company": "Cotiviti",
+    "location": "Not specified +1 more",
+    "locations": [
+      "Not specified",
+      "Remote, Oregon"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T08:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=8ca24406bb79f3d9",
+    "source": "Indeed",
+    "score": 29,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI, LLM, RAG)",
+      "Resume fit ~16%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-12T04:56:20.848Z"
+  },
+  {
+    "id": "ZjFXdUk0Y1VmcHJSQ01tR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa0o2TTNaaFlYUmFkV1puZGtkRVZURmtha3RaVm5NMlMxZGxjMVpuZUMxclNqUTFSVlZWVTBOWlREQklUa1UzTnpKclNFNUVjMDFRZGxWelYxRXpTall4WkhoUFkxaGtUMGhzUzNsZk5tTldSM1k0ZWtaTGFGbE5lams1WkZCMk5FZE9SVlJ5YlZkd1ZqaERiMkZSTjNOTFFYVnFSakpNYlVJM2FIRXhNbkZ0VlU5UVpFRVNGelU1VFdOaFh6ZEhTbVZVWDNCMFVWQTBaRkIxYVVGM0dpSkJTRTR3UlRkRlVHWTFUSHB5WkcweVN6UTNNblZFU0RKc1RuRlVkM280YURkMzo1NjZhOWJlNA",
+    "fingerprint": "product manager pro power tools|chervon north america inc|uo8sr0",
+    "title": "Product Manager | PRO Power Tools",
+    "company": "Chervon North America, Inc",
+    "location": "Naperville, Illinois",
+    "locations": [
+      "Naperville, Illinois"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-pro-power-tools-at-chervon-north-america-inc-4501550628",
+    "source": "LinkedIn",
+    "score": 12,
+    "reasons": [
+      "Positioning fit (platform, operations, supply)",
+      "AI signal (AI)",
+      "Resume fit ~20%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-12T04:56:20.847Z"
+  },
+  {
+    "id": "bUNHWTdwb2J6TXowa0Z2ZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWRvVlhOSVNtZElTemR3YzFablMzbHdSM2RyU210VlRYZDFTV3hZT1dsMlducE5XVGhrZGpoa1dWQklRMWhLYWtSSFdtZHNSRXM1VEhnd1N6UkhUbWR3YVZsWmJFZzBlUzFIZDJwUFMwTkxTakpXTW5aemVHOU5PWFkyUjBVMVRXNXRkVkJVWTE5cmRFMUJlVFZXUjNZeGFsRnlPVkZhV2tSM1QxVjRPRTAzYVMxM2RXNFNGelU1VFdOaFh6ZEhTbVZVWDNCMFVWQTBaRkIxYVVGM0dpSkJTRTR3UlRkSFdqWmxSbmh0Y3poU1FsbDVjRVpHTUU0MVYxYzJhekJ1VEhGMzo4NzViOWRmYw",
+    "fingerprint": "product manager digital ai experiences|visa u s a inc|-qd0rnq",
+    "title": "Product Manager, Digital & AI Experiences",
+    "company": "Visa U.S.A. Inc.",
+    "location": "Austin, Texas",
+    "locations": [
+      "Austin, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T18:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=45d89b2b03627373",
+    "source": "Indeed",
+    "score": 41,
+    "reasons": [
+      "Positioning fit (operations)",
+      "AI signal (AI, LLM, ML)",
+      "Resume fit ~18%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-12T04:56:20.846Z"
+  },
+  {
+    "id": "eDFSR0FwY1N1WlV5SHJLaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakl6VjFWbFJrOTNUazltYjJwS2FYTm5lbk50Wm05R1dHbFVSMkZ6V201bVoyWkZUVEJIVjFnMmMyTkJVbnBEWDE5aU5FY3dkRWxNYkRreFpYUm1WR3BhYkVNNGJrUmtWRGw2VkZwSWFVVmZNMEp4ZDNneFExbFdlREpZVURoVFdrRlFSemQ0YVVkYVNrMWxTRVpRVjJOYVpWbHBUa3RvVVVSNVVFMHdTV3RKZGs1M2Jtc1NGelU1VFdOaFh6ZEhTbVZVWDNCMFVWQTBaRkIxYVVGM0dpSkJTRTR3UlRkRlFrZE5YMUI1YTNGYU0xWjFjRTB6ZWtOeGFVSlFaM0ZmVm1abjoyZTQzNjJiMA",
+    "fingerprint": "product manager leadership excellence|deloitte|-ae3q1f",
+    "title": "Product Manager, Leadership Excellence",
+    "company": "Deloitte",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T12:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-leadership-excellence-at-deloitte-4501355543",
+    "source": "LinkedIn",
+    "score": 15,
+    "reasons": [
+      "Positioning fit (platform, operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-12T04:56:20.845Z"
+  },
+  {
+    "id": "U09RdloySElHYndCLUtvbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV3BWZWs1MVdVOUhXVFI1U25KcGRtVklVRGgxY0hKR05sRXliMngzVTJWTGVUUmtkMDFHVjE5b2EyZzFZa2x2ZEhOeWRHOXJaVWc0WXpSRWVGOVpOREUxT1ZCb1JtSktUa2hhYkU4M2IyeFFWelZrWTNOWWVUZE1lRTlmV1dkaExUUkNkbWd0Tm5ST1FrWmZjVWxEVkVrNGJqVXhhRTVUWnpkMFVHNWhRV0YzVFZkVFZWa1NGelU1VFdOaFh6ZEhTbVZVWDNCMFVWQTBaRkIxYVVGM0dpSkJTRTR3UlRkRlFUazBVRFJ3T0V4a2NrSnhlR1JDVEVGeWRWTnVkMjFaZFZCMzo2MGE5YzU5Yg",
+    "fingerprint": "product manager growth|clickhouse|-ius8r2",
+    "title": "Product Manager, Growth",
+    "company": "ClickHouse",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": false,
+    "posted": "2026-12-11T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-growth-at-clickhouse-4500515462",
+    "source": "LinkedIn",
+    "score": 9,
+    "reasons": [
+      "AI signal (AI, agent)",
+      "Resume fit ~26%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-12T04:56:20.844Z"
+  },
+  {
     "id": "bGlua2VkaW46NDQ4MTAxMTQzMA",
     "fingerprint": "principal technical product manager publishing platform content access platform|riot games|-5zauoe",
     "title": "Principal Technical Product Manager - Publishing Platform, Content Access Platform",
@@ -4769,177 +4938,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-10-31T16:39:19.526Z"
-  },
-  {
-    "id": "TENzRVBlcGN2X2hsa1dRU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWM0Wm1oRk1uRTNXV1F0YnpSMmIxWXdXSEJzUlVRMlNESXlkekUyYm13MGQxQmliRmR5WjBOellubEVOVU4xTlhseFlXVXRVaTB3VTFSRU9XVkdPRWg2WDFFMWNUVndOVEZwT0VwNmRXRmphRzFxUnpOQ05uUTRYelZCUlRZNGJYaGZUMUpuYjNsd1lrY3pkVmhxYUdWNGFUVk9UbmRTUkd4SFJUWlVlRkY2UTNoeWVqQVNGM05DYm0xaGRsaGFTRzl0Ym1oMlkxQXlTM0pYTUZGVkdpSkJTRTR3UlRkSFJWUmZibWhvVkVFMGFXNHhTWFJvZFdKNFJGTllRbGN5Y2w5Mw",
-    "fingerprint": "senior product manager crm revenue systems|united states gold bureau|-q5rlcs",
-    "title": "Senior Product Manager - CRM & Revenue Systems",
-    "company": "United States Gold Bureau",
-    "location": "Leander, Texas",
-    "locations": [
-      "Leander, Texas"
-    ],
-    "remote": false,
-    "posted": "2026-10-30T17:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.indeed.com/viewjob?jk=c66f967a0576058c",
-    "source": "Indeed",
-    "score": 48,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI, LLM, agent)",
-      "Resume fit ~30%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-31T16:39:19.524Z"
-  },
-  {
-    "id": "WmtzaVE0bGNnRExTWHd2SkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFJuZW1sM1IxbHVkMGd5VmpCT1RuZ3hkbmg1VXpFM1QwVjVZV1JyU2tkelZEbENZMlo0WjNNdE9XTkdha2xxTFhRd1JsSm9hbWhDZDFSWFZVRkhWMmRCVVV4S2FWSlRNRk5hVld4ellYcEtXWFpWY0dwV1lsUkdTMjFXWVhKWFprcHJSV1ZLZEZReGNWOU5ZV3RITFVSWWRFUk5USEprU1ZSWFVUZDFhWFpwTWpaa1oxQVNGM05DYm0xaGRsaGFTRzl0Ym1oMlkxQXlTM0pYTUZGVkdpSkJTRTR3UlRkSFdGUTBYMXAwT1haZmNXWklhMVIzVUVrMldsZDVRVTQwTm1wMw",
-    "fingerprint": "senior product manager ai digital health|tranzeal incorporated|-wm2rrf",
-    "title": "Senior Product Manager – AI & Digital Health",
-    "company": "Tranzeal Incorporated",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-10-30T22:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-%E2%80%93-ai-digital-health-at-tranzeal-incorporated-4485107391",
-    "source": "LinkedIn",
-    "score": 62,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (operations, vendor)",
-      "AI signal (AI, ML)",
-      "Resume fit ~17%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-31T16:39:19.524Z"
-  },
-  {
-    "id": "bFk3RVppbldUMEJpWmxFY0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVEJuVEVkRWVsVkVVRE5UTVVobk5WaE1jSEZVVW1KNmVIUTRhMkZZVjJoUWFqSTBNRXRKZVVkcGVXeEVkVVYyUm5SUVNYSkRVamRVVGw4eFJuWjRZVjlIT1VSUldtZzRhVGRwVVhKdWVtNVNWSFl6VWxoM1MwWjVRVk5CVDBOcWJGaHNVRFJ1WWpGTGJFdE1TMjFXUWxoYWRVSlJVbTVYWDFWSE5VNDRXVlo0Y1ZJNFRYQVNGbkpDYm0xaGRWQlBSV1JoTUdoMlkxQTFVSEY2VDFFYUlrRklUakJGTjBZMFZFUjNVVTh0UlhneVRYcEhkM1JhYjJZeWMzZDFZWGxZTlVF",
-    "fingerprint": "product manager|grass america inc|tzu3vk",
-    "title": "Product Manager",
-    "company": "Grass America, Inc.",
-    "location": "Kernersville, North Carolina",
-    "locations": [
-      "Kernersville, North Carolina"
-    ],
-    "remote": false,
-    "posted": "2026-10-30T18:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.indeed.com/viewjob?jk=c11a1dfb87d0febf",
-    "source": "Indeed",
-    "score": 10,
-    "reasons": [
-      "Positioning fit (B2B, operations, supply)",
-      "AI signal (AI)",
-      "Resume fit ~18%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-31T16:39:19.522Z"
-  },
-  {
-    "id": "T05hZF9Rd0NVdVRwTk5jUUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbWQ0U1Y5cFMwZHBTREZMTTBweU9IaGZVelJ2Tm5Cek5HcFNkMXA0VldaSE4zVTRSMHBuVTNCdE1VVmFibU54VlZseVdHazJjMHhxZHpNMlJYRXhUekF0TFhZMVN6Tk9jMUZ2VW5CTE4wRXhiVTVXYTBSdlYwcENSSGxHWlRkYWExSmpRbXczV2tOSk1FdEJMVWw0Tkc1Q1FUSnRTRkJZYm5oUVdYTXRWVzU0VEhkMGIyRVNGbkpDYm0xaGRWQlBSV1JoTUdoMlkxQTFVSEY2VDFFYUlrRklUakJGTjBoMU9TMTJUWGhmVlZKc2RVSkRYME5NTVRKMFR6bDFkV2xuTlhj",
-    "fingerprint": "converge for fsi rae lead product manager products platforms|deloitte|jc75jy",
-    "title": "Converge for FSI - RAE, Lead Product Manager_Products & Platforms",
-    "company": "Deloitte",
-    "location": "New York, New York",
-    "locations": [
-      "New York, New York"
-    ],
-    "remote": false,
-    "posted": "2026-10-31T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/converge-for-fsi-rae-lead-product-manager-products-platforms-at-deloitte-4485639928",
-    "source": "LinkedIn",
-    "score": 57,
-    "reasons": [
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~23%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-10-31T16:39:19.521Z"
-  },
-  {
-    "id": "ZmlhTEJBX254ZHVabTlzdkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVUpIY0ZwU09VUnRiemxXYTJscmRERk5OVXh6TVVWeWIybEZUV1F6YjI5UVdtVmxZMVp6VFhKRGRIWkNjMVJHY3premRrODRVVU40UzNOMWRFcE5UalpvUkVWUlEwSXpia05VWWtKM1VHVlBSV1JpY1dkMWRVOVpkRUpwZDFKclRtd3pWM3BRVlVOTk1VRmtWME5DVVdwSGRGRmZPWFJOTjJocVNYQlFjRUZKZVVOVkxXZ1NGbkpDYm0xaGRWQlBSV1JoTUdoMlkxQTFVSEY2VDFFYUlrRklUakJGTjBaZmVuSkNhbUl5Y0U4NWJHVXRUbGx6VUU5UGMxWlFRbEV4ZDFF",
-    "fingerprint": "confluent product manager growth marketer|ibm|-2ujg8e",
-    "title": "Confluent - Product Manager, Growth Marketer",
-    "company": "IBM",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-10-30T22:00:00.000Z",
-    "salaryMin": 109000,
-    "salaryMax": 205000,
-    "url": "https://www.linkedin.com/jobs/view/confluent-product-manager-growth-marketer-at-ibm-4483907533",
-    "source": "LinkedIn",
-    "score": 62,
-    "reasons": [
-      "Positioning fit (platform, B2B, operations)",
-      "AI signal (AI)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~23%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-31T16:39:19.520Z"
-  },
-  {
-    "id": "amFRX05qbzcwS3RDalhQTUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVWhOT1ZoUmJEUm5OR1ZJU1RORGMwc3pPV0UwTVU1RlUyRlRXbEIzVVdaak5uUmlNMGxVUTNkVlgyVjZSMVZXUWtJMGEzWm5PV2xSYzFRdFQyWnVWbkEwZUdad1dXRnRVMEZPVFRKQmVUUnpOVkY1UTBwRlJuVmpkMnRWT1VaNldFbERPRTlIWjFOamIybG5NMWcyUWpWdVpYSnhjRE5QTjFGRlN5MVpWblo0YlRWYWFVa1NGbkpDYm0xaGRWQlBSV1JoTUdoMlkxQTFVSEY2VDFFYUlrRklUakJGTjBkbFprUlFjVkJTWTBaRVlWQTRUMFpWZW5CWmFWWndWRkpDWkVF",
-    "fingerprint": "usa staff product manager health and wellness|walmart|-690lgx",
-    "title": "(USA) Staff, Product Manager - Health and Wellness",
-    "company": "Walmart",
-    "location": "Bentonville, Arkansas",
-    "locations": [
-      "Bentonville, Arkansas"
-    ],
-    "remote": false,
-    "posted": "2026-10-30T18:00:00.000Z",
-    "salaryMin": 110000,
-    "salaryMax": 220000,
-    "url": "https://www.indeed.com/viewjob?jk=2cc4b3fb22da8f4a",
-    "source": "Indeed",
-    "score": 32,
-    "reasons": [
-      "Positioning fit (platform, B2B)",
-      "AI signal (AI, ML, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~25%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-31T16:39:19.519Z"
-  },
-  {
-    "id": "YTltWXJQT2s3cVEzLUpyN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblZKYTJOaWFVTXlkV1ZWZFY5bWFEUXRha3QyWlhWZlFqUldOWE5NZUVoWVIxODRSVjl0VFZaUWRWcGxRMG96WmpKbGNUQkViMnhYU0dac2VFTkNSelZ6VVZWeVRVUlZVbTlKWm5JdFZVTmFkbEpVYVdNMFQyNUVNRk16WDJoNldGWm9iWEZIVEhsRmJFUTBSakZUZG05MVJETnZSalI2ZUdaTGEyaEZlVTFPUTBkM2REVVNGMVJPV0d0aGNVUnBUM1J5U0hKMVJWQjFaVlJxZVVFd0dpSkJTRTR3UlRkSVNVbHhYelk1UzI1MGFtSnBiMmhqVlVwTFFtWXRjbEozVERaQg",
-    "fingerprint": "scrum master hardware product manager|on energy|hpf0ar",
-    "title": "Scrum Master - Hardware Product Manager",
-    "company": "ON.energy",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-10-29T20:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/scrum-master-hardware-product-manager-at-on-energy-4484570153",
-    "source": "LinkedIn",
-    "score": 41,
-    "reasons": [
-      "Positioning fit (operations)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~17%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-10-30T17:35:43.880Z"
   }
 ]
