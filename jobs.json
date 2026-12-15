@@ -1,5 +1,173 @@
 [
   {
+    "id": "VkRlRm5EQ1Z0RDcwNWk3ZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGhNU2pOeFV5MW5UbE5OWjFGdGIyUmlNMDh4ZWxkR1dHWjFkVEZaU0hBMVJYQk9lVEZOUVZkdFprMVlORWQwTW5wNFpWaG1hbkpCU2pWbU9GbEZlVVJRVGs1WldrMHRNR3A2Vm1VNGFrcHdNbGxCWjJKTFEwMWZSVkJ3YlhkVWVrVlpUMnB1TUhoV2NqTmZTRkpxVG10RlJqRlBia2h3YTBGWFdrMDRhVWRuZVVOVlRYb1NGekJuVldoaE9HSnRTR0ZUYW1oMlkxQjNUMWRYZFVGWkdpSkJTRTR3UlRkSFQyOXdabEpGVEhsak9YWmpUVWRtV0dWRGJrUkVSMnhTWTFCUjplNTMyM2E2NA",
+    "fingerprint": "product manager document ingestion integration|bank of america|-pt5zfu",
+    "title": "Product Manager, Document Ingestion & Integration",
+    "company": "Bank of America",
+    "location": "Fort Worth, Texas",
+    "locations": [
+      "Fort Worth, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-14T23:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-document-ingestion-integration-at-bank-of-america-4502276046",
+    "source": "LinkedIn",
+    "score": 14,
+    "reasons": [
+      "Positioning fit (platform, workflow automation, enterprise)",
+      "AI signal (AI)",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-15T09:18:11.896Z"
+  },
+  {
+    "id": "ZElHeUVCUXlkb3dEenI0ZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVEJ2YTNoZk4xSnNlVEpSTkZONFUwazJUR0Z1Tm5KUmJHeG5Sa2d3TVdreGFEbGtlVWwwTlZsaVNrdERTMEZKU0MweU9VTmxaWHBFUm10aFgzWmhWUzFHYkZaR2VFUkdjVXhHVW1ZeE4yVjRSMHgxZDBoSlkxZFJYMHhUV1dWbFRGTnljWGR4Wm5veFdsUTFMVzlGUkhCT2EyeG9NR2h4VjFGQ2JXOU1TbEF5UmtwUkxXb1NGekJuVldoaE9HSnRTR0ZUYW1oMlkxQjNUMWRYZFVGWkdpSkJTRTR3UlRkRmVrbGhObUZsWWtKMll6VjVibXhmTVVWclRYaDNNSGRZYUMxQjpkNGM4NTUzNA",
+    "fingerprint": "product manager|sotalent|vmel0e",
+    "title": "Product Manager",
+    "company": "SoTalent",
+    "location": "Highland Park, Texas",
+    "locations": [
+      "Highland Park, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-14T18:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-at-sotalent-4500327214",
+    "source": "LinkedIn",
+    "score": 1,
+    "reasons": [
+      "Positioning fit (platform)",
+      "AI signal (AI)",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-15T09:18:11.895Z"
+  },
+  {
+    "id": "ZkVhS3RVTUhCbDRsZWRWZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVjlpWjBRd2IwMVZaa1ZxYUVOb2FVWkRjWFo2YmpNdGNsbzVWRVJ6V2t0U1NsWTFVM2hUT0hCRmREVTVUV1p6YkZZeWFHMDFjelU1WVRoa1pHUlBkV3hwTWxOVWIxTkJYMk5OV0V4dFZXeDJVa2hFYVhNMlYzY3dObUpLWHprMU1IaFFOWEZsVFRCMFZESTFkazFxZDNod2IzcFdRMHByYTJkVmFETXhSMGQzY21kNkxVc1NGM3AzVldoaE4wTkxSMHh1VG5BNE5GQm9OM1pyYjFGekdpSkJTRTR3UlRkRk0xcHNPWG96VVZoTGVrSndMVFpXU25sWGNrUkJRblZuYldkUjo1N2E5YzM2NA",
+    "fingerprint": "senior product manager enterprise|cyngn|-bjgwg2",
+    "title": "Senior Product Manager – Enterprise",
+    "company": "Cyngn",
+    "location": "Mountain View, California",
+    "locations": [
+      "Mountain View, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-15T02:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=f2098c16c950963d",
+    "source": "Indeed",
+    "score": 65,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, B2B, operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~15%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-15T09:18:11.894Z"
+  },
+  {
+    "id": "bWotZ2dKNTkwdktGWkxNS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblZCWTFaQ1dYQnBOVEY1VjBWRmFFRjJjV3RqUmsxU1ZUSlVWSFYwWkRRNVpVcEthVlI0TmxJNWFtaE9jRU55TTAxS2NsTlBhMnhYTWtKTU9GWTNiM1kzYzBsZlZGOHljbkJDYkVWQ2MwWmhkRFZRUjA0NExXaDZTM0p2Yldadk5XRlZTelZaVXkxNFZHdENhMnhqTVZoMVdXWlhhWFpvVlRKblIxcGlaMjVaVEZKSlRrWVNGM2wzVldoaE4ySm5SbGxsWmpCUVJWQjNPSFZmTWtFMEdpSkJTRTR3UlRkSVdIcDZOMnMxV1hSSlRsYzRVM056WVc5dE56Z3pTekpWVERoMzo3ZWQ1Yzg1YQ",
+    "fingerprint": "product manager roll label variable information printing|mactac north america|qpgf98",
+    "title": "Product Manager (Roll Label - Variable Information Printing)",
+    "company": "Mactac North America",
+    "location": "Stow, Ohio",
+    "locations": [
+      "Stow, Ohio"
+    ],
+    "remote": false,
+    "posted": "2026-12-14T17:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=78425e59721e9327",
+    "source": "Indeed",
+    "score": 6,
+    "reasons": [
+      "Positioning fit (operations, supply)",
+      "AI signal (AI)",
+      "Resume fit ~18%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-15T09:18:11.892Z"
+  },
+  {
+    "id": "SFh3blRZTEU3WGxfRVdpNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2hPV0dwc2RXbG9aazh4WXpoYWRIbEhUMmRrY21OTU5rbGxYMDAwTXpFd09IRllkVGR5YzAxRVFrWldiV2xFYzJ4eWVYZFhRMVZxYW5KSVVqVjFhMk5UVDA5aGMyZHFkMnBQY21oaVNtRjZUSEF4U2pSR04xVmtSMUoyZFVSdU1GOTNia2czYkdVMFQwWnFNRkJIUldkeVVEUkVVakZYTkZkVFdtWnNWbDlTU2twV2Qwc1NGM2wzVldoaE4ySm5SbGxsWmpCUVJWQjNPSFZmTWtFMEdpSkJTRTR3UlRkRmEzZDZPRWxWTVhOaWVFRkJObEZFU2t0U2FWcHlNRFJmTmxSbjpkNGM4NTUzNA",
+    "fingerprint": "product manager|core transformers|nvnvci",
+    "title": "Product Manager",
+    "company": "Core Transformers",
+    "location": "Seneca, South Carolina",
+    "locations": [
+      "Seneca, South Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-14T21:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=ef14eb93460b676a",
+    "source": "Indeed",
+    "score": 7,
+    "reasons": [
+      "Positioning fit (operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~20%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-15T09:18:11.891Z"
+  },
+  {
+    "id": "R2NUX2VwVEtBd21nS0wwVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkUyWjNocWRreHpUSEZzWm5WSmNtOWxVR1l5Vm01RFZWRnVPVUpUUkRsNlpsbHdOMDh5ZVdRNU1UbHpPVk5pUlVONk1IUkRaRGxqYW5OZlQxTmFUVWR6VG1wNE1ucFhWR3BHYUdKTVptdFJaa1F6ZFdSWlZtcGZZbmgwVkY5R09GUnlPVVpqV1VaTGJtRkhURlpUWjBVNFFVTlVVWEJHTnpoVGIxRjJYMGxmYWtaRlIxRVNGM2wzVldoaE4ySm5SbGxsWmpCUVJWQjNPSFZmTWtFMEdpSkJTRTR3UlRkR1UxaGtlUzE2ZWxKVFFuRkRMWEpoY1ZNeFZFcEtSbnBLTlZWQjo3MjYxMTRlNw",
+    "fingerprint": "confluent staff product manager cloud networking|ibm|-34ccv4",
+    "title": "Confluent - Staff Product Manager, Cloud Networking",
+    "company": "IBM",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-14T15:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/confluent-staff-product-manager-cloud-networking-at-ibm-4499989631",
+    "source": "LinkedIn",
+    "score": 62,
+    "reasons": [
+      "Positioning fit (platform, network, enterprise)",
+      "AI signal (AI, agent, RAG)",
+      "Resume fit ~23%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-15T09:18:11.890Z"
+  },
+  {
+    "id": "QTVJbEtKVzU4b1V6Y0sxTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2RDWkV0WllUQm9WSEZ3VTBsQ1h6RTBZamN0WnpGT1ZtbE1NRnBMVGsxUVVVc3hXVTF6Vm5oUFJ6STRVMDVrUkZsYVZEUlpiVmx4VjJjeWVsbDJUVlp2Tm5CTGMyUjNjMjVtU0c5VWIxaHVkM05vZGkxSVFrZEVWSGRpV1ZGcFpXeE5XbDlsTTJwdll6WkRaRkZyVmtVM2RrUlNSWGhGVEcxNldWZHVhMDVxUmpGTmJrMFNGM2wzVldoaE4ySm5SbGxsWmpCUVJWQjNPSFZmTWtFMEdpSkJTRTR3UlRkRlMyTk9aRVV3TFVkNVdtRlRkVTV5ZEhKcFRYVkpOa3MwZEZCQjpiZWU0NTRjZQ",
+    "fingerprint": "jr product manager|dupont spectrum|-kzr3e2",
+    "title": "Jr Product Manager",
+    "company": "DuPont™ Spectrum™",
+    "location": "Wall Township, New Jersey",
+    "locations": [
+      "Wall Township, New Jersey"
+    ],
+    "remote": false,
+    "posted": "2026-12-14T15:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/jr-product-manager-at-dupont%E2%84%A2-spectrum%E2%84%A2-4501239390",
+    "source": "LinkedIn",
+    "score": -7,
+    "reasons": [
+      "Positioning fit (operations)",
+      "Resume fit ~16%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-15T09:18:11.888Z"
+  },
+  {
     "id": "ZWxCeDlyaXpvWTV4R01ZYkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXalp1UTB0SkxYUTVTVWhGUVVGcFoyOVRZa3RDTFdoRWFsQnZUVEl3UkRkRU5YUk1jV0ZVY2xoaWMzVkNRazk0YkdGeFJXUkNSRzQzZERSaVRUUXhObE52YVcwNE5YSlNUREpTZEZScFlqWTVRM0JsZVdkSVpIaGxXbVo0TVhWblRrczFSbmd4Y1hsbmRHNDRNRWx6U210cExWazFVelZ1U1daS1JHRXdVbk5NVDNkWlYzQVNGamg0VFdWaE9XdGtjR1Y2WVhWblgzSjFUSGw0UWxFYUlrRklUakJGTjBkUlNtRXdaWEJCZW1KWlRtWlBTVWRuUmt0bGExTlJkWFp5WTBFOmMxMmIwOTZk",
     "fingerprint": "senior product manager consumer payments|affirm|fr150z",
     "title": "Senior Product Manager, Consumer Payments",
@@ -4761,179 +4929,5 @@
       "Remote"
     ],
     "fetchedAt": "2026-11-03T18:55:29.240Z"
-  },
-  {
-    "id": "Z25OWnVCOGRPTnN2SmprdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1ZVTkc5cFMwNTFNM2hMY0RRek9VcEhTbGhOTUhjM05VbExTRlZHVmpaSVZsZDZWMWQ1UjB0WmMwSllUVmhHUmtscVN6ZEtZbFZ6TldRMWRYRmxSVmgyVFVaSE5VODFRalY1ZFZSZlNsYzJjRlI0UkVzNFNWSXdZVGRDWW5oRlJFc3RhVzVKV2xsNlVtTndOM2g2VTNkNVlYQk9jblIxTjE5emRqazRUM2xVUlRNeE9UY1NGMFJwTjNGaGRrdHJURTV4WW5CMFVWQnRZMnBHZVVFMEdpSkJTRTR3UlRkRlQyRlFjRWxUYW05RGFucDVZa3cxYm5RemVHRnliemxLUnkxQg",
-    "fingerprint": "information technology product manager|centers for medicare medicaid services|epkx1",
-    "title": "Information Technology Product Manager",
-    "company": "Centers for Medicare & Medicaid Services",
-    "location": "Woodlawn, Maryland",
-    "locations": [
-      "Woodlawn, Maryland"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T00:00:00.000Z",
-    "salaryMin": 133007,
-    "salaryMax": 183782,
-    "url": "https://www.linkedin.com/jobs/view/information-technology-product-manager-at-centers-for-medicare-medicaid-services-4484391422",
-    "source": "LinkedIn",
-    "score": 16,
-    "reasons": [
-      "Positioning fit (network, enterprise)",
-      "AI signal (AI)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~18%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-03T18:55:29.239Z"
-  },
-  {
-    "id": "YzAwbkFiRE5WR1BPcklRVkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZbTFDTFdJd056Y3hiR1p6ZWxNdGMydFhkR2h3UTBWcWNHTm9Tek5mZVZreWVGSm9ORmg1TWs5U05HUkRSa1o0Um5vNWNYWnVSWGhTZURGM2R6UjVMV1JvY1RJNVUyVTVlV2RHVlRGbVpWbGFZM3BwWVV3M05uTTNSM3BzYlc5QlIwSkhOVFZGWkhoUlZVMVhTRzlDVkY5V1NtcFRVbFpQWTFWa1J6ZHZjRTV1TUdkUldtVVNGbGRmTTI5aGNFdFZTVnB0ZUdoaVNWQTNVSFozUlVFYUlrRklUakJGTjBkWlJESnhNRlkxVFdjMVQwbDVRbkUzTkZVeFltdG1UbFo2U1hj",
-    "fingerprint": "senior product manager us partnership programs digital|td bank|sb3zpp",
-    "title": "Senior Product Manager (US) - Partnership Programs, Digital",
-    "company": "TD Bank",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T17:00:00.000Z",
-    "salaryMin": 115440,
-    "salaryMax": 186160,
-    "url": "https://www.indeed.com/viewjob?jk=ce2f7243357495d0",
-    "source": "Indeed",
-    "score": 43,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (marketplace, platform, operations)",
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~21%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-02T21:15:18.760Z"
-  },
-  {
-    "id": "VVg0V2g4UFlNMTdpRGM4RkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVkJ6YzBoZmVGTlNOeTA1T0VJeVVHMVpRVUUyUWpGNllVTmFiRWhEYUc0eVZGZHdjbFJXUzFoWFIxSXhlVkpaUjE5bWFHZEVPR0pEUjIxd01HTXpUMFJpWms0NU5rdHdaMmcyVGtGWlVGVjVVRmRwVUhVMmJ6Wk9aQzFwYnpKQ1NsRTRjRmswTkRGMkxXNXBkVWN4T1hOVWNYUnNlRGhUZUZkemJUSmhSbWRTWDJsaE56QVNGbGRmTTI5aGNFdFZTVnB0ZUdoaVNWQTNVSFozUlVFYUlrRklUakJGTjBWeGVqbG9RVkJsUlY5dFdtbGlXVFJCTTBkb1ZqVkVkMlF0VUZF",
-    "fingerprint": "senior product manager|hilabs|-yezo1",
-    "title": "Senior Product Manager",
-    "company": "HiLabs",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T13:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-at-hilabs-4484353682",
-    "source": "LinkedIn",
-    "score": 42,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, SaaS, enterprise)",
-      "AI signal (AI, machine learning, ML)",
-      "Resume fit ~24%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-02T21:15:18.757Z"
-  },
-  {
-    "id": "MXMyc3R6QUk3MHhJMWdjaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXB6Vm01UVVYVnVVR2RmYTA5UmVrTlRjMngwV0hsdVVEVm9RV2x1Y21SS1ZEWkRPRmRpWDFCS1YxcExOV05vU1VsM2MzTkRhM05QU3pBNVduWkdNWFY1VlhoRU1YZHplbFYxTTA5ZlYzQjJablZFV25sNmVtVldXVlpSVEMxclUwMTRhazFNUW01dE5XWlNVVk0xYTNCQkxWSjVTV3R3UTFaM2NYZFNkR1ZhWDJkemJYVVNGMVZtTTI5aGNXSXpTblUzWlRGelVWQXdObkUzTFZGekdpSkJTRTR3UlRkRldtd3ROemRYZEZKaWFYRTNURk5mYTBZMmMxQTJjVzl4VlMxQg",
-    "fingerprint": "product manager with open banking experience|envision technology solutions|-a5wtho",
-    "title": "Product Manager with Open banking experience",
-    "company": "Envision Technology Solutions",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T14:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-with-open-banking-experience-at-envision-technology-solutions-4486178619",
-    "source": "LinkedIn",
-    "score": 11,
-    "reasons": [
-      "Positioning fit (platform, operations, vendor)",
-      "AI signal (AI)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-02T21:15:18.756Z"
-  },
-  {
-    "id": "UXlwTFdveXZyeXZHVlloTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVk5GTjJwc1lXeGhTR1JWVVdOUmJXbHBVMmxyUTNVMU1rWnFhV2wxZFhGMU9WTkZOV05mYkc5TGJqQm5TbTEyWWxSQ05IcFhVSGxRZFhwVVMyNXRkMlJOZEUxWlNWbFBielk0UmpWYWN6Z3dlbXAyUlVGaVJ6aG5jRzFSV2pjM1ZtVjVZVEJ4YkZCUFlXaHhiWEJITlRnNU5WQmxjRmhKTlVWR2RXUm5ValZ3TFd4clJYY1NGMVZtTTI5aGNXSXpTblUzWlRGelVWQXdObkUzTFZGekdpSkJTRTR3UlRkSVUzUlJNazE1ZVVnd2FWWnBWRTlHTldWbE4wTkpTM2t3V2xwbg",
-    "fingerprint": "product manager m f d carbon|integritynext|54tc1j",
-    "title": "Product Manager (m/f/d) - Carbon",
-    "company": "IntegrityNext",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T09:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-m-f-d-carbon-at-integritynext-4484313999",
-    "source": "LinkedIn",
-    "score": 26,
-    "reasons": [
-      "Positioning fit (B2B, operations, supply)",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~23%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-02T21:15:18.755Z"
-  },
-  {
-    "id": "RFFQWnNzVjZkOGhVSk8yZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXhyVERBMlFXTnlOWEYxZEVGTlpHOVZWSFpLTXpkaVdHcFlkRlk1VEU5WWJqWm9WMm8wYVhsUmJUZDNkVTVHUzJsRWExZzVTV04wV0MxR01HOVNZbFkwVjFnd1NuWnhXVEpYVFVvd05FMWxkMDkyUzJOQloycFJkMnR1Y1ZWNVVEUkZjbXRvTVRWTWJsVjBVRFo1ZGxaV1VFbEpSRjlzYkdrMVdrRkpNVkpTWlVSWGNXVVNGelZ1WW01aGMwOTVTVGczTFhCMFVWQTNaa2RGT0ZGVkdpSkJTRTR3UlRkR0xWUnRZV2xhY2s1NFdUTXhTSGs0Wmt4U1psTlFhVWxQYkVOMw",
-    "fingerprint": "product manager intelligent platforms healthcare|mckesson|12bvij",
-    "title": "Product Manager, Intelligent Platforms - Healthcare",
-    "company": "McKesson",
-    "location": "Home, Washington",
-    "locations": [
-      "Home, Washington"
-    ],
-    "remote": false,
-    "posted": "2026-10-31T23:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-intelligent-platforms-healthcare-at-mckesson-4485905700",
-    "source": "LinkedIn",
-    "score": 25,
-    "reasons": [
-      "Positioning fit (platform, operations, enterprise)",
-      "AI signal (AI, machine learning, agent)",
-      "Resume fit ~22%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-01T17:29:25.057Z"
-  },
-  {
-    "id": "bTBOMDF3aGxaQ09qaWZLcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWE5yU1U1TVYxaHlTR1JQWjA5RGNWaDRaVzVRTkZjeVpsSXRVamx2VERkcGVqZHFaa1JXYzJSQk9WQkhlbXgzVDFwbVEzVndTa3R5VEROME4wRnNjbmw2WTJOVFprZFNNMnhTWXpOUlNHTnBhWFYxWWprek5EWlVaRVZCZFY4eVNIRXRTR2h6VUd0NVRqaDVUMHRUY0ZwUE1XeDBhMnhSZGtkTWJteEZRbFJhYURRMldYQVNGM05DYm0xaGRsaGFTRzl0Ym1oMlkxQXlTM0pYTUZGVkdpSkJTRTR3UlRkRlNHUlJheTFyUVVWbGRqbEpaRnBDU2pReVVFTXdRM2xhTVVkUg",
-    "fingerprint": "sr ai product manager|hyundai capital america|gbn48m",
-    "title": "Sr. AI Product Manager",
-    "company": "Hyundai Capital America",
-    "location": "Irvine, California",
-    "locations": [
-      "Irvine, California"
-    ],
-    "remote": false,
-    "posted": "2026-10-31T01:00:00.000Z",
-    "salaryMin": 132000,
-    "salaryMax": 205000,
-    "url": "https://www.indeed.com/viewjob?jk=dca9a2fa15514c9f",
-    "source": "Indeed",
-    "score": 46,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, GenAI, ML)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~23%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-10-31T16:39:19.529Z"
   }
 ]
