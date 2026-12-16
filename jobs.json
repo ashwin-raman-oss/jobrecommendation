@@ -1,5 +1,128 @@
 [
   {
+    "id": "dzFDcXlyejhEREZhcUJ1YUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWE5NVWtaV1FtMVpNMkpEWldzNFJFeFVNalpITjI1b2NXZHZjSHBCZFV0RFRGOXZRM1J3T1hoc05uWk5TRGR3VUhoTFJYcEZTbmxYVWpobGREWk9jWGhJTkZsSlJpMWZXSFJsWjBoek1rbHBUSGw2UW5KZlkwTklSbXRaWW10TVNGaFVSMHd6TmpSblJrVlNiRXRIYXpGME5rUkZMUzFtUjJGSWMwaE5YeTB4Y2pSMlJYUVNGMHgyWTJsaFgxOTRUR0Y2YW5samExQXpVR0pITmtGM0dpSkJTRTR3UlRkSFIzRm1WSG80V21KalEzQkpkbVU1UjFKRVQwOVhZek00TjBwbjpkYjEyNTQ3Mw",
+    "fingerprint": "product manager source line couplings|danfoss|-5rksvz",
+    "title": "Product Manager, Source Line Couplings",
+    "company": "Danfoss",
+    "location": "Utica, New York",
+    "locations": [
+      "Utica, New York"
+    ],
+    "remote": false,
+    "posted": "2026-12-15T23:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-source-line-couplings-at-danfoss-4502799114",
+    "source": "LinkedIn",
+    "score": 35,
+    "reasons": [
+      "Positioning fit (platform, supply)",
+      "AI signal (AI)",
+      "Resume fit ~17%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-16T20:40:16.105Z"
+  },
+  {
+    "id": "NGx3Z19YQW1keGJCdkFnaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblUxVjAxZlZVZGtha3RWZWtoS2VrTk5XRzFEWjBWM1ZuTTFSSE56YzBOalowbHhhbXBDVERaaVlYQmlVREJuYzBoRFMybFBRalIzTjBGeWNHTk9hbXRMWDBsbFQzVkJPVzFGVEY5d2RqZ3hXa0k0TlVaNlJYZEdhRXBQZW0xR1IydzRUMGcyVldaNGRUTkdSM1l5WjNOb2NVOWlkMHRQYlY5blgxaEhVV1JHTW05RFZVRVNGMHhtWTJsaE9GUnNRblY1WW5ObFRWQm5aVXhuY1ZGakdpSkJTRTR3UlRkR1MyZFpaRWxVYjJ0MVowaGxaMVZuU0U1UFduZE1TMlpCTjFKMzo3YmI3ZTk5YQ",
+    "fingerprint": "senior digital product manager|clearview federal credit union|-7aa35u",
+    "title": "Senior Digital Product Manager",
+    "company": "Clearview Federal Credit Union",
+    "location": "Coraopolis, Pennsylvania",
+    "locations": [
+      "Coraopolis, Pennsylvania"
+    ],
+    "remote": false,
+    "posted": "2026-12-16T04:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-product-manager-at-clearview-federal-credit-union-4503031620",
+    "source": "LinkedIn",
+    "score": 41,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, operations, vendor)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~23%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-16T20:40:16.104Z"
+  },
+  {
+    "id": "eVgybjBfVkVmOHVfUEJNWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVEzWkVONWExUndUWGhVUnpGVVduWTJZVXQ0VUdwTVgxbE1ZMmxrUldJMGFrUkNXRjk0Uldod1JGZGtNV0ozT0hJNGNFSkxaakpQTkhGaFp6SnlkRzVKWlRkT2RYWkRTeTFUVDJFME1sQlVhWFpXU1dOc2NWTXdUV0ozVldoM1NGQmxkbFJhU2xSdFJscGxSazA1UTFnNU9YZzVlREV6TFRKRmRUQk9WV1JyV2tsRk5XWVNGMHhtWTJsaE9GUnNRblY1WW5ObFRWQm5aVXhuY1ZGakdpSkJTRTR3UlRkSGEyZEdWMkl6U21GdVJTMDRNa3hGV1dkNVRsUXRRV0ZDV0dWQjpjYTJhZTY1ZQ",
+    "fingerprint": "senior principal product manager enterprise cloud hybrid offerings|docker inc|2yyd0r",
+    "title": "Senior Principal Product Manager, Enterprise Cloud & Hybrid Offerings",
+    "company": "Docker, Inc",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-15T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-principal-product-manager-enterprise-cloud-hybrid-offerings-at-docker-inc-4502778734",
+    "source": "LinkedIn",
+    "score": 73,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, operations, network)",
+      "AI signal (AI, agent, RAG)",
+      "Resume fit ~18%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-16T20:40:16.103Z"
+  },
+  {
+    "id": "V0xTVm9ULWVMcW1TUmt2T0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVlJLTmtkS1duaHVMWEZNZWtGVUxXSnNjR1V4UlhaNU1tWTBjemhTTVdGVFoyOWFTblZaZVVObFZGTnRNRjlhTlZWVFMyRjJkMkpmYVRWb1NFaDZaSE5WYzI4emMzQlVTVVZYWVVaUFdHeEtRMnh0TWtwT1VVZGtZMkU0YkdseFltdE1RUzFWYVRWNmFucFFkVnBuUVZFd1ZrVTFUVEZRVFVaSWVFcEpOR0l3WTJ4SE9VMFNGa3RmWTJsaFgwTmlSWEJUZW1kTVVWQjVkRWM0UzBFYUlrRklUakJGTjBZMmIyd3pVbXBLVXpkWWRGUTFkR2hUYkhjd1RubDNiV2R0YkZFOjE4YTZjNTZm",
+    "fingerprint": "technical product manager automation rules|billee ai|-2zjamu",
+    "title": "Technical Product Manager, Automation Rules",
+    "company": "Billee.AI",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-16T05:00:00.000Z",
+    "salaryMin": 150000,
+    "salaryMax": 180000,
+    "url": "https://www.indeed.com/viewjob?jk=4c569b084351a47a",
+    "source": "Indeed",
+    "score": 67,
+    "reasons": [
+      "Positioning fit (platform, operations, SaaS)",
+      "AI signal (AI, ML, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~17%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-16T20:40:16.101Z"
+  },
+  {
+    "id": "V1RoelhLal9SLUFLVjJDbkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVGN3UkhaaWFFdG1RV2hXZEc1ZllrRk9SMWhuTTNGUFUwZEtUbE5yT1RSR1NWcHJNbmR2WkhsZmIzUmtSVzlsVVhaRU1XSjRTbFZTUTJReFNtTnhVV28xYW1KeFYzSm5TV1JNVTFaSmEwRnFjSE51V0VwelVVUnRiVWs1UkdsTE5WVXlTVmxzZDJGdVlXWjRUbGRZZFdSQlYyRklOamhFWmtkSGRsUmhUVFJCTjNNM05GZ1NGa3RmWTJsaFgwTmlSWEJUZW1kTVVWQjVkRWM0UzBFYUlrRklUakJGTjBWTWEwNXNjWHBsTlhaNFFVUXRVRWRaUXpodWFqWkRXRzVVY0djOjdmYmFjNWEw",
+    "fingerprint": "technical product manager ai agents remote 250k 350k year|synthires|1imn3x",
+    "title": "Technical Product Manager – AI Agents (Remote | $250K–$350K/year)",
+    "company": "Synthires",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-16T11:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/technical-product-manager-%E2%80%93-ai-agents-remote-%24250k%E2%80%93%24350k-year-at-synthires-4501163541",
+    "source": "LinkedIn",
+    "score": 52,
+    "reasons": [
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI, LLM, agent)",
+      "Resume fit ~18%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-16T20:40:16.100Z"
+  },
+  {
     "id": "MlhMNU1Rd0ZLdUZDYjhmcEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVjlWWkVkMFJWUXRZM0pqUmtoSVozTmFNakZQVlc5cWJEQjFPVWswWTNkU2VrRTFNa0ZKZFdKNVdUZDFTRVJuU0d4c1gxQjJVWGxWUVUxaU5HTkZTMjVYZEY5Q2FHTmZSVm81Vm5GcFJrMWhSVFF5VGxaemJGaG5UWFJPVlVRemJtbEtlamRoTkRGMFlsSmxlVXQ2YW5aUVNqSlpUMGRMT0hJeVpTMXRlak53ZDJKcFJsWVNGMk5EUldsaE5uSnlTWFpsZVRWT2IxQjZjR1V5WjFGSkdpSkJTRTR3UlRkR1JERmlaVWR3V0ZsdmIxbHVkVGRQWjFsd2JVSjJXV2N3YjNkUjpjMTFmYWQyOQ",
     "fingerprint": "senior product manager fiat fcm|crypto com|-ng918w",
     "title": "(Senior) Product Manager, Fiat & FCM",
@@ -4804,131 +4927,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-04T19:13:03.226Z"
-  },
-  {
-    "id": "V1BHeVl0aElWX01PQmxaaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV051Y3pWWlJuVTFPR1YxV0c5NFgzQjZjSHBhVFhsNk5HdzVjV1YwTkVaWWVVMVBORGhSU1dKcU56ZFdhRVJZZW5kcU1HTkxMVTlhVTJ4MlRFUkZUV3BQY210RFozcHdTSGRqTm1weUxVbHFhblJtUVc0M05rc3dRelpRUm5NNVVVNUNMVE0xVUhkcGNXZHhhMGhrYzFreGRWUnlUSFI2TURGMWNrcDZZbHBDYUc5RVl6QVNGM1ZKVUhKaGNFOWFSRjltV1RGelVWQm9URFpJYjFGakdpSkJTRTR3UlRkRk56RnFObTV0WDBJemJ6VlFaMkV6ZWpoWVZXZHRkRE4yUldWMw",
-    "fingerprint": "senior product manager identity|anduril industries|xmqxok",
-    "title": "Senior Product Manager, Identity",
-    "company": "Anduril Industries",
-    "location": "Costa Mesa, California",
-    "locations": [
-      "Costa Mesa, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-03T20:00:00.000Z",
-    "salaryMin": 167000,
-    "salaryMax": 222000,
-    "url": "https://www.indeed.com/viewjob?jk=3d217cba47d465a6",
-    "source": "Indeed",
-    "score": 38,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations, vendor)",
-      "AI signal (AI, agent)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.224Z"
-  },
-  {
-    "id": "SXlEWC0tUXY2QWdpRTQ2c0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkIzZFRGRllUZHljbkpHVVhWNGVVNDRaR2R0YTJWSlVrOXZTVFZQYW1ORGVISjJUV1ZsU2xKblR6WjZXSE5GUzFGclMzbHlOVEJYTW1wUVNtY3dkalkyUzI1RWFsOUlURlZRYlhWSmVWUjJjSFZZT0ZaU1JERTBWVk4xU3pGWVkzUkJYMmt0UldObVFtVXRkVXhLTUcxdlducGxkVUZTVm5OcVdubEdYMUU1VGtwWk5uZ1NGM1ZKVUhKaGNFOWFSRjltV1RGelVWQm9URFpJYjFGakdpSkJTRTR3UlRkR1VUZDFhMmMxV1hGV1JGVXpWRmc1UzJSclJGWnJRbHBJVDFWMw",
-    "fingerprint": "senior product manager prepaid product development|u s bank national association|-6ime79",
-    "title": "Senior Product Manager, Prepaid Product Development",
-    "company": "U.S. Bank National Association",
-    "location": "Hopkins, Minnesota",
-    "locations": [
-      "Hopkins, Minnesota"
-    ],
-    "remote": false,
-    "posted": "2026-11-03T22:00:00.000Z",
-    "salaryMin": 170255,
-    "salaryMax": 200300,
-    "url": "https://www.indeed.com/viewjob?jk=4bbdf02d261fcba1",
-    "source": "Indeed",
-    "score": 39,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (operations)",
-      "AI signal (AI, ML, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~21%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.223Z"
-  },
-  {
-    "id": "Z0VKdVk2WVViNVdvOXZyOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGh0T1ZCZmEyNVdhRWQwVERCd2QzY3lRbEV3YWpGSmVVdzRNMjAwVGpKWmVtbGtWRUpLWVdGWVptYzJORnBMVEd3MVgxTnhhVkE0TXpsQlpHZzFUMmRzUlRKZlZXSkJWbnA0TVU1UGFXTlFaR2Q2UzNGNGIxa3lZV3gwTVhkUmFFODVURFp4UWkxNFJtRXhkME52UzI5SE9WZFlTbGhPUzJ0cGMyOTJhM0V6VTNWTU1qTVNGM1ZKVUhKaGNFOWFSRjltV1RGelVWQm9URFpJYjFGakdpSkJTRTR3UlRkR2VIbHVUVzh0ZUVaSWNVcFhOM0ExWnpSSU5tOVJTVTg0VjB0Qg",
-    "fingerprint": "senior product manager|kellymitchell group|-cupetv",
-    "title": "Senior Product Manager",
-    "company": "KellyMitchell Group",
-    "location": "Orlando, Florida",
-    "locations": [
-      "Orlando, Florida"
-    ],
-    "remote": false,
-    "posted": "2026-11-03T23:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-at-kellymitchell-group-4487053978",
-    "source": "LinkedIn",
-    "score": 33,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (operations, vendor, workflow automation)",
-      "AI signal (AI, agent)",
-      "Resume fit ~20%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.222Z"
-  },
-  {
-    "id": "U0k5Y0xlUElrWE1seTZybUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXaTF3UVZWRVVHbGFaUzFyUVdWblpWRktZM0ZuV0VWTWR6WlhaVTFCUVdOMU1IQlhOWEpUTFZneWRHSnhNa1JUZWxsUFJtbHVhWG94Tm5CQ1FqSnBVRGh5ZFVKNVNqQTJia2N4ZDNSNllUSXdNSGxuZUhSTWNtMXRkbHBCU0U5cllsZFpZa2xxTTAxUk9IZFVZMFJsT0dWUlpGTlRlbWhzUVV4VU4xbFFSVmR6WVc1dGQwZ1NGM1JKVUhKaGNGaGZTVWwxU2pGelVWQnBOalpqYjFGRkdpSkJTRTR3UlRkR1YxZHhSRzlhTm04d2RFSlRPQzFOVDBNM1pVVnZXblkyZFVsUg",
-    "fingerprint": "product manager digital experience|zurich cover more|yocvjz",
-    "title": "Product Manager - Digital Experience",
-    "company": "Zurich Cover-More",
-    "location": "Schaumburg, Illinois",
-    "locations": [
-      "Schaumburg, Illinois"
-    ],
-    "remote": false,
-    "posted": "2026-11-03T23:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-digital-experience-at-zurich-cover-more-4486312168",
-    "source": "LinkedIn",
-    "score": 7,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.221Z"
-  },
-  {
-    "id": "cXBna2VWMW5pb3JGV0pzRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3Q1VG1Gc2JXVlZTV3czWVVRMGFVY3dMVEJaWVVGamVuWndORTFPUVVWUGJUSktZMFp0V0drMFIwNHlMWHBZUzJ4eVJrdG9WbXhwWVZkMGRHYzFVVEp0ZGxwTk1XaE5NV2wzVlRCUFJIUmFObFJCV201SVYwMHROamxXUlVOMUxYbG9SbXBuZG5kQlMzQnhZVXAzY21nMGVIWTRZVVphV0RsNlVFTTVlbm8yVkZOM2RFWVNGM1JKVUhKaGNGaGZTVWwxU2pGelVWQnBOalpqYjFGRkdpSkJTRTR3UlRkSGREbFBiWEJNTmtrNVVFMWZkWEpVVG5kVlkyVkphRXRFTTFKMw",
-    "fingerprint": "project product manager|integrated resources inc iri|-kcvvx6",
-    "title": "Project / Product Manager",
-    "company": "Integrated Resources, Inc ( IRI )",
-    "location": "Irwindale, California +1 more",
-    "locations": [
-      "Irwindale, California",
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-03T21:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/project-product-manager-at-integrated-resources-inc-iri-4487048512",
-    "source": "LinkedIn",
-    "score": -1,
-    "reasons": [
-      "Positioning fit (vendor, enterprise)",
-      "AI signal (AI)",
-      "Resume fit ~12%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.219Z"
   }
 ]
