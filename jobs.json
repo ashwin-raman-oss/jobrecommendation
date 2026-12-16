@@ -1,5 +1,206 @@
 [
   {
+    "id": "MlhMNU1Rd0ZLdUZDYjhmcEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVjlWWkVkMFJWUXRZM0pqUmtoSVozTmFNakZQVlc5cWJEQjFPVWswWTNkU2VrRTFNa0ZKZFdKNVdUZDFTRVJuU0d4c1gxQjJVWGxWUVUxaU5HTkZTMjVYZEY5Q2FHTmZSVm81Vm5GcFJrMWhSVFF5VGxaemJGaG5UWFJPVlVRemJtbEtlamRoTkRGMFlsSmxlVXQ2YW5aUVNqSlpUMGRMT0hJeVpTMXRlak53ZDJKcFJsWVNGMk5EUldsaE5uSnlTWFpsZVRWT2IxQjZjR1V5WjFGSkdpSkJTRTR3UlRkR1JERmlaVWR3V0ZsdmIxbHVkVGRQWjFsd2JVSjJXV2N3YjNkUjpjMTFmYWQyOQ",
+    "fingerprint": "senior product manager fiat fcm|crypto com|-ng918w",
+    "title": "(Senior) Product Manager, Fiat & FCM",
+    "company": "Crypto.com",
+    "location": "New York, New York",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "posted": "2026-12-15T12:00:00.000Z",
+    "salaryMin": 170000,
+    "salaryMax": 230000,
+    "url": "https://www.indeed.com/viewjob?jk=81e62e570ed70279",
+    "source": "Indeed",
+    "score": 72,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, B2B, network)",
+      "AI signal (AI, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~19%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.719Z"
+  },
+  {
+    "id": "SXlEU3otYjVmbHpseDI1MkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakJ3T1RrMFFtRm5ha2cwTmtSV05sQXphVEptYlVkeFNqbHhVazFQYm1neVRIQTNXRlpRYkVGeWFFMUJUWGx6VW1KWWJFMUpSRkkwUkZGcFNXNVlhVzlLTTJ4V09HTmpkMTh4VDI0MlVGZFdjbkJWYmtKYWNYRjJRWEJwVGpJNVlsOXRXRzVuYldoMFdFZGpaMkp0UWtGVE1qUnNTVUZCV1RCMVNFVnNTMDFGVm5kcVZXc1NGMlpEUldsaFgwaGlUV0ZwZUhGMGMxQTVYMDltTFZGSkdpSkJTRTR3UlRkR2RtWk1kV1p5VldoWGRtSk1lRXMwV25RelVreEZkMEZVWDBObjplNTg2NTRmMw",
+    "fingerprint": "group product manager|toppan merrill|-wykxp2",
+    "title": "Group Product Manager",
+    "company": "Toppan Merrill",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-15T17:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/group-product-manager-at-toppan-merrill-4501813066",
+    "source": "LinkedIn",
+    "score": 69,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, SaaS)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~20%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.719Z"
+  },
+  {
+    "id": "QjNnNE9hQktKR2Q0TmRqckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmN3WWpSNlYzaG1SRWhEZVRaVmNEUlJiRnBGT0ZKU01XNVVUWGg0VUY5cWMzTXRTakF5Y0Znd1pIQTBWRXRMYWtOSWQxQjJlR05qYjJkM1FtWTNlbHA1T0hNMmFucE9aMHQzWXpWMFZXOXhibmR1VldJM09EQkNkRFF0WVVSV2FrWlliMDlaUms5a0xXaG1iVzE2Tld3d2JUQkZhMFJXZDBJdFIyOURSR2w1YW1ZelZrMFNGMko1UldsaE5IbzFSVGRoYURWT2IxQTVObE56WjFGWkdpSkJTRTR3UlRkRmVGbHFVV1UxY2pjMFgxTlBOSGhvZEdadlIwMXNkR3RwTVhsUjo2NjlmNTY0OA",
+    "fingerprint": "senior product manager digital laboratory platforms|thermo fisher scientific|-7q0tys",
+    "title": "Senior Product Manager, Digital Laboratory Platforms",
+    "company": "Thermo Fisher Scientific",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-15T11:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-digital-laboratory-platforms-at-thermo-fisher-scientific-4500701942",
+    "source": "LinkedIn",
+    "score": 73,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~29%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.718Z"
+  },
+  {
+    "id": "bGtWUVJHUXhqMEQ4VHZidUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXRwTjJ0S01IVjNVak5HVXpneGVXODRaM0EwZVhnMGQyVlJlbkJUT0RCQk4xOVZkbGx5V2pjNWNsZHBTMUJ1U0hoM2NWOHRTalJ0WWtKZmQzUXRhR3huYTNWTVEzZElUakZpYkdaellXOUlVelpXUlU5T1FUVjRNakEwZWpOVWQxODBNblJ5ZFcxNlUzZG1hbTlvYkRWdVpGcHNkMnRuTkdSMloyMVJXbGhCZVhKdU1HZ1NGMk5EUldsaE5uSnlTWFpsZVRWT2IxQjZjR1V5WjFGSkdpSkJTRTR3UlRkSWNuZ3pjREJTTkcxWVNqQlJWM0J4TTNSelUzWTBWRU5oZUZkQjo3MTYwZjY5ZA",
+    "fingerprint": "sr product manager global loyalty rewards|visa u s a inc|-kwq0v",
+    "title": "Sr. Product Manager, Global Loyalty Rewards",
+    "company": "Visa U.S.A. Inc.",
+    "location": "Highlands Ranch, Colorado",
+    "locations": [
+      "Highlands Ranch, Colorado"
+    ],
+    "remote": false,
+    "posted": "2026-12-16T00:00:00.000Z",
+    "salaryMin": 154000,
+    "salaryMax": 289000,
+    "url": "https://www.indeed.com/viewjob?jk=d7c9b38f7f927289",
+    "source": "Indeed",
+    "score": 32,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (operations)",
+      "AI signal (AI, GPT, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~15%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.718Z"
+  },
+  {
+    "id": "SFBMOWZ6ZDcwTUs1R09LM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGRWVVc5U1psOWlOV1pRTWs5ME5sSjZOR2gwV2xWMlNubzNNV013U201cllsWndNVFpxU2tNdFJUQnNaMFZDWVZZMGJsaHRORjlvWHkxS2JsUXllbmhmUkY4NGVYcFNXVzVRYWtrdFYxUnlNazVqV1RjNWFrMUpjRWN5VnpnNFNYQnpObEp4Ym5ob1NIaExaVlZhZVd3eWFEazRVemhYTURoU1gybHdjVmRXV0hBd1JYQVNGMko1UldsaE5IbzFSVGRoYURWT2IxQTVObE56WjFGWkdpSkJTRTR3UlRkR2NqRkZabVJMZEVkRFRYZDVjVGwwVDFocllVUXlWRkZQVDNsUjo1NmI3MjY0ZQ",
+    "fingerprint": "senior product manager high speed serial test solutions|teledyne technologies incorporated|-1qylqq",
+    "title": "Senior Product Manager, High-Speed Serial Test Solutions",
+    "company": "Teledyne Technologies Incorporated",
+    "location": "Milpitas, California",
+    "locations": [
+      "Milpitas, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-15T14:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-high-speed-serial-test-solutions-at-teledyne-technologies-incorporated-4500316886",
+    "source": "LinkedIn",
+    "score": 14,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (operations)",
+      "AI signal (AI)",
+      "Resume fit ~16%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.717Z"
+  },
+  {
+    "id": "c2dhZFNoRndzNTBCcElJX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbUU1Y0ROdFQxbEJaV2xFTlVWTmNsZFhWRFpQVHkxS0xXUlRaMnhXYVhCNVZWbGhZMFIyZFVOU1VIbHRjV2czVTA5VGJEZEpRMVJWZWxGc1RsQmpZVTFSWjNGalpEbDNaekp3UW05TU5YcElPSGxoZHpodFVVY3hkWFZzTmtaWlZEbHhlWEJWWVRoa1VtNXBaMFJuVlZkR2JrUnFYMFF0WkV0a1lrSjFORmx0ZHpWNlMzb1NGMko1UldsaE5IbzFSVGRoYURWT2IxQTVObE56WjFGWkdpSkJTRTR3UlRkSE1VYzBTbll5UW1JeGJHRlBlVEZOT1cwNGRHMWllVEZoY0hkbjplMGJhZWU0NQ",
+    "fingerprint": "principle product manager security solutions|t mobile usa inc|qc9m5q",
+    "title": "Principle Product Manager, Security Solutions",
+    "company": "T-Mobile USA, Inc.",
+    "location": "Herndon, Virginia",
+    "locations": [
+      "Herndon, Virginia"
+    ],
+    "remote": false,
+    "posted": "2026-12-15T23:00:00.000Z",
+    "salaryMin": 140000,
+    "salaryMax": 302000,
+    "url": "https://www.indeed.com/viewjob?jk=f9d2940f59d1b079",
+    "source": "Indeed",
+    "score": 17,
+    "reasons": [
+      "Positioning fit (network)",
+      "AI signal (AI, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.716Z"
+  },
+  {
+    "id": "OUtzYjIxbEVqWEJjaGVBMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXhDY0dkdmNsTnlUMTl4TWtoak4wMVBOV3RaV1RKSlUwUlhXWEI0YTFaQ1UyeEtibVptVVhaT1UwY3lNVWQwVjJOUFMwZENhMDVZYXpWb1JYUklOM0J6YVZaNGIxRjJVMjFpWm1GVWNXcEhlRGhTVlRkbFoxUlRjVlo1VUZSVk5XNU9OM3BFUVcxd1UzWllSak42TkUxek1IaGliVzF3ZUVWQ2MxWlJTVkZuWlZFM2JUa1NGMko1UldsaE5IbzFSVGRoYURWT2IxQTVObE56WjFGWkdpSkJTRTR3UlRkSWNEVXpZWGw2VERkaU16WlNTREZLYW05SVNFTTJiSEpaWWpabjpkODVhNWM1Zg",
+    "fingerprint": "product manager field enablement google cloud agentic applications|google|-laq8ej",
+    "title": "Product Manager, Field Enablement, Google Cloud Agentic Applications",
+    "company": "Google",
+    "location": "New York, New York",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "posted": "2026-12-15T16:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-field-enablement-google-cloud-agentic-applications-at-google-4501481625",
+    "source": "LinkedIn",
+    "score": 85,
+    "reasons": [
+      "Target company (Google)",
+      "Positioning fit (operations, enterprise)",
+      "AI signal (AI, ML, agent)",
+      "Resume fit ~17%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.715Z"
+  },
+  {
+    "id": "U24xYmVjSkZFTXlZc1M3dUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEZVYkhsSlozVkdhVzFEYzJ4QmFVRXpXUzFCVW1SWWREVXRUWFpQVEdKcVlWTmhURXRHTUVwR1pUVTNhWE5MTUhoVWMxRmFWMlpLTmtOa2RXMUZNa2hRVms1TmEyMDNaVkZZTFZBMmFWTkZNSEpoWmxWSGVsZHpXRlJGTjJGWU9EUnJiSFZtYUdoUVpUQkZkMFJ3YWpVeGVVNWZNMWhLWlZWVFpXaHFVMnRMVlRnMFZYWVNGMko1UldsaE5IbzFSVGRoYURWT2IxQTVObE56WjFGWkdpSkJTRTR3UlRkSVFsWmpWbmt0ZUZWSFkzbEtjMmQ1Y0RacVkySTBTVWhrWkc1QjpkNzkwZWZmNA",
+    "fingerprint": "liquid product manager washington|caris mpi inc|g61jf2",
+    "title": "Liquid Product Manager- Washington",
+    "company": "Caris MPI, Inc.",
+    "location": "Washington, District of Columbia",
+    "locations": [
+      "Washington, District of Columbia"
+    ],
+    "remote": false,
+    "posted": "2026-12-15T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=0c94706c370e5ec2",
+    "source": "Indeed",
+    "score": -1,
+    "reasons": [
+      "Positioning fit (platform)",
+      "AI signal (AI)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-16T05:28:29.714Z"
+  },
+  {
     "id": "VkRlRm5EQ1Z0RDcwNWk3ZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGhNU2pOeFV5MW5UbE5OWjFGdGIyUmlNMDh4ZWxkR1dHWjFkVEZaU0hBMVJYQk9lVEZOUVZkdFprMVlORWQwTW5wNFpWaG1hbkpCU2pWbU9GbEZlVVJRVGs1WldrMHRNR3A2Vm1VNGFrcHdNbGxCWjJKTFEwMWZSVkJ3YlhkVWVrVlpUMnB1TUhoV2NqTmZTRkpxVG10RlJqRlBia2h3YTBGWFdrMDRhVWRuZVVOVlRYb1NGekJuVldoaE9HSnRTR0ZUYW1oMlkxQjNUMWRYZFVGWkdpSkJTRTR3UlRkSFQyOXdabEpGVEhsak9YWmpUVWRtV0dWRGJrUkVSMnhTWTFCUjplNTMyM2E2NA",
     "fingerprint": "product manager document ingestion integration|bank of america|-pt5zfu",
     "title": "Product Manager, Document Ingestion & Integration",
@@ -4729,205 +4930,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-04T19:13:03.219Z"
-  },
-  {
-    "id": "YU1MVVNZQ2Y3MWs2bkN1ekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUpPV21aR1dEUkdRM1JtZG10RFJERlBUa2MyV1VJd1RrMXpWM1p1WWs5eU5IQjVRWFpFU0ZseFRUUkdiek53ZGt4NlprazFjRXB6WmxCUU1FbzNZVkF0TldaT2JFMHRWa0ZaUzB0VE9UbFNOVW95YzNOZmNVa3hNSGd6UjJocVZFRm1MVkpwTFRkR1NqQnJhbnByVDNFMlJHNUhTMGhwT1ZOamJHSnhUWEpSYmpKcFRUTVNGM1JKVUhKaGNGaGZTVWwxU2pGelVWQnBOalpqYjFGRkdpSkJTRTR3UlRkR1NteE9OMGg2TlRoT2JtcFJZMFpzUzNCeFpHWkliVlpFVnpaMw",
-    "fingerprint": "product manager new vertical ex founder or ex private equity|kovo|-k1frsc",
-    "title": "Product Manager - New Vertical (ex-founder or ex-private equity)",
-    "company": "Kovo",
-    "location": "Austin, Texas +1 more",
-    "locations": [
-      "Austin, Texas",
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-04T04:00:00.000Z",
-    "salaryMin": 180000,
-    "salaryMax": 270000,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-new-vertical-ex-founder-or-ex-private-equity-at-kovo-4487206656",
-    "source": "LinkedIn",
-    "score": 57,
-    "reasons": [
-      "Positioning fit (vendor)",
-      "AI signal (AI, agent, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~24%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.218Z"
-  },
-  {
-    "id": "c1BMekdxc2xlcHctUmpTb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzFDTjJKeVowNU5ZbmhTVFVaeU9IWXdkRWxUZFhscU1tUkxVREU1ZW5CVmJrVnJaazUwZGtGeFJWbENTakZSYlRsaGNuRkJPWFYzYUROUFFVWXhkRk5MYzBJNUxWOWtabWsxZVVZeGMyWnphbkk1TkVOM1JURk5WemN3YjA1M1ZHbGpkbW96ZDFKYWVua3dWVEpEVFhoSlZtdE9kR1JXT1daMllWQlNNVVk1WWpaSGNsWVNGM1JKVUhKaGNGaGZTVWwxU2pGelVWQnBOalpqYjFGRkdpSkJTRTR3UlRkR1EyZzFjVjkyWDBoRU1WUnBXVkZwTlhScVoyZ3ROalI2TW14Mw",
-    "fingerprint": "product manager chain|kiss products|esvqfl",
-    "title": "Product Manager, Chain",
-    "company": "Kiss Products",
-    "location": "Port Washington, New York +1 more",
-    "locations": [
-      "Port Washington, New York",
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-04T09:00:00.000Z",
-    "salaryMin": 69000,
-    "salaryMax": 137000,
-    "url": "https://www.indeed.com/viewjob?jk=2951382a30e9cd07",
-    "source": "Indeed",
-    "score": 42,
-    "reasons": [
-      "Positioning fit (operations, supply, enterprise)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~19%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.218Z"
-  },
-  {
-    "id": "NGlDYW84VEpTeE9BX3dXN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbUpPV1VwSUxYQlpSbEZMVTBkUVlrNDVURTVhZFRWUlgyYzNibWN6YzNaWFprUmthMjV3UjJaS2RWVkpZVU56TUVvelZrVnZWbUpKYjJwR01GQTJNMFl5VFdaRmJqRnNUWE4wYW5CaGJsRlBRVFZtVUdaNlJEYzRZbUZVWW5wVU1FNWZkRWRTUzFKcGIydFNXRUZUYTB0RlZrdDJVM2RXYUhKRlJsTTBValZUV0dsS2JHY1NGM1JKVUhKaGNGaGZTVWwxU2pGelVWQnBOalpqYjFGRkdpSkJTRTR3UlRkSU9WcG9lbHBMV2pOblpWbzNVM0ZqYnpSTGMyVnZORFJCT1U5bg",
-    "fingerprint": "antenna systems product manager|yoh a day zimmermann company|-p8oosy",
-    "title": "Antenna Systems Product Manager",
-    "company": "Yoh, A Day & Zimmermann Company",
-    "location": "Alexandria, Virginia",
-    "locations": [
-      "Alexandria, Virginia"
-    ],
-    "remote": false,
-    "posted": "2026-11-04T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/antenna-systems-product-manager-at-yoh-a-day-zimmermann-company-4487091160",
-    "source": "LinkedIn",
-    "score": -8,
-    "reasons": [
-      "Positioning fit (network)",
-      "AI signal (AI)",
-      "Resume fit ~10%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-04T19:13:03.216Z"
-  },
-  {
-    "id": "RHFaYWRjaFBGYkJpMUlJSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUZJYjJwYVVFUmFSV2xMTlV4dVMwa3RjR0oyWmpOWFMydDFiR05YVDBVNGNGVnBaVW8zWm5oVFNqTkNPSGhVY2tzeVpYbHFNVloxVm1weE1YVk5RM0pMVWpSR1V6Vm1NMTlwYW5CelNWWktkbWhYUWxCNVkybEhTVWhQUVhOVlNsVnhkMGd3VDNKT1RsaDZkVXBMWlRkdFFWWmlNMGhmTVVGRFozTnJPR1J1V21jNGJuUVNGMGQ1TjNGaGIwOHRRVFpQWjJoMlkxQmZjbDlaTmxGWkdpSkJTRTR3UlRkSWJGWlRUVGhZWWpKNk56WnVNbk5tU25jNWNtcFdaRGN5VGt4bg",
-    "fingerprint": "group product manager revenue platform|adyen|3znsn0",
-    "title": "Group Product Manager, Revenue Platform",
-    "company": "Adyen",
-    "location": "Chicago, Illinois",
-    "locations": [
-      "Chicago, Illinois"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T23:00:00.000Z",
-    "salaryMin": 235000,
-    "salaryMax": 317000,
-    "url": "https://www.builtinchicago.org/job/group-product-manager-revenue-platform/12023072",
-    "source": "Built In Chicago",
-    "score": 87,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, B2B, enterprise)",
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~27%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-11-03T18:55:29.244Z"
-  },
-  {
-    "id": "R1hnRE1fQzRtdDhGZmM4VkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3RDYjJWWmRGSkVka1pOVUV4WVVHOU1SVWd3YzNRdFpYbERXRWREYjBkclZqTkxaWGxMZUdsNU5tMWZTelJTUkZKVU0wWlBPUzFwVUZvNFNqZEhaRmx3WmxGWU5HRlNVbVZ5V1ZGd2NGQk9WVGRoWVRsMUxVbFVSVmw0ZDNsb1FucDBXVEpHTjNoSlEwRjVXbFkwUkVOR1RGRkdXbXAxYVhsclZXUkdXRVYwUjA5SmJHVVNGMFpwTjNGaGNHWXlUbUZRVjNKMVJWQm5Tako0T0VGdkdpSkJTRTR3UlRkR2FqQlVkRFJ3YlhSVlRrWlBOVVpHUkc1U1VHazROVXN5U1cxbg",
-    "fingerprint": "senior ai product manager|formativgroup|-kd2y0k",
-    "title": "Senior AI Product Manager",
-    "company": "FormativGroup",
-    "location": "Phoenix, Arizona",
-    "locations": [
-      "Phoenix, Arizona"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T22:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-ai-product-manager-at-formativgroup-4486455451",
-    "source": "LinkedIn",
-    "score": 35,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, LLM, agent)",
-      "Resume fit ~22%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-03T18:55:29.243Z"
-  },
-  {
-    "id": "ZDB3QndVVTctdUFnMnQ5bkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1JLV0VsNVJFMDVlalJhWTNGRGRYVlVlV1k1VDJkTGN5MTRWaTB3Ykdjd1EwTmlWVm93T1RCaGQzcHRha2RCYTFJMGRUUlVTMlpaV0ZwelNVbGFaMjFKTlZKVlpUaE1VbWhxU0VsUVNGRk1XbmRSUWtwMVJtWm5NbEZRWkdsRFpsOXhXRWxuY1RkeU1FODJUa3BSZUZsa2FrcHdTR2hCWWtVeFYwaHhhazB4Tm05S1NIQVNGMFpwTjNGaGNHWXlUbUZRVjNKMVJWQm5Tako0T0VGdkdpSkJTRTR3UlRkRlUzSlpNWHBaVEU5MGNscFhWbGh5T1RZeUxVZHRWakIyUTNGMw",
-    "fingerprint": "senior product manager upstream marketing lead remote|bausch health|we0y5q",
-    "title": "Senior Product Manager-Upstream Marketing Lead (Remote)",
-    "company": "Bausch Health",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-03T07:00:00.000Z",
-    "salaryMin": 132000,
-    "salaryMax": 182000,
-    "url": "https://www.indeed.com/viewjob?jk=37572753788d9bbb",
-    "source": "Indeed",
-    "score": 62,
-    "reasons": [
-      "Senior/Group title",
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~17%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-03T18:55:29.242Z"
-  },
-  {
-    "id": "aU1zNmFwNDR2UWh5S2hFNUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV05MUkZwZlJXZFVTVXRwZEdwMFRYaExhblJEY21nMGFYVnBZbmRSTlRGUVVYZDZWbEZ6YTIxRloyMXFOR3hMUW10cldsSldUbEJ4ZEZwNGMyUjVURkJxUkVSNVlWRk9Ta3RGWTBreWIzUjJkMXBKYm1sa1MzVjNWemRaUlVabWVEVlNWVWhSZVRWaU1saEJSRlJMTVdWSlVuQmpjREJXZVVKNGVXcHdhMGxKYm1wdk1Hd1NGMFJwTjNGaGRrdHJURTV4WW5CMFVWQnRZMnBHZVVFMEdpSkJTRTR3UlRkRlptcFJXRXAxVUZGVGFVdExWbWhIYm5aSVJHNVRjR05OZDAxbg",
-    "fingerprint": "product manager ads product brand|snap inc|a029yz",
-    "title": "Product Manager, Ads Product - Brand",
-    "company": "Snap Inc.",
-    "location": "New York, New York",
-    "locations": [
-      "New York, New York"
-    ],
-    "remote": false,
-    "posted": "2026-11-02T23:00:00.000Z",
-    "salaryMin": 178000,
-    "salaryMax": 313000,
-    "url": "https://www.builtinnyc.com/job/product-manager-ads-product-brand/12023732",
-    "source": "Built In NYC",
-    "score": 45,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~17%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-11-03T18:55:29.241Z"
-  },
-  {
-    "id": "c0VqMmJXTWFGLWtUMThsM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXh6TlhOMlFrWjVSVzFHUzBZMGRFWkxMV00yVTNaSmVtMU1TRkJIY1ZObVFsRktjMHRqZEhjNWIzTnNWMmRsYlVKRVkzazBVM0pTZGpSak5FNW1MV05oZGxnemQxRlNkR0l6WWpsVk9ETmFXRFpHVW1GU04xWkJXR3hLTFdReldqSmZkR3ROTkdwNWRVY3pha293ZW1KRlMzcG1VSGRpUVhWdldWcFdWMVUzY0U1ak1rVVNGMFJwTjNGaGRrdHJURTV4WW5CMFVWQnRZMnBHZVVFMEdpSkJTRTR3UlRkR2R6Y3lUVXBtWDJsNk5EUnhWR0ZQYVhSV2FVRlpUMDAxWkVoQg",
-    "fingerprint": "product manager ai for quantum|nvidia|8vcyau",
-    "title": "Product Manager, AI for Quantum",
-    "company": "NVIDIA",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-03T06:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-ai-for-quantum-at-nvidia-4486040009",
-    "source": "LinkedIn",
-    "score": 35,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, machine learning)",
-      "Resume fit ~11%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-03T18:55:29.240Z"
   }
 ]
