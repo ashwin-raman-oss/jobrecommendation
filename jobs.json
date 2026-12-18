@@ -1,5 +1,105 @@
 [
   {
+    "id": "bmFpUERBY2Vqcno5T2IxaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3M0TkRGWFNFMXVXbWcxTlZJMldHUjFabXN3VDNocGRrTTVZVmhwU210aVFYaEVhVzFYTlV4b1IyOXBka2h2VjNocWFHazJlRTVYWkRWYVltRkJWekI1Y1VsSVdURklXVVU1TkhabGQwODRZbm95TlV4VFdsazFUekJ2Y1dselZtbzNjR3g2YXkxUFVGazViMTlRZDIweVpFaEhWMkpvV2xSVlRpMVpVMm8zUm5oMVFYQVNGMDB5YjJ4aE4yWjNRalZUWkd0UVNWQTNkR1ZCTkVGckdpSkJTRTR3UlRkSFowdG5VbmM0ZFhWNFZ5MUxMVzlJWjFNelEyRlVZMmw1T1RKMzo5NGExODRiYw",
+    "fingerprint": "group product manager managed inference|crusoe|-o1ugm2",
+    "title": "Group Product Manager, Managed Inference",
+    "company": "Crusoe",
+    "location": "Sunnyvale, California",
+    "locations": [
+      "Sunnyvale, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T00:00:00.000Z",
+    "salaryMin": 250000,
+    "salaryMax": 300000,
+    "url": "https://www.indeed.com/viewjob?jk=a3bb41d77bf53c67",
+    "source": "Indeed",
+    "score": 79,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI, LLM, ML)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~19%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-18T17:15:32.300Z"
+  },
+  {
+    "id": "ZzlabVpPZnVIV2I1Mk1zREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZak52VlMxd1gzVnhNVk00YjNsQlpUbHlWVmN0ZWxkWGFFdHJSVzlmTTBwNFUwWjNlbGxrY1djMlkwbE5aMU0xUjJWQmRFMTBkRU5xUzJ0NFVYTlVRVk5TU0U1U1RrNUJVV3d0YTNwaFVsUXRRVXB0VnpKdFYwUm1hVTU0UjJSa2JGRnhPVEJKWlU4MVVIVkZZbU5WZW1KMWEwaGtUalkyV2xJMVpYZHhjVWhaWnpONlVXb1NGMHhIYjJ4aE9FZHlTSFV5YkRKeWIxQjNPUzFqTWxGVkdpSkJTRTR3UlRkSFpHOUZWRlZLZFVrM1VXZElXblJWYnpBMWJuZE9UMDEwWjNoUjoxMDcyNGE4Ng",
+    "fingerprint": "senior product manager channel engagement|nice|84616n",
+    "title": "Senior Product Manager – Channel Engagement",
+    "company": "NICE",
+    "location": "Sandy, Utah",
+    "locations": [
+      "Sandy, Utah"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T01:00:00.000Z",
+    "salaryMin": 143560,
+    "salaryMax": 198050,
+    "url": "https://www.indeed.com/viewjob?jk=49e8c6dff4ab4d96",
+    "source": "Indeed",
+    "score": 49,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, SaaS, enterprise)",
+      "AI signal (AI, GenAI, ML)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~21%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-18T17:15:32.298Z"
+  },
+  {
+    "id": "Q1VMbjlGM3ppbWprOGhvZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblZxVEdvd1YyVlVTR2N6UmxKaExTMTNTMEV0YkhkTlptWnJXVGN4UzFaNlh6TjJNa2czTWxJelltMVVOakZ1WW1KV2EwbzNPVnBIYURWSmNYQTBlVzVTVEhwemNrbGlZbEEwYkhGbVRHVm5SalphWW01VFZYZzVZVWhTWjFaRFFXSkdjbmwxTlhKUWEySkxlWEZIZVhsNmNXeGtVamRTWWtGSmFtbE9iM2hPVGxCbFdYb1NGMGh0YjJ4aExWOHRURTFxVW10UVNWQndYMHRLTUVGckdpSkJTRTR3UlRkSFZXWkJiemxtVUhGbGJFeDViSEZJUmxkR1lraHVWVjkzWWtObjpkYWU4YWRmMg",
+    "fingerprint": "category product manager us ri|confidential|f4hr8w",
+    "title": "Category & Product Manager - US (RI)",
+    "company": "Confidential",
+    "location": "Providence, Rhode Island",
+    "locations": [
+      "Providence, Rhode Island"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T01:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/category-product-manager-us-ri-at-confidential-4502921101",
+    "source": "LinkedIn",
+    "score": 0,
+    "reasons": [
+      "Positioning fit (supply)",
+      "AI signal (AI)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-18T17:15:32.297Z"
+  },
+  {
+    "id": "eF9TOXVrODBJcTlXSFNZdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamxoZDNWWFIyNVhiREJDTWtSWmRFVktPVmRPVVdaUVNWcGFiWHBpTFU1UVgxRlpabW8zVG05R1RtWlZiR1p4VldJeVlUTXlUSGRWT0dwT01qTnNWekZtY2twRVRIRlFRbE5mVVRCM2VXNTZXWFIxV1UwMFJHZHJMVkppZG0xclYxOXVjSEpGVlRKRFZWSnJORkJtWnpoa05FUmlZa05aVVd4VVVsZEpZelpFZWpNek1tZ1NGMGh0YjJ4aExWOHRURTFxVW10UVNWQndYMHRLTUVGckdpSkJTRTR3UlRkRmRXZzJUVE52ZDNKU1NXaFpXVGd4YlVSUk4yVlVlVmt6TlVGMzpkNGM4NTUzNA",
+    "fingerprint": "product manager|appalachian mountain club|3veihv",
+    "title": "Product Manager",
+    "company": "APPALACHIAN MOUNTAIN CLUB",
+    "location": "Boston, Massachusetts",
+    "locations": [
+      "Boston, Massachusetts"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T07:00:00.000Z",
+    "salaryMin": 115000,
+    "salaryMax": 130000,
+    "url": "https://www.indeed.com/viewjob?jk=a425af2b7fafd13b",
+    "source": "Indeed",
+    "score": 8,
+    "reasons": [
+      "Positioning fit (platform, vendor, enterprise)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~16%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-18T17:15:32.296Z"
+  },
+  {
     "id": "TUR0NXVLZWNXNmMyTDJJdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalp6UmpZNWVrVktjRWt0WkRoVU9FcENPSGhaZERoVmJsVTJZVUowY1dGQ1dXWlhibFZLTWpCTU1IUkxWa3N0WkdwYU1XRmxWSGx5YTE5V01FRTNabFl0TWtSM1pWZGpibWQyTXpKNWNFNXlaVXRMZFZJeWJURk1TVk5vV2paMk9VZG9jMHczT1ZoMFVFVXlWVEZ2YkdWTFRYRlZNVEprZEVaT2FWY3laM05uVmxabWNHc1NGMFo0ZDJ0aE5YSk9UMGxoV25KMVJWQTRjVTluZDFGWkdpSkJTRTR3UlRkSVZVWTNMWEJ6ZGxkelVuVnNiMmhsTTJ0VlMybEpPVGhvTWxSbjo4NWQ0ZDg3ZQ",
     "fingerprint": "senior product manager 1 many merchant growth|affirm|-lodnon",
     "title": "Senior Product Manager, 1: Many Merchant Growth",
@@ -4828,102 +4928,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-07T17:16:12.161Z"
-  },
-  {
-    "id": "TFlCWV90Z20xS1lYTGhuUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVm8yWjBkQ2ExTTBNM1V4WVhCM2FFRXpTMmwxVXpKS1dXeG1SMVZ4YWpsSlNteG9PVlpxU1VSVWFsbG5SVlZaV0c5MGVWTnRla0ZKUmxoTFRXUk1ZVTlwYnpOdGRFdEJZV0ZXV21SM2NtaEZPV2xuU0hoRFRtaFlVVXRrV2xSaFJIVjZlbUpYTjJsaE5UaHZVRXhtTVhNeVEwUTJRMU5EY3paSk5GRnRhM0JmVDFRMU15MFNGekJXZW5aaGRrdzNUelJQUzNKMVJWQjFObkpoTWxGRkdpSkJTRTR3UlRkSGFHeFVVa3RIVW04emVVbDFOazFXTjJSblpDMXVMV280VldGMw",
-    "fingerprint": "freelance product manager us|area 17|-dfc9nl",
-    "title": "Freelance Product Manager (US)",
-    "company": "AREA 17",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-07T00:00:00.000Z",
-    "salaryMin": 75,
-    "salaryMax": 115,
-    "url": "https://builtin.com/job/freelance-product-manager-us/12126821",
-    "source": "Built In",
-    "score": 33,
-    "reasons": [
-      "AI signal (AI, RAG)",
-      "Resume fit ~18%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.160Z"
-  },
-  {
-    "id": "SWJ1NWlPeENkcU5zbTdFd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGRIY1RSdWNGTjNRbEJwUWpOWVYyVnpNak01VDI1U1NrWkhRVTE2WW14eVlqWnpkMmszWDA5VE9XaFlVbkZTV2xReVdFb3hWREI1T1ZkT1RGSkRhM2wzUjJWSFZXWkRNMDVYUmtsSGVqVTBPREZKZEZneVUwOXBhWGxSTVhwV1NIUnZibWxKYlRSSldGVk9NRmsyU0RsaWVGaEdNekJCU1c1ZlMzUk5Vak5GVm5STk5VUVNGekJXZW5aaGRrdzNUelJQUzNKMVJWQjFObkpoTWxGRkdpSkJTRTR3UlRkSVNsOXJTWE4xYTJaYWVreHhiR2N4V1RWbWIzUXhkV3RaVGtaMw",
-    "fingerprint": "staff product manager marketing automation us remote|luxury presence|5cavup",
-    "title": "Staff Product Manager, Marketing Automation - US (Remote)",
-    "company": "Luxury Presence",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-07T00:00:00.000Z",
-    "salaryMin": 170000,
-    "salaryMax": 200000,
-    "url": "https://www.builtinboston.com/job/staff-product-manager-marketing-automation-us-remote/12119284",
-    "source": "Built In Boston",
-    "score": 56,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, ML, agent)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~16%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.159Z"
-  },
-  {
-    "id": "UXZweWVGUmVYd3BEalZ3WUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbTlvTm05VllqUTVZMUY1UjBoME1GcHdaVkZKYXkxVmREVldOMGhFVEZSeGVIZzRWRkowVTFCSVZXZEhOMUJSV20xRWQxVTNaMU01V0ZScFpsTTNTVkF6U0VGSWVUSTVjSEJ0ZVdrMmJqQkhaRFJhUVVkd2FXSTBaVFowWTJaMGRqWkhiR2t6ZG5RMFEyTnFNRTB6ZVRkU01FRXlOblpNU2tnNE1YUldWVTlpYVhSVldHUVNGekJXZW5aaGRrdzNUelJQUzNKMVJWQjFObkpoTWxGRkdpSkJTRTR3UlRkRlgxVlpiamt4Y25GNmEySmZUblp5VFVFNE56RkNWMUpPV1RSUg",
-    "fingerprint": "product manager discovery gemini app deepmind|deepmind|bl9mbf",
-    "title": "Product Manager, Discovery, Gemini App, DeepMind",
-    "company": "DeepMind",
-    "location": "Mountain View, California",
-    "locations": [
-      "Mountain View, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-06T20:00:00.000Z",
-    "salaryMin": 240000,
-    "salaryMax": 333000,
-    "url": "https://www.indeed.com/viewjob?jk=19fd2780a0952898",
-    "source": "Indeed",
-    "score": 57,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, machine learning, ML)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~17%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.157Z"
-  },
-  {
-    "id": "QzFEczdoT3VZakJlbFJ4UkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalE0Y1c1S2JFaDRkRk0zV205SWMzSnVTRlJsWlcwMWNXUXhZamh3VEZaUFIxSk9TM1JNUW0xT1NFbDRURWx1VVRSdFozbHVkbkZYY0dSaVZHSlVXVVkxWkV0cVVWQjZOVFIxV2pWYU9ERmZiRk4zWTJaQ1pGaGlUV05mZDB0YU1HbGpNVzU2WDNSbmJqUkdRWGhuUzNsMWRrOXJURk5EU21acFNGRnBRV3QwVEZkMmFFNFNGMHBwUkhWaGRXbDRTbUZFWmpKeWIxQmZXVXhaWjFFNEdpSkJTRTR3UlRkR1ZuaFFia1ZHVGxrM1lURkNVRFZoYTFOeVdURTVhelZSTVc1Qg",
-    "fingerprint": "product manager pacs client radiology informatics|philips|iltewi",
-    "title": "Product Manager PACS Client, Radiology Informatics",
-    "company": "Philips",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-05T23:00:00.000Z",
-    "salaryMin": 125000,
-    "salaryMax": 223000,
-    "url": "https://www.builtinboston.com/job/product-manager-pacs-client-radiology-informatics/12103502",
-    "source": "Built In Boston",
-    "score": 44,
-    "reasons": [
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~14%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-06T18:45:15.106Z"
   }
 ]
