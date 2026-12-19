@@ -1,5 +1,151 @@
 [
   {
+    "id": "UjdGTjJsM2toSDluQ0VtZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWHBUYVZZd1JGcHNTa2hRZDJoRlJVOTZPVlZKTmxOWGNHOWlaQzFrYldoRFRFVnBaR05aU0ZKQlEyTk1Vbk5yV1Vsd1JHMXhiaTFZYUhsZmRIbGlhMHhQVFhSTE1uUk9OV3N4TmpKcFpqQlNRbkkyYjBGd2IyWk1VVkJpVkZWdVV6WTJRM0pGY3pacFIyaEhkMnRUU2paQ2R6WkNZbFZNZFRkVFluQXpibU5uTWtreFR6WVNGMWhoT0cxaE4ybEhSazlYV1RRdFJWQnFZV0ozTmtGSkdpSkJTRTR3UlRkR1lWTkxXRGhCUkdNemQzWTVSVFZSWjBaV1FsSXhjRGxzTm5wQjo2NTc0ODBlMQ",
+    "fingerprint": "corporate product manager bacon and lunch meat|jbs usa|-r4x49s",
+    "title": "Corporate Product Manager - Bacon and Lunch Meat",
+    "company": "JBS USA",
+    "location": "Booneville, Mississippi",
+    "locations": [
+      "Booneville, Mississippi"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T20:00:00.000Z",
+    "salaryMin": 130000,
+    "salaryMax": 150000,
+    "url": "https://www.indeed.com/viewjob?jk=68b50b62f275c390",
+    "source": "Indeed",
+    "score": 7,
+    "reasons": [
+      "Positioning fit (operations, vendor)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~20%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-19T16:22:54.873Z"
+  },
+  {
+    "id": "ZXAzeGxqdk1kelZoNTVILUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTQ1TW5OM1lUaE1UVzVvTUMwNE5WcFFUVGcxU2xoWWRXRkdiR2x3VUY5TFZIVlFRWFJvVlVwcU1XUk5aMHRRTVRWT1ZIcDVWVTR5YlhGYVZtVjNibUZNYTE5eGMweDNMVEprZEY5MFkwTjNXRE52WVdwbGJHVkVaMDl6VDBSd05tUjRZelJ6TjNWQ2VtNTVVaTA0ZDBKck5HUk5aR3gxYjFSYVgzTkxPSG8zUTJkaFJUUVNGMWMyT0cxaE9FTnNUWFl6UzJ0UVNWQnFUbVZwTUVGekdpSkJTRTR3UlRkSWQwMWFjR0pEZW1sa1lrMVVkMFZEWkVsemNVcFlZVWh0UkhwQjo2MjMzMTdiNA",
+    "fingerprint": "senior technical product manager data and ai|vineyard vines|8dw14c",
+    "title": "Senior Technical Product Manager, Data and AI",
+    "company": "vineyard vines",
+    "location": "Stamford, Connecticut",
+    "locations": [
+      "Stamford, Connecticut"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T20:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.indeed.com/viewjob?jk=6bfc4eed2e20ebf1",
+    "source": "Indeed",
+    "score": 31,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, LLM, GenAI)",
+      "Resume fit ~24%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-19T16:22:54.872Z"
+  },
+  {
+    "id": "MGVmQWF2b1dHZV9MVndKZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUZZYURGWk9GbE5RVmRWTlZRNE1raDZSMnBhYld0V1NUWlBaWEJoUkVObFlVZ3dibEZPV0RKaGFGSmhaMHh0TVRGWVFtVlBjbU00VDI0MlRUSkxaMll6ZGpkWk5XUnpTMEZwUlV0cFdYaG5XWEZrZWtSeVVVbG1aVXQ2U2swMVpGSjRSVFEzV2xKMUxWRnZSVjk2Y0dsRU4wMURVRk42YTJKaU5rUm9TMUZGVWpBeGJXOFNGMWMyT0cxaE9FTnNUWFl6UzJ0UVNWQnFUbVZwTUVGekdpSkJTRTR3UlRkRmFuVkdOalJ4WVVkUmIzTTBabEZETFZkeFNFZHhla1JpZEdWMzozMzZjZjlhZA",
+    "fingerprint": "senior product manager new product innovation remote|bausch health companies inc|glr7ar",
+    "title": "Senior Product Manager-New Product Innovation (Remote)",
+    "company": "Bausch Health Companies Inc.",
+    "location": "Bothell, Washington",
+    "locations": [
+      "Bothell, Washington"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T17:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-new-product-innovation-remote-at-bausch-health-companies-inc-4485784921",
+    "source": "LinkedIn",
+    "score": 16,
+    "reasons": [
+      "Senior/Group title",
+      "AI signal (AI, RAG)",
+      "Resume fit ~18%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-19T16:22:54.871Z"
+  },
+  {
+    "id": "LXBtZGFFNkowVUNDd1NSMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWt0WVdWTE5qbHFSMWRuVDNRNWJWSkJlbVpFVjA0MWNUWkJSVzkwYUhaNFZtMUVkRWhHVVhoc1pGZE1WemxwYjFKcVYybG9SM1pUVjJOZlkyaFJaM1ZmTjJaU01GcDZhR0ZyUjJWcVRHRmpUV1Z5YUZWQk1tRjBRbkJ2ZUV4S1pUUlFSVGwzVmxkQ1VYVm9Va2xPWTNKMFIzUXlXVWxPUmpVdFRFSlpNV3N5ZFV0dU0wOFNGMWRMT0cxaFgzWmFTbVpIZHpWUFZWQnNZM0V3YjBGVkdpSkJTRTR3UlRkRlVFUlZOM05CVG1wdVJVMWZkbWhwZVdNMVREaFlOR3RITjNObjpmYTkyMjg1Zg",
+    "fingerprint": "product manager home comfort|midea america|-wtgx9",
+    "title": "Product Manager - Home Comfort",
+    "company": "Midea America",
+    "location": "Parsippany-Troy Hills, New Jersey",
+    "locations": [
+      "Parsippany-Troy Hills, New Jersey"
+    ],
+    "remote": false,
+    "posted": "2026-12-19T04:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-home-comfort-at-midea-america-4503331645",
+    "source": "LinkedIn",
+    "score": 17,
+    "reasons": [
+      "Positioning fit (marketplace, operations)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~20%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-19T16:22:54.870Z"
+  },
+  {
+    "id": "V21fT0tSM2dlczBEUE9rV0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVzFMZURGQ1NubDJOVUZWZVVOTFVqaHJMWHA1Um1aUlNYaHRka3h5UVRka1psVjFhWGxzYzI1T1UzaHFkbWxqUzFCMmFrZHJRWEZ0UnpFMWJrd3pWV3RRYXpkQkxVRTJOazB6Y21oVU56aFdhSEJLWkU1V1IwRXhPRnBDU0hGNk5YTnJXbGRDYkdsbkxWOU1Wa0ZIWmxwd1VXRnBRbEIzYXpsV1JIWjJiV2RHVjJWbFpHRVNGMWRMT0cxaFgzWmFTbVpIZHpWUFZWQnNZM0V3YjBGVkdpSkJTRTR3UlRkSFoydDFTRkZLTkhObk1GUXRWRlJuV21oVmEyTndRbEZrTldGbjpmNmFiYTAxYQ",
+    "fingerprint": "product manager iab wayne nj|getinge|-8yc4iy",
+    "title": "Product Manager, IAB - Wayne, NJ",
+    "company": "Getinge",
+    "location": "Wayne, New Jersey",
+    "locations": [
+      "Wayne, New Jersey"
+    ],
+    "remote": false,
+    "posted": "2026-12-18T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-iab-wayne-nj-at-getinge-4502569575",
+    "source": "LinkedIn",
+    "score": 1,
+    "reasons": [
+      "Positioning fit (operations)",
+      "AI signal (AI)",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-19T16:22:54.869Z"
+  },
+  {
+    "id": "Rm4xdXJrckRJZ0V6WThQeUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWhMYzJwWk5FbGpVV3BQTkdGdFNWRnFZMWxFTlVsVGVEbG5RbnBmWkhGVmNGbGxhV1JEWlhwNVFrMWpRbWhNZVhablRrSk9jbXBDWjE5cFppMTBOVTB6YkhwclpVdHpia0o1WnpKeFJtZGhURWN0UVV0WVYzQm5UVlZHZHpSbmFFOUlaMWRVV1dGMVpGaHNOWFV3UTJGMGVVSlRTM2xFYXpKcVNteDVYMll6VkVOdFJVZ1NGMWRMT0cxaFgzWmFTbVpIZHpWUFZWQnNZM0V3YjBGVkdpSkJTRTR3UlRkR1RqQmpkREJ4Um5jNWEzWnBkMVIxU2pSVVduWmhZVUZzYlZaMzoyYTBmZTE3YQ",
+    "fingerprint": "senior product manager retention 5m to 50m users|mydigitalwork|rti2cr",
+    "title": "Senior Product Manager, Retention (5M to 50M users)",
+    "company": "MyDigitalWork",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": false,
+    "posted": "2026-12-19T07:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-retention-5m-to-50m-users-at-mydigitalwork-4504332419",
+    "source": "LinkedIn",
+    "score": 35,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (marketplace, platform, operations)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-19T16:22:54.867Z"
+  },
+  {
     "id": "bmFpUERBY2Vqcno5T2IxaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3M0TkRGWFNFMXVXbWcxTlZJMldHUjFabXN3VDNocGRrTTVZVmhwU210aVFYaEVhVzFYTlV4b1IyOXBka2h2VjNocWFHazJlRTVYWkRWYVltRkJWekI1Y1VsSVdURklXVVU1TkhabGQwODRZbm95TlV4VFdsazFUekJ2Y1dselZtbzNjR3g2YXkxUFVGazViMTlRZDIweVpFaEhWMkpvV2xSVlRpMVpVMm8zUm5oMVFYQVNGMDB5YjJ4aE4yWjNRalZUWkd0UVNWQTNkR1ZCTkVGckdpSkJTRTR3UlRkSFowdG5VbmM0ZFhWNFZ5MUxMVzlJWjFNelEyRlVZMmw1T1RKMzo5NGExODRiYw",
     "fingerprint": "group product manager managed inference|crusoe|-o1ugm2",
     "title": "Group Product Manager, Managed Inference",
@@ -4782,151 +4928,5 @@
       "Priority location (Chicago/Bay Area)"
     ],
     "fetchedAt": "2026-11-10T19:10:24.683Z"
-  },
-  {
-    "id": "LVV4YllrNkRzT180clMya0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFJqTWpWcFkzUjBRa2xXVlVwelRrTnRSMEUwT0hCblRsQTJVM1IzTkZGQ2VHaEJaemhxYTFwU1VXMDNYMjF5Tmt0UlgwOVJZWEJMVTNkeU0xbGpaWHBXVmw5TlVWbzVZUzFMWmswNWNqbENXaTFqZVhsMWJtRkZVR1JTVm1seGJYUlhkV2hDVEdSclgwUTVlVmM0YzFVd1pVSXdTQzFXVVdsVlJuaFVSRkpFYjBGQlFVOFNGelJVWDNsaGNFUllUMjlsVHpRdFJWQXlkbWxaYjFGRkdpSkJTRTR3UlRkSFlYVjVjRGh0T1d0S2FGaHljVTFUT0hOSFdFOUNjRFJTVmxoQjpkNGM4NTUzNA",
-    "fingerprint": "product manager|convenient brands|8ig8cy",
-    "title": "Product Manager",
-    "company": "Convenient Brands",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-08T23:00:00.000Z",
-    "salaryMin": 140000,
-    "salaryMax": 170000,
-    "url": "https://builtin.com/job/product-manager/12136810",
-    "source": "Built In",
-    "score": 46,
-    "reasons": [
-      "Positioning fit (platform, B2B, vendor)",
-      "AI signal (AI)",
-      "Resume fit ~21%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-09T21:50:03.469Z"
-  },
-  {
-    "id": "TlYtYkRCVnMzU1gwQm5WLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkZFU0dsVk5IZGhWMVYwTm1KUVV6Uk5TV0ZRVDNGWVJIazJkMHBoWm1OUk1HNURTblZuTUZsamQyTm1SVUozUkRnNVMycEljRTlCY1ZGVmNUVkpZVEZtTmtoVWIxTjROMkV4VlROUFVHUnhNM2RJYVV4bk5uUlhUREZYVldKWGRFcDNaMHhLVWsxaVRtNUlPR1ZuVTBjd1pXeG5kRU16UzE5MVZsTkNlR28wYkhSbWFIY1NGekpXZW5aaGNHMTRRVzlmY1cxTVVWQnZkVzFGYlVGRkdpSkJTRTR3UlRkSFNUbHpXalJCWldodWRHMVlVbFZEV2pCWE5VeGtSM0JMUmpKUg",
-    "fingerprint": "principal product manager hr experiences|gusto|gvv02n",
-    "title": "Principal Product Manager, HR Experiences",
-    "company": "Gusto",
-    "location": "New York, New York",
-    "locations": [
-      "New York, New York"
-    ],
-    "remote": false,
-    "posted": "2026-11-07T00:00:00.000Z",
-    "salaryMin": 179000,
-    "salaryMax": 260000,
-    "url": "https://www.builtinnyc.com/job/principal-product-manager-hr-experiences/12130818",
-    "source": "Built In NYC",
-    "score": 46,
-    "reasons": [
-      "AI signal (AI, LLM, GPT)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~18%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.167Z"
-  },
-  {
-    "id": "bW1Sa3VtV0xpWVMzXzYxT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2hUT1RJNWVFSlhRMmwxT0ZCek1URkRhbEF0WlZoWGQzVXhWbVJNTmt4emRFZzVURlp3YjFkT1lsTjNhV1Y1Y0RFd09FOXNiV2hxTFdNMVduZ3pialZUUmxkWVJHNTZVV0ZsU2pGS05IWmtRVTFETXpScE0zSTVjakpNWDNkVk1rdGpkakpZT0ZCbmMxRnVTa3MyTkVsSE4xTk5UWGc0UlVSc2RFZzBPSFI1TTE5VE0zQVNGekJXZW5aaGRrdzNUelJQUzNKMVJWQjFObkpoTWxGRkdpSkJTRTR3UlRkSVJURTRPV3hoTFRSWFNVNU5OMDVJWWtzNU9UWnplRzVCVkRkQg",
-    "fingerprint": "group product manager data platforms|wikimedia foundation|elbfi1",
-    "title": "Group Product Manager, Data Platforms",
-    "company": "Wikimedia Foundation",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-07T00:00:00.000Z",
-    "salaryMin": 131926,
-    "salaryMax": 206302,
-    "url": "https://builtin.com/job/group-product-manager-data-platforms/12122417",
-    "source": "Built In",
-    "score": 83,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, machine learning, ML)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~23%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.165Z"
-  },
-  {
-    "id": "OUlIV1A0dEJOZ1lEQ25FRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXB6TVVOTVJ6Y3pUVEUxTjBVd2RrdFpVMHBHZUZOS09GbFBXVmt4ZFdaRk0yUjVSWGhxTjJRNE4wSXRWMnBMVkZsMVNHUlJUbnAwTFRWRk5IRTVUazh5WkhscU0wRlNjM042U0dKQ1ZVNU5ObE10ZERoM2JucFhjV2M1V2tZNU5FVTJha0ZVU21Jd1EwbGZibUp6VFd4eFdVMTZkblJZZEd0aE5XVmhUSEZ0ZGxGUGEwa1NGekJXZW5aaGRrdzNUelJQUzNKMVJWQjFObkpoTWxGRkdpSkJTRTR3UlRkSGFqUkxWRWxFU0MxV1JrODJkSFIzU0ZoUldUVnRUWFIxU0MxMw",
-    "fingerprint": "founding product manager|raydar|qk3btp",
-    "title": "Founding Product Manager",
-    "company": "Raydar",
-    "location": "Boston, Massachusetts",
-    "locations": [
-      "Boston, Massachusetts"
-    ],
-    "remote": false,
-    "posted": "2026-11-07T00:00:00.000Z",
-    "salaryMin": 200000,
-    "salaryMax": 235000,
-    "url": "https://www.builtinboston.com/job/founding-product-manager/12124176",
-    "source": "Built In Boston",
-    "score": 14,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~22%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.163Z"
-  },
-  {
-    "id": "c0NiRW5uRU5MaWdSUnNmY0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2MzZW5sME1rMVJXWGc1TURWM01IZHJTVTgwYmxsNFdsWklSSGN3UlVaYVRtVk5VakZTUTFBd1JrdEVURXBuUjFVME5Va3pSRGt5TjJWWmExVXRhRXQwUkhjM2IyNHhiMG8zTkY5TVIzaHVkVTVPZDJGcU4wUjBValZxUVY4MlVYQjBkVkZSY1RocVpYUXpiaTFuYUU1eVZFZG1jSGw1YkdkRmEwOVRURmxhUWsxWldHRVNGekJXZW5aaGRrdzNUelJQUzNKMVJWQjFObkpoTWxGRkdpSkJTRTR3UlRkRk5FSXlVazV6YUhwVlRGSXdhazVHWm1WNE9HOU5aM0F5VkRoMw",
-    "fingerprint": "campus switching product manager graduate|hewlett packard enterprise|30osw1",
-    "title": "Campus Switching Product Manager Graduate",
-    "company": "Hewlett Packard Enterprise",
-    "location": "Roseville, California",
-    "locations": [
-      "Roseville, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-07T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/campus-switching-product-manager-graduate-at-hewlett-packard-enterprise-4488468065",
-    "source": "LinkedIn",
-    "score": 16,
-    "reasons": [
-      "Positioning fit (operations, vendor, network)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.162Z"
-  },
-  {
-    "id": "RHNWTGxxdUN4Q0loSnJBY0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1psWW5nNWRtVjJTa2RXTTJSTU1FeFRUMjVETjFOM1NsVjNOa1J4TUROek1VODJaRVYxYW5aeWRXODBNMTlhTkZGVFYwOXlTVUZ5VUU1TlFWRk1VVzFvVDBKd2VWTXpPRkZPY0hGb2RrSjNWV1pVTFZwWFZ6SjVhREZ5U0Zob1dWVnpUelpGUkRFNVMzaE5OMHBZZGxoWGVWRXliRzVSWmtNd1dsQXlkVVppWWtKS2Ewb1NGekJXZW5aaGRrdzNUelJQUzNKMVJWQjFObkpoTWxGRkdpSkJTRTR3UlRkSFdubHlRVlJ0TVdWVE1Hd3hOVUZYUzBGUU5rZG9WMng1U1hoUg",
-    "fingerprint": "lead product manager ai productivity and adoption azure|pwc|jcf6zd",
-    "title": "Lead Product Manager AI productivity and adoption, Azure",
-    "company": "PwC",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-07T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.builtinnyc.com/job/lead-product-manager-ai-productivity-and-adoption-azure/12117148",
-    "source": "Built In NYC",
-    "score": -9,
-    "reasons": [
-      "AI signal (AI)",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-07T17:16:12.161Z"
   }
 ]
