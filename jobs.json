@@ -1,5 +1,54 @@
 [
   {
+    "id": "aGRqT2R5bHBvXzd6VFRtT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXakJSVG5CQlgyMVZRMlo0Tmt4bVpsSkxYM0o1U25OUGJXNWZia2w1VkdwQ2JFeEhYMU5SZUZJeVVESkJXSFZmYTJobWVIVjRialp2YlVsQlZqTnpWM1pxUWxOWWREbENZMU5yY2pkTk1rUkJNM1IzWmtaRWNIaEpUMlpNVjNWQ1gxRmxhM1JYVkdOZkxXeFNaeTEwU1hSUk1Va3dTbFZKVDNodk4xaFdkekZUWjJ0NVdFUVNGM052TkhCaE5rc3dVRXczZG5KMVJWQm9ZamRETWxGSkdpSkJTRTR3UlRkSU1EQTBibk5JTm1FeVluZG1WMmw2WDIxUGNrRnNkbmxGYnpaQjo1ZmU5MmUzYw",
+    "fingerprint": "data product manager 20200095|capital group|gm5w77",
+    "title": "Data Product Manager - 20200095",
+    "company": "Capital Group",
+    "location": "Irvine, California",
+    "locations": [
+      "Irvine, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-21T16:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/data-product-manager-20200095-at-capital-group-4504034469",
+    "source": "LinkedIn",
+    "score": 11,
+    "reasons": [
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI)",
+      "Resume fit ~24%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-21T20:41:15.849Z"
+  },
+  {
+    "id": "QURfVldoUUxmbVI3QU5GSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamQ2Vm5KcWVFSnNaa1Z4T1VsTmN6RkVjR1pRZG5OWlRrUnZWbVJwZGtSV2MycFlSbmx4UmpWMVp6TndlbTFsVFhScldrOTJWMmwzWkhOdE9HTlRjbkpWUlZGM2VHOTVYM1pYTVRaVlYxUkhiVGQyZFc1UFkxRjNlbVJQZUZwMExXTnVRVGxaVkZwNmN5MUhOekZWTFd4aWVrUndRV0ZTY3pRMWNFNHhhamxaYmtRME0xTVNGM052TkhCaE5rc3dVRXczZG5KMVJWQm9ZamRETWxGSkdpSkJTRTR3UlRkSVYzZFVTMGM0YWsxSllVdHZTSE5WYlhSeFlrbElVUzFQUzJ0UjphMzA1MzBkNg",
+    "fingerprint": "product manager i transportation and logistics trip intelligence|google|qy9ymz",
+    "title": "Product Manager I, Transportation and Logistics, Trip Intelligence",
+    "company": "Google",
+    "location": "San Francisco, California",
+    "locations": [
+      "San Francisco, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-21T11:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-i-transportation-and-logistics-trip-intelligence-at-google-4503682073",
+    "source": "LinkedIn",
+    "score": 99,
+    "reasons": [
+      "Target company (Google)",
+      "Positioning fit (platform, B2B, operations)",
+      "AI signal (AI, ML, agent)",
+      "Resume fit ~20%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-21T20:41:15.848Z"
+  },
+  {
     "id": "UjdGTjJsM2toSDluQ0VtZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWHBUYVZZd1JGcHNTa2hRZDJoRlJVOTZPVlZKTmxOWGNHOWlaQzFrYldoRFRFVnBaR05aU0ZKQlEyTk1Vbk5yV1Vsd1JHMXhiaTFZYUhsZmRIbGlhMHhQVFhSTE1uUk9OV3N4TmpKcFpqQlNRbkkyYjBGd2IyWk1VVkJpVkZWdVV6WTJRM0pGY3pacFIyaEhkMnRUU2paQ2R6WkNZbFZNZFRkVFluQXpibU5uTWtreFR6WVNGMWhoT0cxaE4ybEhSazlYV1RRdFJWQnFZV0ozTmtGSkdpSkJTRTR3UlRkR1lWTkxXRGhCUkdNemQzWTVSVFZSWjBaV1FsSXhjRGxzTm5wQjo2NTc0ODBlMQ",
     "fingerprint": "corporate product manager bacon and lunch meat|jbs usa|-r4x49s",
     "title": "Corporate Product Manager - Bacon and Lunch Meat",
@@ -4879,54 +4928,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-10T19:10:24.685Z"
-  },
-  {
-    "id": "SE5hUlF6U3dzX19EM2NISEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFJSUzNSV1ZuaE5OMHRYVFRKRVUwVlZaRzVaYzI1WlVrWXpYMlJ0VFdsdGNXOXlPRTU2YlZFMlFrRXRhbVEwYUhObVQxTXlTR0pFVUhKclNsZG9PRnA1ZVRCelYxbDJOR2Q0VjNCRmMyUkhRVXMzZERJd09WRnplbGx1TUZkTlJFOUxRVWgwWDJaek9WbDRlbU5IUkVseFpHTkNaVmM0ZWtGUU1VSmtNWGQzWTNadWMxQVNGMFV5ZW5waGMwUmlUMW8yYVRWT2IxQXhjMGhCYjFGM0dpSkJTRTR3UlRkSVF6UjJiMUZGYWxvNE4xODFZbEZuUkhOS1lubHJZbGx3V0hkbjo3MzFmZTdjMg",
-    "fingerprint": "ai product manager|blink ux|yt5wir",
-    "title": "AI Product Manager",
-    "company": "Blink UX",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T00:00:00.000Z",
-    "salaryMin": 135000,
-    "salaryMax": 145000,
-    "url": "https://builtin.com/job/ai-product-manager/12151399",
-    "source": "Built In",
-    "score": 11,
-    "reasons": [
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-10T19:10:24.684Z"
-  },
-  {
-    "id": "ZFF0X0ZCdXRYZXE4M3ZCdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEphUjJsSVZUWmFRVkF6Vmpsd1MyMUlPRGxxY1c5MlRVOTNTM2hVTnkxak4wdEdXREIyYkRKNlRHVnJWRlV6VjE4MldWQldTMEZ1VVVVM01FbFdSRXN0WVhZMGRFOWtja3BKUkVkeWMzbHRaREpUU2paVFVqUjBTV05RVTFsR2VpMXdibmx1YTJkNlQzcHZkbkZ0VFdWRldtOXVVM2s1Wms5dlFVRnpNM2xQYjBsUldIRVNGMFV5ZW5waGMwUmlUMW8yYVRWT2IxQXhjMGhCYjFGM0dpSkJTRTR3UlRkR1UyMXpTRGRFTTJaTGRFMUJWbWg1WjJZMVZHZHpVMjE1U20xbjozNmIyMzc3OQ",
-    "fingerprint": "lead product manager portals platforms|wolters kluwer|-t3yt8n",
-    "title": "Lead Product Manager - Portals Platforms",
-    "company": "Wolters Kluwer",
-    "location": "West Chicago, Illinois",
-    "locations": [
-      "West Chicago, Illinois"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T00:00:00.000Z",
-    "salaryMin": 118000,
-    "salaryMax": 207000,
-    "url": "https://www.builtinchicago.org/job/lead-product-manager-portals-platforms/12155034",
-    "source": "Built In Chicago",
-    "score": 66,
-    "reasons": [
-      "Positioning fit (platform, operations, SaaS)",
-      "AI signal (AI, agent)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~21%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-11-10T19:10:24.683Z"
   }
 ]
