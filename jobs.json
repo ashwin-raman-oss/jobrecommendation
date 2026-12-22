@@ -1,5 +1,176 @@
 [
   {
+    "id": "Mm1DSVVmSDZyd2JjanhzeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGxoTjJSRVFYSlFVbEJaVGtVek1HTnFjMDUzV0hOaVkxVllaRjloTjIxS2FGWm5OVEY1V201aGRGZFpORXhCZHpSTU1FZExiRTlJVGxSWVJtSlFMV1l3V1ZOSFgyZFFVRTh0V1dWRE0yNWZUMjVPWXpWWlNuQXdVbFJ5VERsSVVIb3RWR1YyWlRZeE5XaDRRWGx5ZVRsT1NtUTRYM2c0YkdNeldsRnZVSEU0WDBSWldsZ1NGMkpqVFhGaE5FdG9RV0ZoTVRRdFJWQnJaWFZrY1ZGM0dpSkJTRTR3UlRkRloyMXNhVTF2ZG5GTGMwSk1la05zV1ZwYWR6WnBXVGx1U21GbjplYTE0Njg2NA",
+    "fingerprint": "sr product manager technical woot|woot com llc|-g2xo8u",
+    "title": "Sr. Product Manager - Technical, Woot!",
+    "company": "Woot.com LLC",
+    "location": "Carrollton, Texas",
+    "locations": [
+      "Carrollton, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-21T00:00:00.000Z",
+    "salaryMin": 151000,
+    "salaryMax": 205000,
+    "url": "https://www.indeed.com/viewjob?jk=a5e932f227d7a747",
+    "source": "Indeed",
+    "score": 31,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (vendor)",
+      "AI signal (AI, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-22T18:37:36.880Z"
+  },
+  {
+    "id": "WGVOall5d3p5bG9jTTJMdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblk0YlZwMFRVRnNVbTAxY3pCNmNYaEJRVXhrT1d4bmFXUjJkMlZzTVd4VFpYRnJVakJWUTNwS1dqRnlSRTlaVEc0eU1WSnFVV1YxUlVsWk5HbFhjVm8xZEZaeE1EZ3llWEJUUldwbGN6ZE9WVWhqWjI1UmJXRlJOMU5OYUd0a2Vta3llR1IzVEdOM1dIbHJRMjE1Y0VsT1RVVlRUVlEzVFhwd016QkVNSGd0VTNkS05GY1NGMkpqVFhGaE5FdG9RV0ZoTVRRdFJWQnJaWFZrY1ZGM0dpSkJTRTR3UlRkSFpVcENORloxTFhsd1QyZFRSRFpaZDNCU1NqTkZlbXhvVjJ4QjoxZmUzMWIyYw",
+    "fingerprint": "senior product manager alm|t mobile usa inc|-u1j8qm",
+    "title": "Senior Product Manager--ALM",
+    "company": "T-Mobile USA, Inc.",
+    "location": "Frisco, Texas",
+    "locations": [
+      "Frisco, Texas"
+    ],
+    "remote": false,
+    "posted": "2026-12-22T05:00:00.000Z",
+    "salaryMin": 121600,
+    "salaryMax": 263280,
+    "url": "https://www.indeed.com/viewjob?jk=fb93714780a1c050",
+    "source": "Indeed",
+    "score": 52,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, operations, supply)",
+      "AI signal (AI, ML, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~24%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-22T18:37:36.879Z"
+  },
+  {
+    "id": "R2pSLUkxU0oyc2dYZldrZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFpHZHpNMFNHdzBZVnBGZVhkVVgwMURYekpEZGtnMVNTMXVTRGd3TVdsYU4yRk9Ua3BhV0VkVk1HaDNPVXR1VEdKaVNWQjJNVlZIU2tkd1RsVkRlVEJ3VmxKSFIzUkVhazU2VUMxamVWaFVSSFU1UzBGSmRuRlVhazk1VUdRdFEyaDVVSGt0VlVGMVlqZHNPVTAyTjNCUmEwdDRUakUwVkRGR00xTXphVEZvV1c4MWNHNFNGMkZ6VFhGaFgweHZUMlYyYWpRdFJWQm9XVmRIYVVGbkdpSkJTRTR3UlRkR2N5MTVSbEZHYkRaT1JrOUlNRnB2UW1wS1YyMVpWVVJaY2tGbjo4YjRlMDMxZQ",
+    "fingerprint": "product manager digital software|thermo fisher scientific|hhciwq",
+    "title": "Product Manager, Digital Software",
+    "company": "Thermo Fisher Scientific",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-21T23:00:00.000Z",
+    "salaryMin": 104200,
+    "salaryMax": 156250,
+    "url": "https://builtin.com/job/product-manager-digital-software/13842445",
+    "source": "Built In",
+    "score": 39,
+    "reasons": [
+      "Positioning fit (enterprise)",
+      "AI signal (AI)",
+      "Resume fit ~24%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-22T18:37:36.877Z"
+  },
+  {
+    "id": "dEwwSVZpUGJId3QweHBVNEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWhuUlVFemEzRkpSVUZpV25vdGVqTkpiWEpqTkZkUmMwMXlha2xLUTJ4NVFWcEZTVGg1ZERWUlVucElOalpaT0ZCSFlVSnJiR2Q2UVVaWFlYVlRXRlZuY1hkc2VuYzRNWHAyZUhoMWFqTkdkMWxJYTJGS1lVTmtkVUZpZWxSdFlrbE9SbEI2VTFaak1uVkhWVE54TUVwS09YSm9UbVpUWVY5UlZuaFRaV2czYUdoelNtY1NGMkZ6VFhGaFgweHZUMlYyYWpRdFJWQm9XVmRIYVVGbkdpSkJTRTR3UlRkSE9VVk5XRzlPVFZkQ2NURjVjamN5YWtad1prWm1iMk5pYzBabjo5NzE0NzJlOA",
+    "fingerprint": "digital product manager|cvs health|-zdvb2",
+    "title": "Digital Product Manager",
+    "company": "CVS Health",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-22T00:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/digital-product-manager-at-cvs-health-4505109963",
+    "source": "LinkedIn",
+    "score": 44,
+    "reasons": [
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~19%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-22T18:37:36.876Z"
+  },
+  {
+    "id": "V0RzbjVQMFhzYWpWSE9OMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUZCUkZGb1ZscENjSGQzWm1oR09GZDZTRFpQVkVOV2RGcFJTSGxXVkZad1MxRXhjRTlaZG5aZk1rbExMVEJOUnpZdFN6RnRRM3BJUkZBMFNYQnVOelZrTlVWc2JXUXhVV2RsUTFaTWExTnlhM0phVDNOM2FGOHpTV2hLT0hSMVVFYzFhSE5aTFdsQlZUWjFjV1JVWkhWdFQzUnBXblJsY1VocWEzRmpSWE5JWHpsMVJUVVNGMkZ6VFhGaFgweHZUMlYyYWpRdFJWQm9XVmRIYVVGbkdpSkJTRTR3UlRkRlNWRlpWUzF2T1hwaVZreFVMUzFXTFZwTk5HNU1XbTVGZVdWbjo5YzA3ODAxYw",
+    "fingerprint": "principal product manager awareness to revenue|blackbaud|-kf91vt",
+    "title": "Principal Product Manager, Awareness to Revenue",
+    "company": "Blackbaud",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-21T20:00:00.000Z",
+    "salaryMin": 117000,
+    "salaryMax": 158000,
+    "url": "https://www.indeed.com/viewjob?jk=4a1406e7d81ad243",
+    "source": "Indeed",
+    "score": 49,
+    "reasons": [
+      "Positioning fit (operations, SaaS, enterprise)",
+      "AI signal (AI)",
+      "Resume fit ~24%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-22T18:37:36.876Z"
+  },
+  {
+    "id": "emU0QTkyVHQ0N085RWQ2SkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGRNZWxaeFJtZ3RNVzk2VnpCV2RqTTFaMUJJWW5sRlFtTnFkRWhoV2xGV2RHOUVXbTVCWWtwU1MyRkVSbVF3ZGxveFEzRjVXVFp5UVZwQlQyZHhjakpXTWkxWVVFSlJXbUZzVlRKRlNVeHhTSE5oZVZOTlVXRlJOREo2V1RWWlFuaHhNRWhKTWsxQlRVNTFZMXBCWXpSWFZWbHRkRzlQWDJGdGJUWmpkWHBaUkVwRGVqZ1NGMkZ6VFhGaFgweHZUMlYyYWpRdFJWQm9XVmRIYVVGbkdpSkJTRTR3UlRkRk5WTm5iMWh6Y0hSRVN6Qm9TamhsTkVGZk5qQTJkVTVrVkVkUjo3ZDc4YTYxMA",
+    "fingerprint": "servicenow product manager w2 only|hatch pros inc|d3wq84",
+    "title": "ServiceNow Product Manager - W2 Only",
+    "company": "Hatch Pros Inc.",
+    "location": "Indianapolis, Indiana",
+    "locations": [
+      "Indianapolis, Indiana"
+    ],
+    "remote": false,
+    "posted": "2026-12-21T20:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/servicenow-product-manager-w2-only-at-hatch-pros-inc-4504887457",
+    "source": "LinkedIn",
+    "score": 10,
+    "reasons": [
+      "Positioning fit (platform, operations)",
+      "AI signal (AI, agent)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-22T18:37:36.875Z"
+  },
+  {
+    "id": "R240V2RSQzJsUDRoM0VPTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmw0U0dzM1VFVTVZVXBRWVdGMmR6Rm9YMTltWmpOU1NEWlJUMVEyVTJKWFJEZGxjSEJ2VEVkYVl6aFhiamRPYVc5SmVWaFNSV3RCUzJKR2NsZzJYM1ZNYms1SmMxTkRXbTFEUjBkYVJqbERkbFpyWnpCeWEyVlBNbkZUY25KU1lrcElPSGRyY0d4YU5UQlhlVEU1U2kxWmNGaHpTR3BVWmxGTk5XcEpOelkwZDI1S1dqTVNGMkZ6VFhGaFgweHZUMlYyYWpRdFJWQm9XVmRIYVVGbkdpSkJTRTR3UlRkSVpuUlNOVE16VDBWak1VTnVaVTVDYW1rNGVEWk9PWFpMZFhSMzo5MjlkYjRiZA",
+    "fingerprint": "product manager personalization amp martech innovation sk 32057|skill|73kls0",
+    "title": "Product Manager – Personalization &amp; MarTech Innovation [SK-32057]",
+    "company": "Skill",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-22T15:00:00.000Z",
+    "salaryMin": 60,
+    "salaryMax": 65,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-%E2%80%93-personalization-amp-martech-innovation-sk-32057-at-skill-4503195394",
+    "source": "LinkedIn",
+    "score": 47,
+    "reasons": [
+      "Positioning fit (platform, B2B, operations)",
+      "AI signal (AI, ML)",
+      "Resume fit ~18%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-22T18:37:36.874Z"
+  },
+  {
     "id": "aGRqT2R5bHBvXzd6VFRtT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXakJSVG5CQlgyMVZRMlo0Tmt4bVpsSkxYM0o1U25OUGJXNWZia2w1VkdwQ2JFeEhYMU5SZUZJeVVESkJXSFZmYTJobWVIVjRialp2YlVsQlZqTnpWM1pxUWxOWWREbENZMU5yY2pkTk1rUkJNM1IzWmtaRWNIaEpUMlpNVjNWQ1gxRmxhM1JYVkdOZkxXeFNaeTEwU1hSUk1Va3dTbFZKVDNodk4xaFdkekZUWjJ0NVdFUVNGM052TkhCaE5rc3dVRXczZG5KMVJWQm9ZamRETWxGSkdpSkJTRTR3UlRkSU1EQTBibk5JTm1FeVluZG1WMmw2WDIxUGNrRnNkbmxGYnpaQjo1ZmU5MmUzYw",
     "fingerprint": "data product manager 20200095|capital group|gm5w77",
     "title": "Data Product Manager - 20200095",
@@ -4754,179 +4925,5 @@
       "Remote"
     ],
     "fetchedAt": "2026-11-11T19:07:18.099Z"
-  },
-  {
-    "id": "dzlidi1wVkFpYVcxUkNoVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkZDWVhkWUxTMWpXbmRHVEZSTlpVTm9ka3AyWHkxclpUTm9WMHhSWmtwVU9YUmZjWGhDTFhGeFltWnZkRGhHWjFjemRuRTViMEpOV1ZoMWVXdHBNR0YyY1V4WFlXVTNiRnBOVjFscGJsUnhjVkpKWVRaR1VWbEhSMjUwY1dGbFlXVnJlR05FVEdGRGREUjBlbTlVVVRGTWFYUklWSEJSYlhwWWFXaG1Ua05wYUhORFpXc1NGekp5ZWpCaGRucHhTRmxIZUhjNFkxQnpkbGhDTmxGM0dpSkJTRTR3UlRkSGF6aFJaRGRMWTFKTFRUQlZPVVJIVWxOd05HaFJSRWR2V2pSbjoyYTBmZTE3YQ",
-    "fingerprint": "senior product manager retention 5m to 50m users|jerry ai|5rsu1p",
-    "title": "Senior Product Manager, Retention (5M to 50M users)",
-    "company": "Jerry.ai",
-    "location": "Boston, Massachusetts",
-    "locations": [
-      "Boston, Massachusetts"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T20:00:00.000Z",
-    "salaryMin": 160000,
-    "salaryMax": 210000,
-    "url": "https://www.indeed.com/viewjob?jk=8d773814d7a876cd",
-    "source": "Indeed",
-    "score": 38,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (marketplace, supply)",
-      "AI signal (AI, ML, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-11T19:07:18.097Z"
-  },
-  {
-    "id": "dGdQSk5uZldHNGp1U1V2c0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkpvU0VaYU5YWnNUMGxIZVY5UVVHcEJjV3RxUkVvM1R6RkpOM2hhTm5jd1NUSlBPVzlSTWt4S1dsRk1Oa2hQUlVKMlNuaFBhREpmTjJsV1JVbGFNRmRpWDA1aldHaE1aV2xMWkVJeVlYZzFlVXB2UVRWV01tcG9TbmhvZGxKdWMydHlZemRsYmpWTlpHeHpUWEJDY205U1JHNUxRVmxxUkZwaGNUSjVhRmhFVUZvMU5UUVNGekUzZWpCaGNtNUZVRWsyY1hjNFkxQjRORXcyT0VGUkdpSkJTRTR3UlRkSGMzVnZaVUoxY2xobFdFMWpjVXhvT1hoaWFYbG1jRmxxVDB0MzplZjUwNDg5OA",
-    "fingerprint": "product manager data intelligence baskql|bask health|uxl8mo",
-    "title": "Product Manager, Data & Intelligence / BaskQL",
-    "company": "Bask Health",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-11T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://builtin.com/job/product-manager-data-intelligence-baskql/12178650",
-    "source": "Built In",
-    "score": 57,
-    "reasons": [
-      "Positioning fit (platform, operations, SaaS)",
-      "AI signal (AI)",
-      "Resume fit ~27%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-11T19:07:18.096Z"
-  },
-  {
-    "id": "OTJUU0YzejRLSWc5d1hsa0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVE5XTVdwTVdrTktOamN5TVVka1NYbE5Ua3hOUkVFMmVUZHdWekZKUkc5ZmNHSTJPWE42Y2tSVGNIQmxXRU56ZVdobmFreDNWR1Y0U1hvdFNFVnBUMk5yTUV3MFlXMXhWbEZoTWpGa2REVlFjRnBaU1VvMU9VeFlMVTF6WTFndFNrWkJUMVZQWXkwMlgyaGtSRGhCZDBFeVJrZDJia0ZSTlRWS1JtUkJMVmhEZEZCbVpra1NGMGhYZW5waGRYcHBRalY1WldoaVNWQnlOa1JMTFZFd0dpSkJTRTR3UlRkRldXZFBMVVl4U0ZWalRFTTBVMVJ2WmpVNWIwWTFhVEk1ZWkxbjo2ZTNjY2YwZQ",
-    "fingerprint": "product manager bathroom wholesale segment|fortune brands innovations|-vsh7nz",
-    "title": "Product Manager - Bathroom Wholesale Segment",
-    "company": "Fortune Brands Innovations",
-    "location": "Riverwoods, Illinois",
-    "locations": [
-      "Riverwoods, Illinois"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T00:00:00.000Z",
-    "salaryMin": 90000,
-    "salaryMax": 135000,
-    "url": "https://www.builtinchicago.org/job/product-manager-bathroom-wholesale-segment/12156566",
-    "source": "Built In Chicago",
-    "score": 6,
-    "reasons": [
-      "Positioning fit (platform, B2B, supply)",
-      "AI signal (AI)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-10T19:10:24.691Z"
-  },
-  {
-    "id": "ZUNDMnRMdzZPQzJVMjgyN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTFGWTFCVlpEUnpjMGRsZDFCM05qRjRXVWRSVkVweFZXVmxkVEpUVEhSTVVGb3pkbEJuU0RkUlFqZExjMEZLTmpWTk9GcEZjRzF3TXpFMlREUk5SVFF4UWtoV1JHbzNZVTVhYkZGZlJHbE5jM3B1U0VwUFVuSlJSWFpTU2xKQk1EVXlNaTAzVUZKNVFtVTBjVk5tY1VwRWJ6UldUVzl0TlZsemVsVlhlR2RVTkROMVkyd1NGMGhYZW5waGRYcHBRalY1WldoaVNWQnlOa1JMTFZFd0dpSkJTRTR3UlRkRlVrWXpZV3BCVUhSTFdrTTNVMWhWZEU1SWFteHpVMkYyVmpGMzpiMTUyZTE3NQ",
-    "fingerprint": "staff product manager data monetization|echostar|-7kaxsv",
-    "title": "Staff Product Manager – Data Monetization",
-    "company": "EchoStar",
-    "location": "Littleton, Colorado",
-    "locations": [
-      "Littleton, Colorado"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T00:00:00.000Z",
-    "salaryMin": 110110,
-    "salaryMax": 157300,
-    "url": "https://www.builtincolorado.com/job/staff-product-manager-data-monetization/12148481",
-    "source": "Built In Colorado",
-    "score": 12,
-    "reasons": [
-      "Positioning fit (platform, SaaS)",
-      "AI signal (AI, machine learning, ML)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-10T19:10:24.690Z"
-  },
-  {
-    "id": "T3Fjd24xS1pOSFRQcVVLQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGRDV0hSRWNVZGxMWFJaY1dVNWVYTTRXRTEzWVZKNVgzcE9aWEp1Y1hsVmJIQkZRbVp3Y25Kd1RFNXJaVTkwZWxGelZXdzNZVzF2VDB0UVF6VXdhMWhpWVdoaGJYcEhTbFptYjBNNGQzRkhkaTF2ZDFoWlRUaGxUVEp0Y1hwM1VUZDNZemcyU2trM1EzZFZVbVJZTTNoTFIybE1ZMHBVYjNZd1MwZFRNVWRoVW5CNGQyc1NGMGhYZW5waGRYcHBRalY1WldoaVNWQnlOa1JMTFZFd0dpSkJTRTR3UlRkSVdVTlBlbkY1Tld0NlkzZ3RWMGhDWkROSFoyOUhiMGRHUlZwQjo4NmZmYWY1Yg",
-    "fingerprint": "senior product manager marketplace integrity trust|linkedin|dmroa1",
-    "title": "Senior Product Manager, Marketplace Integrity - Trust",
-    "company": "LinkedIn",
-    "location": "Mountain View, California",
-    "locations": [
-      "Mountain View, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T16:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-marketplace-integrity-trust-at-linkedin-4489488549?refId=AsCEB9vMDKkGgGAmVFv2bw%3D%3D&trackingId=yTlK%2FqVsSPmzqglrwsFVxA%3D%3D",
-    "source": "LinkedIn",
-    "score": 70,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (marketplace, platform, network)",
-      "AI signal (AI, ML, agent)",
-      "Resume fit ~16%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-11-10T19:10:24.689Z"
-  },
-  {
-    "id": "YVlGMWxsSkRaNFR6WGZNdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakJSTldkUVZFRlphVWhLVFRoaE9GTkxUVWhOYm5wb2JVVTNWVWN6TVZkTk5IbGtTamxWWWpKSGJWWldZVkZ1U1ZwSGRraHFkV1JIWkVWbFdqWlNVMmgwYkRGSU5GZGFVMUozVVZBMWMyaHBWa2hrYm5oME5uSlhOVXBNV1U1VmRVSTFSMkY0VUZFMWMzSkNUVE5XWm5GMk4ydFNVa0pxVFZscVYxRmtYemc1ZWtobFVDMFNGMFl5ZW5waGNrdHhTRTR5YXpKeWIxQXhPVmhZYlZGTkdpSkJTRTR3UlRkR01XbFNWSFpTTkVadmVqTjJVMWd6WDBKeWJHTkJZVGw1V1dsMzoyZTJmNjZiNg",
-    "fingerprint": "senior product manager lifecycle growth apex legends|electronic arts|-oj1ngw",
-    "title": "Senior Product Manager - Lifecycle & Growth (Apex Legends)",
-    "company": "Electronic Arts",
-    "location": "Los Angeles, California",
-    "locations": [
-      "Los Angeles, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T04:00:00.000Z",
-    "salaryMin": 114000,
-    "salaryMax": 217000,
-    "url": "https://www.indeed.com/viewjob?jk=387b4e702fb6a3d9",
-    "source": "Indeed",
-    "score": 27,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform)",
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-10T19:10:24.688Z"
-  },
-  {
-    "id": "b25zYkVJZVpuWldWeDhXRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGxhTFZwNVRsaHpPRnBmU214aE1tUnBObVZFUjFFeU4xaGxRVEJGYVVReGRXcHJOVzFzWDNWSVRHVkRUbG93UnpSVFpWTjZXa2hTWDAxWmFUSmtla3czT1UwNVltZEdOSGd6V21sUmVXazVXWFJXTld0c2RESnROMHhWVmxwamFGQkZNM1JsVFRkdlEwMTVWemROZUZJMWQwTk9XbmhpVUVScmFWZFhVWHBhVDBsdlFqY1NGMFV5ZW5waGMwUmlUMW8yYVRWT2IxQXhjMGhCYjFGM0dpSkJTRTR3UlRkSFJVeFdVbFZ0UkdsZlRWaExZbTk2UkZvMVVqRkpNa2xuVGs5UjpkYjY0NWE1Nw",
-    "fingerprint": "data science product manager|liberty mutual insurance|-dgjg73",
-    "title": "Data Science Product Manager",
-    "company": "Liberty Mutual Insurance",
-    "location": "Boston, Massachusetts",
-    "locations": [
-      "Boston, Massachusetts"
-    ],
-    "remote": false,
-    "posted": "2026-11-10T00:00:00.000Z",
-    "salaryMin": 137000,
-    "salaryMax": 257000,
-    "url": "https://www.builtinboston.com/job/data-science-product-manager/12166599",
-    "source": "Built In Boston",
-    "score": 32,
-    "reasons": [
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, LLM, GenAI)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~25%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-10T19:10:24.685Z"
   }
 ]
