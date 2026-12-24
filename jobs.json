@@ -1,5 +1,132 @@
 [
   {
+    "id": "VFBLMHhXT1ZGeVlYc1pBSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWHAwY1dWaVRFVTFXVmxTUjNkUlpFeHRha0UxTm1OSFpFUnlUVU5tU0VsWmFHSkJkemQzWDA5M2RFdGtSRkJNVlMwMFdFMU9lbXcyVTJWaFdrc3hiREF0YUV4T05YUjVRMjh3VVRKVWJURkNYMVU1Wld4WVFVZGZNVWxYV2xFNGRYTTVVVzVRWDBOaGIzRmhWRWc1WjI1MWFXWm9USE15VG5SSVZrMW1TMFJRYzFCWloyZ1NGMGN5UVhSaE5YbzBVRXQyU0hKMVJWQjRiMjVzTWtGakdpSkJTRTR3UlRkSWNtSlhYM2h6Vkc5MU1UVnhSbEpUTm5KWmIyMDFXRlZwY2xkQjpjOGJjMTNhMg",
+    "fingerprint": "senior project product manager|ips corporation|-obfo84",
+    "title": "Senior Project & Product Manager",
+    "company": "IPS Corporation",
+    "location": "Remote, Oregon",
+    "locations": [
+      "Remote, Oregon"
+    ],
+    "remote": false,
+    "posted": "2026-12-24T06:00:00.000Z",
+    "salaryMin": 120000,
+    "salaryMax": 150000,
+    "url": "https://www.indeed.com/viewjob?jk=cbfb7e678d8b4791",
+    "source": "Indeed",
+    "score": 16,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (operations, network)",
+      "AI signal (AI)",
+      "Resume fit ~19%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-24T18:10:50.135Z"
+  },
+  {
+    "id": "WUNIOUM5NTc0cGtWMGE5VUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEk1U2xaVE0xQXllakpsYjI5MU5qZEVOME5OYlV0S01VVjZOSGxFUTFwek9FeE9jMUJSVG5kU1pUaFRSVFZhZUhKUFpIaHdUbWhyVTB4aFEyeHZOWEU0VFdnNFluVlVhbnBsV0U1eVNYSkNWMGsyY0d0blZHdGhUa1UxTTJkNWJWbHlOVVZUYkU1VUxXeE1aV1J6UjB0MVJsUmFielp2VVZsNE1tbEJWRTVWVkZJdGMzTVNGMGN5UVhSaE5YbzBVRXQyU0hKMVJWQjRiMjVzTWtGakdpSkJTRTR3UlRkSWR6Tk9WbFkzYUU5elkwTnpSbVJPWjNSVGNHbGFSRkZJYkZSQjo5YzhiMjIwNg",
+    "fingerprint": "senior product manager scientific intelligence autonomous labs|thermo fisher scientific|-gxqu95",
+    "title": "Senior Product Manager, Scientific Intelligence, Autonomous Labs",
+    "company": "Thermo Fisher Scientific",
+    "location": "South San Francisco, California",
+    "locations": [
+      "South San Francisco, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-24T00:00:00.000Z",
+    "salaryMin": 155000,
+    "salaryMax": 200000,
+    "url": "https://builtin.com/job/senior-product-manager-scientific-intelligence-autonomous-labs/13932368",
+    "source": "Built In",
+    "score": 71,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, agent)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~22%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-24T18:10:50.135Z"
+  },
+  {
+    "id": "Q3JzalhYa2txSl9abWI0U0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFUxTlZoeFdHbDVka2g2VW5OSVdFOTNURkV6Y0hkRE16TnBlSFpDTjNCVFVuZGlZMjVvVlRoemNIQkxjVmd3VWpacFVsUnBPRU5pYzBOSlRYazBNbUZyYldobFJWVlZUa1JrWVZSUGVFTm1lWE5LY1ZWcWN6TmlWVmhEVjFoQk9WRm1WRm8yZGpONFJ6WlJTbkJzWkVkak1UaHRlbXBwTTFZM1ZIVkNjelV0WDFCa1pXMFNGMGN5UVhSaE5YbzBVRXQyU0hKMVJWQjRiMjVzTWtGakdpSkJTRTR3UlRkR1lWRlRibk5ITkcxR1lteExYM2hJU213MVZUUkpkelZpTjA5Ujo3NjQ0Nzk4Yg",
+    "fingerprint": "sr product manager ras stablecoin risk|visa u s a inc|m3fccq",
+    "title": "Sr. Product Manager-RAS Stablecoin Risk",
+    "company": "Visa U.S.A. Inc.",
+    "location": "San Francisco, California",
+    "locations": [
+      "San Francisco, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-23T20:00:00.000Z",
+    "salaryMin": 181000,
+    "salaryMax": 289000,
+    "url": "https://www.indeed.com/viewjob?jk=3586307f86739320",
+    "source": "Indeed",
+    "score": 80,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, operations, network)",
+      "AI signal (AI, GPT, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~16%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-24T18:10:50.134Z"
+  },
+  {
+    "id": "Wnp1VGFoOVBjOVg0bDVHN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamRIYzJSMGMzTk9SV3B6ZVVwT1dFSXpVWEpQV0RkTlluTkdlRUpQYVc5cWFHaENlVFJvYm1WdVMwVTRUMXBGT0VWS1FUaFRNMUZJVGtvMFVrbENSVEJaUkhnNFdETk1YMjFWZVRKMFkyeFhTRlV3UVhob1NrVmpSblpqUTJ4bFlqQmhaa1JqZDBVeFJuQnRSbGgwWVdodE0xTlVRbE5VU0dGdVVVMXNaWE15UldOaVFtWVNGMGRYUVhSaE5XNHlUWFZ1WVRCUVJWQnhjblY1T0ZGWkdpSkJTRTR3UlRkSFRWazRiRkZNWDNOVWRIRjJibmh1TVc5blFtRktiRTV1VVZwMzoxNzA5YjcxMQ",
+    "fingerprint": "engineering product manager hybrid|cisco|t2ndhs",
+    "title": "Engineering Product Manager Hybrid",
+    "company": "Cisco",
+    "location": "Durham, North Carolina",
+    "locations": [
+      "Durham, North Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-24T05:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/engineering-product-manager-hybrid-at-cisco-4506128889",
+    "source": "LinkedIn",
+    "score": 13,
+    "reasons": [
+      "Positioning fit (platform, network, enterprise)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~16%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-24T18:10:50.133Z"
+  },
+  {
+    "id": "OWlqVTBXMG9MaFZKZ1g1N0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkZTT1UwdE9IUnFla3RCU1ZoNE4zQnRTRnBqVUVkUlVYY3RiWGhCTjIxSVJGbEJiV2RyYURjdGNVdExWVUozWVhWNVFXOUxZalJPY1RONFVUWnhVRk5QVHpCRGFFWTRhWFpPYmtSU05IUkVZVmhtUTJSRFdrOUtNV1k0UW5Cd1REVlVXRFIxV21Sdk1IRXhObTVVTVZCeWQzaEZiekZJUlV4UFVsVXpha1p1ZVdGWlVEa1NGMGRYUVhSaE5XNHlUWFZ1WVRCUVJWQnhjblY1T0ZGWkdpSkJTRTR3UlRkR1YyMDRXbWx0UlZkcWJHWTNSbGxXV21wVWVsaERhVXhLYkhKbjplZjQzNTBhZA",
+    "fingerprint": "senior technical product manager senior consultant business product delivery|fearless solutions|wxbgfv",
+    "title": "Senior Technical Product Manager, (Senior Consultant, Business & Product Delivery)",
+    "company": "Fearless Solutions",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-23T20:00:00.000Z",
+    "salaryMin": 107667,
+    "salaryMax": 181957,
+    "url": "https://www.indeed.com/viewjob?jk=b4fa58c684ebd33b",
+    "source": "Indeed",
+    "score": 83,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, vendor)",
+      "AI signal (AI, ML, RAG)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~23%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-24T18:10:50.132Z"
+  },
+  {
     "id": "Q21ZVEFKVlJBVElPcVVudkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbHBvTUVFNFZFUmtRWEZKYUdSQmRFVjVOR2xHV1RnM2NUUnBOakpSUWxGbFpqTkpjVzlPTm14V1VXNHRSRk4zVVc1dlYwTkhUa1p4TTJGVll6aEdURVJSWmpBeWVXOHdSeko1VG1KMk5XMXVRVUpJWWtaTFFXTmhUMlIyVkdWWVdVdHBNR3hRWVVSME5HbFhTbmxhWnpCdE5UUnFiRXhXZEdwTGVsbFdSM0k0ZEZSbk1uSVNGMmRTVFhOaE9UYzNSMjl4V20xTVVWQnBjamRIZVVGTkdpSkJTRTR3UlRkRldqbDFaMDFwYUZsdWFEaGxNVVF5TXpaVVpsSlNXWGQ0WjBWUjpiM2UwMzhmZA",
     "fingerprint": "senior product manager health benefits core platform fraud|wex inc|-2sn43g",
     "title": "Senior Product Manager, Health & Benefits Core Platform (Fraud)",
@@ -4798,130 +4925,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-17T20:19:25.691Z"
-  },
-  {
-    "id": "T1VJU3hmY1ItS1VXMG15QUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkZvVTJsWVQwRlhjWFIxT1VaMU5tSTJhREF4VEUxWE1HeGllbXRtUWxablpHWnRYMFJHTlhoR2VFRnhhVUpTUVd0VVVHbHplR3N5U1UwM2RDMUhPR2xSUXpCYWJVMURVbEpqV0RSSFJVYzRNalpuWmpOMVIzVlJSelZuYTFJMkxXVTVOakoyUjNCS1UxWjFWM1UwZERWZlpsRTBTbU5ZTmtOYVpWZDFUbTlCVDNWdFJFY1NGM2x5WWpoaGRtcDNTVmxwWkhjNFkxQjRkRjluYTFGM0dpSkJTRTR3UlRkRldEZHBRbVZKU2kwMVVVWk9PVFZyZFZJMWIzQmtjV0ZaYWxWMzpiMGFjNjg0Ng",
-    "fingerprint": "product manager consumer credit commercialization|visa u s a inc|-wt8wz1",
-    "title": "Product Manager, Consumer Credit Commercialization",
-    "company": "Visa U.S.A. Inc.",
-    "location": "Foster City, California",
-    "locations": [
-      "Foster City, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T00:00:00.000Z",
-    "salaryMin": 157000,
-    "salaryMax": 251000,
-    "url": "https://www.indeed.com/viewjob?jk=08e028aa67c43ede",
-    "source": "Indeed",
-    "score": 13,
-    "reasons": [
-      "Positioning fit (platform, operations)",
-      "AI signal (AI)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.690Z"
-  },
-  {
-    "id": "WDlDU1BpbkJ0cWo0bXJPdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFZuZVMwNVFYcFZjVGRVUkVJMlVqSlZMVEIwWTNONlkyMVVZWG93WDIxSlh6SlBNRGxaY0c5WVRIcFJSbEUxTTFkV05YcFNaR0ZTZWtSdVRsODFTWHA0WVVjd1ozQXdWMmczT1hGVmFtWlhXV3ROWms1NGRubE5ibWxyZVhCV1pYaEdRemxqTlhneGMyOXFXSHBxUXpONWFIbFVXamRuWDBwd1kwRlBRV05pVDJKU1pYQVNGM2x5WWpoaGRtcDNTVmxwWkhjNFkxQjRkRjluYTFGM0dpSkJTRTR3UlRkRldUSkhhRWczVkRKeU1qRnVjRmxpWWxRNFpWUlJOMUZDYzBsQjo4MjA3NTkwMg",
-    "fingerprint": "group product manager commerce shopping core quality lead|google|-a2ckgz",
-    "title": "Group Product Manager, Commerce, Shopping Core Quality Lead",
-    "company": "Google",
-    "location": "New York, New York",
-    "locations": [
-      "New York, New York"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T11:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/group-product-manager-commerce-shopping-core-quality-lead-at-google-4490434427",
-    "source": "LinkedIn",
-    "score": 100,
-    "reasons": [
-      "Target company (Google)",
-      "Senior/Group title",
-      "Positioning fit (marketplace, platform)",
-      "AI signal (AI, machine learning, ML)",
-      "Resume fit ~17%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.689Z"
-  },
-  {
-    "id": "cjBxMTVVcXJrbkJvSzdLNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2hJTWxOM2FGOWxZVEkxUXkxV2JXeHhNbUZETTBSTlFVbEpiVGRZZDJwd01taHpZM1ZoU1dOSVVVRlZPSFZMZFVkNlJWRXpNazQxUzFOdGQwRXRRalJPWTJOTVEzY3lZak5QTVU1cmJtVlVOSGxaVG1sUVJURlpkbWxqTmtWcVgzSjFia2hKVFdOdU1WUlpObFF0YWpKT2RFTXpVV2gxYWxGUFEzcHFXR05wYlRKc0xVY1NGM1Z1V0RkaGRtcFNTR1ZsV1hCMFVWQTRaVGRNYVVFMEdpSkJTRTR3UlRkSGVXUkdObmhuYXpNNGFtVjJZMEZMZHpCMloyeFNPV0UzTlU1QjplMWQ0NTE1Yg",
-    "fingerprint": "product manager cisco partner experience platform remote|cisco|pa8uaa",
-    "title": "Product Manager - Cisco Partner Experience Platform (Remote)",
-    "company": "Cisco",
-    "location": "Durham, North Carolina",
-    "locations": [
-      "Durham, North Carolina"
-    ],
-    "remote": false,
-    "posted": "2026-11-16T12:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-cisco-partner-experience-platform-remote-at-cisco-4490296603?refId=jWfw3%2FNvw%2FdBhLU93ibdXQ%3D%3D&trackingId=LgWYHazzvSM8Frukk%2Fae2A%3D%3D",
-    "source": "LinkedIn",
-    "score": 12,
-    "reasons": [
-      "Positioning fit (platform, operations, network)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-16T21:29:39.766Z"
-  },
-  {
-    "id": "T3Y2cklwYm9zRFo0blphU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmhOUlhWNWVUZ3pSWEZLWjI1aVJtdGZkMWhVVFZJeVNTMHdOR05UWWs1dFlXZzRNa3RITVU5dlpXVTFRekJtUW05Q1FWWlJiWEZoTmpSWFgzWm5MVlF6TVhSSlgxSTJla1JwZG1Oc01VRndNRTVxWVVKRVMwSmhhM1Z1YUVSTldWbFdiVVpHV1MxT2JTMXRTamxJY0VWS1lreG1jSEptTnpkR1ltWmlhVWRxZFc5RVUwa1NGMGhLZGpSaGNsOVRTRnA2VVd0UVNWQnVjRE5rWjFGSkdpSkJTRTR3UlRkSFNGOWZOV1IxWkdSdVIzWlJaM2h4UzJSbmVXVjNOR280WHpKQjowYzJjZWFjNw",
-    "fingerprint": "senior product manager|potter global technologies|-kw0zm7",
-    "title": "Senior Product Manager",
-    "company": "Potter Global Technologies",
-    "location": "Maple Grove, Minnesota",
-    "locations": [
-      "Maple Grove, Minnesota"
-    ],
-    "remote": false,
-    "posted": "2026-11-14T01:00:00.000Z",
-    "salaryMin": 110000,
-    "salaryMax": 150000,
-    "url": "https://www.indeed.com/viewjob?jk=76a029fabe200df3",
-    "source": "Indeed",
-    "score": 17,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (operations, supply)",
-      "AI signal (AI)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-14T17:32:14.762Z"
-  },
-  {
-    "id": "TjVySmlCZlVqNFU3cUJ0V0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV0kyTnpGaGRVWnpTR3hhY205UFZGcFlNa3BETVd4RVRVbzBTR0ZFTFRGNFNXSlZYMEU0U2tnMk1IVlNlRTFYYlZKT1UyRllZbXhYUTFjek9VNDJlSFl5UW1SZldGcHhTMnhHYmsxMmNVUnNSbEZET1V4RFNXdHlPVVpmUmtjNU1tazJWRXhRWW1GbWVEazBiV2h6WVdOME5HMWFXVzlXTFVwWVVUZEhVVk01YkdsVE5ub1NGMGhLZGpSaGNsOVRTRnA2VVd0UVNWQnVjRE5rWjFGSkdpSkJTRTR3UlRkR00zQTVPVmQzVTBOa1lVMDJNRk5LWTNweVgxbHNhMnRSWjBWQjo3MmJmYjQ4ZQ",
-    "fingerprint": "senior product manager developer experience|trase systems|xw2not",
-    "title": "Senior Product Manager: Developer Experience",
-    "company": "Trase Systems",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-14T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.indeed.com/viewjob?jk=3a19e0409689292f",
-    "source": "Indeed",
-    "score": 73,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (marketplace, platform, enterprise)",
-      "AI signal (AI, ML, agent)",
-      "Resume fit ~19%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-14T17:32:14.761Z"
   }
 ]
