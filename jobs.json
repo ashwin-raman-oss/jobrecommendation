@@ -1,5 +1,30 @@
 [
   {
+    "id": "Rm4xdXJrckRJZ0V6WThQeUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVptTjE5ak1rMWpjMGREYjNGUldsSmpWV056YTI5TlVraFpXbEp5TWt0S1ozbE1VVUZPTW00MU1HeGlNVmR2YTJkV1EydzJlRTh5VkVkZk0zWlZUbE5uT0ZwR1oyRkpOMlpIZEdveWNXRnBSMU5KWW5SaGIzVlVXak0yZWxwdlRISlpXV1p3TTFRNU1rTnhUVFZ4TTNodGFqSTRMVXBMWVRGdFZXTm1NRGRuUmpkRVZtb1NGM1JNUlhWaE4wUTRRM1ZpVFRCUVJWQjJOVGRqTkZGRkdpSkJTRTR3UlRkSE9XNWFVa3hLU1RKMVJYVjBZVk5YT0VRNWFqRlpMVU5XVW01bjoyYTBmZTE3YQ",
+    "fingerprint": "senior product manager retention 5m to 50m users|mydigitalwork|amztdi",
+    "title": "Senior Product Manager, Retention (5M to 50M users)",
+    "company": "MyDigitalWork",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": false,
+    "posted": "2026-12-25T07:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-retention-5m-to-50m-users-at-mydigitalwork-4506335575",
+    "source": "LinkedIn",
+    "score": 35,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (marketplace, operations, supply)",
+      "AI signal (AI, ML, RAG)",
+      "Resume fit ~18%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-25T18:11:04.303Z"
+  },
+  {
     "id": "VFBLMHhXT1ZGeVlYc1pBSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWHAwY1dWaVRFVTFXVmxTUjNkUlpFeHRha0UxTm1OSFpFUnlUVU5tU0VsWmFHSkJkemQzWDA5M2RFdGtSRkJNVlMwMFdFMU9lbXcyVTJWaFdrc3hiREF0YUV4T05YUjVRMjh3VVRKVWJURkNYMVU1Wld4WVFVZGZNVWxYV2xFNGRYTTVVVzVRWDBOaGIzRmhWRWc1WjI1MWFXWm9USE15VG5SSVZrMW1TMFJRYzFCWloyZ1NGMGN5UVhSaE5YbzBVRXQyU0hKMVJWQjRiMjVzTWtGakdpSkJTRTR3UlRkSWNtSlhYM2h6Vkc5MU1UVnhSbEpUTm5KWmIyMDFXRlZwY2xkQjpjOGJjMTNhMg",
     "fingerprint": "senior project product manager|ips corporation|-obfo84",
     "title": "Senior Project & Product Manager",
@@ -4901,29 +4926,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-17T20:19:25.692Z"
-  },
-  {
-    "id": "LUVDR0FBWnRxbGR1MVRld0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazUzT0ZCWGRqUjJTUzE0VjJaRmJHWlZWeTF6ZDBGQ1NrTkdiRlIyUjJ4SlJrUnJaR05qVW5ZemRFSjJXVjh4UVRsV2RqaEdSbmhQYUhsNVZHcGpNSG8yWlZObGFFZFlaVEJHY2toTk9UTkVhbEZ3YjNGZlgyNWFhMDFGY0hsRlJWWlNWVk14ZGxKcWFsSXRXRGd6ZUZvMGJqbHdNMk5oVVdWVFRIWTFiV1kwY0UweU1HWVNGM2x5WWpoaGRtcDNTVmxwWkhjNFkxQjRkRjluYTFGM0dpSkJTRTR3UlRkRmIxTlRhbVF4TUhjNVVGcEVPV0kzUVhReVF6VTVSa1pyVDBsbjo5ZWI3ZGM3Yg",
-    "fingerprint": "product manager bdoadvantage|bdo usa|yso9wp",
-    "title": "Product Manager, BDOADVANTAGE",
-    "company": "BDO USA",
-    "location": "Tampa, Florida",
-    "locations": [
-      "Tampa, Florida"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T17:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-bdoadvantage-at-bdo-usa-4490469555",
-    "source": "LinkedIn",
-    "score": -5,
-    "reasons": [
-      "Positioning fit (enterprise)",
-      "AI signal (AI)",
-      "Resume fit ~12%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.691Z"
   }
 ]
