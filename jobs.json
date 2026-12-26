@@ -1,5 +1,28 @@
 [
   {
+    "id": "TDQxdFhzWG96OXFobUJjQUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEJHVDBjelRqYzRRV2x6YmtWNVVuUmphRUpQUWxwclNHaE9PVGxLUTNWbE1rcDZObTF3ZG1kVmIydEZVV1U0Wkc5RU9GRnJNbkprWjJOVGNuVmtka2RTVEhSYVVrNDFNMHN0T0dKUFNIVkJkelJwY20xdmRsUlFibmh5V2kxSllTMDBhakI0UzJsT2VYZDZabXhVV25kaGRsWmtaRTlsUkdORmNtMTBkMjVsVXpOVlVtd1NGM0pRVlhaaE5XWmhRblJYYURCUVJWQjZZVEpqYTBFMEdpSkJTRTR3UlRkSVVsUlRZMk5GVWt0NllVTXRhbmxIYjA1S05IWTNaV1pIV1VKQjo5ZWM2YmJiYg",
+    "fingerprint": "product manager energy code|ekotrope|-w5f5bz",
+    "title": "Product Manager - Energy Code",
+    "company": "Ekotrope",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-26T00:00:00.000Z",
+    "salaryMin": 80000,
+    "salaryMax": 100000,
+    "url": "https://builtin.com/job/product-manager-energy-code/10644264",
+    "source": "Built In",
+    "score": 21,
+    "reasons": [
+      "AI signal (AI)",
+      "Resume fit ~12%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-26T17:13:21.502Z"
+  },
+  {
     "id": "Rm4xdXJrckRJZ0V6WThQeUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVptTjE5ak1rMWpjMGREYjNGUldsSmpWV056YTI5TlVraFpXbEp5TWt0S1ozbE1VVUZPTW00MU1HeGlNVmR2YTJkV1EydzJlRTh5VkVkZk0zWlZUbE5uT0ZwR1oyRkpOMlpIZEdveWNXRnBSMU5KWW5SaGIzVlVXak0yZWxwdlRISlpXV1p3TTFRNU1rTnhUVFZ4TTNodGFqSTRMVXBMWVRGdFZXTm1NRGRuUmpkRVZtb1NGM1JNUlhWaE4wUTRRM1ZpVFRCUVJWQjJOVGRqTkZGRkdpSkJTRTR3UlRkSE9XNWFVa3hLU1RKMVJYVjBZVk5YT0VRNWFqRlpMVU5XVW01bjoyYTBmZTE3YQ",
     "fingerprint": "senior product manager retention 5m to 50m users|mydigitalwork|amztdi",
     "title": "Senior Product Manager, Retention (5M to 50M users)",
@@ -4901,30 +4924,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-17T20:19:25.693Z"
-  },
-  {
-    "id": "WVZIcGZ3cEx3empDTWR0YkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalF4V2tsVWRqbE5kVmxFZUhCSFEzQlFSa28xYmxWV2EwNXBXblZWWkdNd05HSlJibFF3VEVoVFRYQjNRa1kwZVZOVlFsUTFkVU4zZEhRMFpDMVdjMlZ6Um1adU1YTmtUemxsWWtoWmIyNVlPR0ZSVDNkMWFuQjFYMVYxZFZkRGIxWmhVSFpqUWxacVVIUkVVakZTTFZkblJXRjZjRkpUVUROa1p6UXllSGM1YlRadGIzRVNGM2x5WWpoaGRtcDNTVmxwWkhjNFkxQjRkRjluYTFGM0dpSkJTRTR3UlRkR2FIaEpTbEpuZUZrMFpWVkhORmRZVEhkSVV6RlhiMlJYY1Rabjo0OTE5MjI0Mw",
-    "fingerprint": "product manager technical|t mobile usa inc|-eyt39m",
-    "title": "Product Manager, Technical",
-    "company": "T-Mobile USA, Inc.",
-    "location": "Frisco, Texas",
-    "locations": [
-      "Frisco, Texas"
-    ],
-    "remote": false,
-    "posted": "2026-11-16T23:00:00.000Z",
-    "salaryMin": 103400,
-    "salaryMax": 214360,
-    "url": "https://www.indeed.com/viewjob?jk=ff09007ce5eafc94",
-    "source": "Indeed",
-    "score": 27,
-    "reasons": [
-      "Positioning fit (platform, vendor, enterprise)",
-      "AI signal (AI, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.692Z"
   }
 ]
