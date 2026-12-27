@@ -1,5 +1,101 @@
 [
   {
+    "id": "cncyVWdIM01HWVFFb1Q0cEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkUxU2paTmMwZDNiRWxyVEdOc04yaHNaMEozVFhWUWVVUTBhV3R2T1ZWemNYbGZUMnB4WkZvMmVsUndjVEZ2YlRWS1ZqZFpZV3hoT0RkVVgyMUVWa0ZaVDNwM2FYZGpaMGhGYlRZMk1VUnpVVGxvU1U1NlRWaFdZMkpOVlRkWlUyOU5UMFpHYm1oQ04yeG1aazVHY0ZnNWRqTkdVVFYzYWxnNVJWSlRVMDFET1RsMWJuY1NGM1JWTUhoaE9GaE9UWEZYZW0xMGExQjRZVjlNYlZGbkdpSkJTRTR3UlRkSWNHcEZYMnBxUjFOcVVUWXhSVFpQUWpsMFJsQlJaMTlCVHpoMzpkNGM4NTUzNA",
+    "fingerprint": "product manager|yaskawa america inc|-9l5re6",
+    "title": "Product Manager",
+    "company": "Yaskawa America, Inc.",
+    "location": "Waukegan, Illinois",
+    "locations": [
+      "Waukegan, Illinois"
+    ],
+    "remote": false,
+    "posted": "2026-12-26T18:00:00.000Z",
+    "salaryMin": 100000,
+    "salaryMax": 165000,
+    "url": "https://www.indeed.com/viewjob?jk=85f289273a4d7bf9",
+    "source": "Indeed",
+    "score": -8,
+    "reasons": [
+      "Positioning fit (vendor)",
+      "AI signal (AI)",
+      "Resume fit ~15%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-27T17:41:10.789Z"
+  },
+  {
+    "id": "RExldHMwUngxVGNRa0RuekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXhMVHkwMFIyWnVNMkp3TTFoTWIzRnJlRzl1WlZGNk5qQkVVSGczYzJoblRrZFVXazVOWkVGUFlYcHJUekJpWmkxVlkwOWlXR3h6VDB0TVp6VlpSbTAyTVhkQk1YazBaMGxZWDBSUFlsWmZjWE4xVDFwVWVtMXlUakZHVW1STFoyMW1OMVF6WkZGSGRUazVhRGd6YXpOcGRtOVlTVWxKTVd4T2FtcGlUblF3VkRNeWIyOFNGM1JGTUhoaE4xaFNUSFZIZW5GMGMxQXhXWFU0T0VGRkdpSkJTRTR3UlRkSVJHbHBUSFpNYURreFJHVkVNMU5xWTJwVFdFTjRTa1IzZVdKQjoyOTc2OWVkZg",
+    "fingerprint": "sr product manager career agents|linkedin|mettqr",
+    "title": "Sr Product Manager, Career Agents",
+    "company": "LinkedIn",
+    "location": "Sunnyvale, California",
+    "locations": [
+      "Sunnyvale, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-27T09:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-career-agents-at-linkedin-4483176143",
+    "source": "LinkedIn",
+    "score": 51,
+    "reasons": [
+      "Positioning fit (marketplace, network)",
+      "AI signal (AI, LLM, ML)",
+      "Resume fit ~16%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-27T17:41:10.788Z"
+  },
+  {
+    "id": "WEMtNkNJNlY5SHRMN3NoUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTVOVm5BMGRYTmpYMEZ1WHpWYVZtbG9WSGN4YTBzdFZURkNYMFpuYjAxM1JWTkdXRjlHWVhkVVZUWjBSWGRoWkdOUVowMDRVM2RQVUdoMVZVUlhabkJPVFRJM1oyTlRMVFE0VDBZd2VVdGhaRlowU0VOcWQzVXlXV00xUlRKc1kyOVNabFppWTBsdWNuYzNRaTFSYzJkNU9GSnJTbmhLUmtkM05sSnJNVVJMT0hOS2RqRVNGM1JGTUhoaE4xaFNUSFZIZW5GMGMxQXhXWFU0T0VGRkdpSkJTRTR3UlRkSGIyVmlibWwxTVd3NFUzUnFNamRqWlhkR1JrTk9VSE5oYzAxUjpjMmNmYTdlYw",
+    "fingerprint": "senior product manager 2702|floodgate medical|k83trv",
+    "title": "Senior Product Manager - 2702",
+    "company": "FloodGate Medical",
+    "location": "Orange, California",
+    "locations": [
+      "Orange, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-27T08:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-2702-at-floodgate-medical-4491011365",
+    "source": "LinkedIn",
+    "score": 3,
+    "reasons": [
+      "Senior/Group title",
+      "AI signal (AI)",
+      "Resume fit ~11%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-27T17:41:10.788Z"
+  },
+  {
+    "id": "WnJHYmVIVjlVMU03NjNEaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFo2ZEhCSk1YQlZNR0pLTm10NU56RmpNMUUyVEdzeWIxWmxNQzFGVld4U2RVUkViMHRDUTNZNE5YRTJlWG94V1hGQ1MyUmZOV053WjNwU01tZG9la0ZCVkVaWk9GcDJUbEJCY0cwelNVTTFla0pZVVV3M2RGaENjM2xpU25SNlRtTXhUbmwxUjNoM1RVVk1UV05IZWxaVFYxcHFhVmxEVjNWd1NpMHdlRkZTU2xVeFRrd1NGM05yTUhoaExXVk9RVGx4YkhkUVFWQnNVSEpSZVZGUkdpSkJTRTR3UlRkSE5IUjZWRE5YTjI1ZmJDMXdWbXQxYzBWaVJrUjNha2cwVjFaUjowZDI5NGE2Yg",
+    "fingerprint": "it programmer analyst manager product manager|maryland environmental service|i4y2rh",
+    "title": "IT Programmer Analyst Manager (Product Manager)",
+    "company": "Maryland Environmental Service",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": false,
+    "posted": "2026-12-27T09:00:00.000Z",
+    "salaryMin": 93440.94,
+    "salaryMax": 128481.3,
+    "url": "https://www.indeed.com/viewjob?jk=7dcc3bb3a7c3e8e9",
+    "source": "Indeed",
+    "score": -6,
+    "reasons": [
+      "Positioning fit (vendor)",
+      "AI signal (AI)",
+      "Resume fit ~17%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-27T17:41:10.787Z"
+  },
+  {
     "id": "TDQxdFhzWG96OXFobUJjQUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEJHVDBjelRqYzRRV2x6YmtWNVVuUmphRUpQUWxwclNHaE9PVGxLUTNWbE1rcDZObTF3ZG1kVmIydEZVV1U0Wkc5RU9GRnJNbkprWjJOVGNuVmtka2RTVEhSYVVrNDFNMHN0T0dKUFNIVkJkelJwY20xdmRsUlFibmh5V2kxSllTMDBhakI0UzJsT2VYZDZabXhVV25kaGRsWmtaRTlsUkdORmNtMTBkMjVsVXpOVlVtd1NGM0pRVlhaaE5XWmhRblJYYURCUVJWQjZZVEpqYTBFMEdpSkJTRTR3UlRkSVVsUlRZMk5GVWt0NllVTXRhbmxIYjA1S05IWTNaV1pIV1VKQjo5ZWM2YmJiYg",
     "fingerprint": "product manager energy code|ekotrope|-w5f5bz",
     "title": "Product Manager - Energy Code",
@@ -4825,104 +4921,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-17T20:19:25.698Z"
-  },
-  {
-    "id": "LUphQ0dkc1FqS0dKLTVoaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblEyZURCcU9USjBZM2hZTVdKb1VXdEljVzlSYVhsYWRqYzNUbGxtTFU1SlFXNUhiM013VGtSdGQzbzNSbUZ0ZWtwQlFteDJXVVpSVmpKS2FVcHdSMm80VkVsMGFWSnBWeTFtVTE5T2NHTmtTWGxsY1hOcFJIa3dlV00xUWtwV01sSnZYMWsxTmpONFdVTXRWVmRRY2pkWGVUTTRVVlJhYkZBeU5uTlNNbHBSWXpWYU5Hd1NGM2szWWpoaGIxZE5TWEkyYlhCMFVWQXljMFJuY1VFMEdpSkJTRTR3UlRkR0xUUmhabU5FTVhodFkyVkVNVU5TTUMwNVVVSnpaVXBTVWxCUjoyMmJkNjJjNQ",
-    "fingerprint": "product manager ai enablement strategy|american eagle outfitters inc|-ax7qnm",
-    "title": "Product Manager - AI Enablement & Strategy",
-    "company": "American Eagle Outfitters Inc.",
-    "location": "Pittsburgh, Pennsylvania",
-    "locations": [
-      "Pittsburgh, Pennsylvania"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T17:00:00.000Z",
-    "salaryMin": 93000,
-    "salaryMax": 132000,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-ai-enablement-strategy-at-american-eagle-outfitters-inc-4491183842",
-    "source": "LinkedIn",
-    "score": 18,
-    "reasons": [
-      "Positioning fit (platform, operations, vendor)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~20%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.697Z"
-  },
-  {
-    "id": "ejFkV0RFMDZTREVBQVl1c0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2xDUXpsNk1EaFRRMHhQZVRCNGFETjVhMXBIYldaRGQwZG9TR05ZUnpRM2N6Um9VbmhrYnpRd2JrMWhRbUo2Um5RNFZtOTZja2xWUnpOeVMyTlVYME4wTTBkQmRuWkpja0owUTNjNWJYUkNSbWR0WnpaWVl6WlZVM1Z1VTI4eGIxcG5abkJEYjJoWVdsbFhYMmhsYjI1UFdsUXRkMk5YYmpSd1JWSm9kM1Z2Um5WV1dFZ1NGM2szWWpoaGIxZE5TWEkyYlhCMFVWQXljMFJuY1VFMEdpSkJTRTR3UlRkRlFUVnZNbmd3Ums1QloyeHBVREZvZFRCUWFFTTRPRlJzVDJOMzo3YmI3ZTk5YQ",
-    "fingerprint": "senior digital product manager|transamerica|hm2mwn",
-    "title": "Senior Digital Product Manager",
-    "company": "Transamerica",
-    "location": "Philadelphia, Pennsylvania",
-    "locations": [
-      "Philadelphia, Pennsylvania"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T16:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-product-manager-at-transamerica-4491177616",
-    "source": "LinkedIn",
-    "score": 42,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (marketplace, platform, operations)",
-      "AI signal (AI, agent, RAG)",
-      "Resume fit ~24%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.696Z"
-  },
-  {
-    "id": "QnpLbmhXSUVZNHQtVE1WSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbTlqWkdOVE5HTkhUbnAzVlRrMlExaHJNMUpKVDNwQmVtOXJOWHBHYlVkRVdYaExUMDkwUkZoeVRtMTJlV0ZPUnpadWMyVlhla3h2UWtoVFpVUXdZWGwyYUhBMGNtWkJYMUUxYkhOQmVuRnNkWFZQZVZoUFRFaGFVbEJvYTFGcU9HaFFSV1l3T0dGWlNqUjBNMjE1WlVoUFJrRktkekJCZEZVellWaHlSbUZtZFhKbWVtSVNGM2szWWpoaGIxZE5TWEkyYlhCMFVWQXljMFJuY1VFMEdpSkJTRTR3UlRkRmNHdDRNRGRwTm14YVNscHFjVk5vUkdRNVVVNU9lR3RPTlVWMzo4Y2MxZmNkNA",
-    "fingerprint": "senior product manager relay supply product tech|amazon|6y6ats",
-    "title": "Senior Product Manager, Relay Supply Product & Tech",
-    "company": "Amazon",
-    "location": "Nashville, Tennessee",
-    "locations": [
-      "Nashville, Tennessee"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T19:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-relay-supply-product-tech-at-amazon-4491722465",
-    "source": "LinkedIn",
-    "score": 98,
-    "reasons": [
-      "Target company (Amazon)",
-      "Senior/Group title",
-      "Positioning fit (operations, vendor, supply)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~20%"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.694Z"
-  },
-  {
-    "id": "dXBCcnJxTmMwM3ltc2JSZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbHBWZGpndE0xUjNVVTltT1ZCeU0zZFFiRlZrT0hoQmVFWlpYMUJEYzNJNGRuVkdOVXRQUm0xTVlrZHhSVk4xUlhKM2FXVjFNWEZaVUhaTk0weEhlbHAzVVRGblJuSkllVTVGVTJWaFIyUkpUMWxoVEdoMlpsUmZkeTFJVERZME1WUlRSa0pTWlROQlJrSmlhMmhMTTAxcVVVbzJZWFZ2VFRWbVowcEJiamhvUzJzMmFrNFNGM2szWWpoaGIxZE5TWEkyYlhCMFVWQXljMFJuY1VFMEdpSkJTRTR3UlRkSU4wMDFkSFF4VXpoS1JrTTVWRmQ1UW1GelNrUk9aazAzVmxsMzowYzJjZWFjNw",
-    "fingerprint": "senior product manager|robotics technologies|7s1d4p",
-    "title": "Senior Product Manager",
-    "company": "Robotics Technologies",
-    "location": "Hercules, California",
-    "locations": [
-      "Hercules, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T01:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.indeed.com/viewjob?jk=26bf959deaf7587e",
-    "source": "Indeed",
-    "score": 44,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations, vendor)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~26%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.693Z"
   }
 ]
