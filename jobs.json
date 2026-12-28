@@ -1,5 +1,78 @@
 [
   {
+    "id": "S0Zac3RuYUJUMnIzZi1vSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2RLTkhOblgxSnJhVEJFWmtneFJIUmxlbFU1VXpWcFEzUkhTbkYxVkZjeE9ITnhibVZCWjA1WlJGODJkbmRaYzFJd1VFazJZM3B2UzJKSVFqRjVhbVZyY21Vd1kybFNjbmR5YlU1T09FRk5YM2RSTjAweU1XRlhNM2R4UW5BdFpIcHdVVEZET1d4RVZpMTBOVUZLYlVoNmNUSllia2MxWjA1eFJsb3hRVEEwTjJGd2N6UVNGMDQ1YjNsaE9UTkdRbGw1WVdoMlkxQm5OblZaYlZGRkdpSkJTRTR3UlRkSFoxUkplR2RqUnpadVEybGxaM1ZwYVRWU1ZTMVVNRkJuTUhoUjo5MjYxODU1Nw",
+    "fingerprint": "product manager agentic commerce|teleperson inc|-er2wp2",
+    "title": "Product Manager, Agentic Commerce",
+    "company": "Teleperson, Inc.",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-28T07:00:00.000Z",
+    "salaryMin": 200000,
+    "salaryMax": 260000,
+    "url": "https://www.indeed.com/viewjob?jk=7d0765b81c4d7b62",
+    "source": "Indeed",
+    "score": 50,
+    "reasons": [
+      "AI signal (AI, LLM, agent)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~15%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-28T21:53:02.875Z"
+  },
+  {
+    "id": "bEdSRHduODNKck5TcklLRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVJQZW5KVVl6VXhkbkZWUVV4aFl6WTFjRVptVlMxSU4yZEJNVGRxUTBaUVpFeFhXV1ZWU1RaU1ltTTJXSFpWWVhwVlVXMTZjMFpOUzBjM1pWbFZWV2R1T1RoSWRqSlFOMTlLTm01bFptcHFTRTEyVkVoQlkzZFhValJXYTJkdVNsbDZkbE01UXpWa1dqVktabWQyVUhvdGNUTnJjVk5sVldrM2RGRktTWGx4ZDNRMlUyMFNGMDQ1YjNsaE9UTkdRbGw1WVdoMlkxQm5OblZaYlZGRkdpSkJTRTR3UlRkSFFrOWlabWhuYXpGaWIwNVljM0kxU1V0dk1Ua3pORjh5ZEZGbjo5ZWUyMDU0NQ",
+    "fingerprint": "senior manager product manager business line of credit|american express|4655m8",
+    "title": "Senior Manager-Product Manager Business Line of Credit",
+    "company": "American Express",
+    "location": "New York, New York",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "posted": "2026-12-28T17:00:00.000Z",
+    "salaryMin": 103750,
+    "salaryMax": 174750,
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-product-manager-business-line-of-credit-at-american-express-4505804599",
+    "source": "LinkedIn",
+    "score": 34,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (enterprise)",
+      "AI signal (AI)",
+      "Resume fit ~11%",
+      "Visibility location"
+    ],
+    "fetchedAt": "2026-12-28T21:53:02.874Z"
+  },
+  {
+    "id": "aXpUWndLNjRaZHM5T085akFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFk0TTNOamJYZ3hVRzl4V0dkeVZrdERVbFJTUm5kUmExZHFNVGN5TWtZNWFYWlBPV3BrZUVSek0zTkdVMTl6UlZKVE5XbE5hMlZWTlZGSldrNVVkRk0wY1dWc01HMVpVSFZ2U210WmVscFFkV1JEVXkxeFQzcE5ka3Q2WlhSRVJtMTBiVXR5TFV3NE9WRk1NV2swVjBOclFtVXhTV0k0TUZkYWFFdzVORFpXZG5aRFdUQVNGMDQ1YjNsaE9UTkdRbGw1WVdoMlkxQm5OblZaYlZGRkdpSkJTRTR3UlRkSFNHaHNTalZLWkRac1YwOVFNM2s1TkhkQ09GQmtVMUphUlhCUjpmNDNiNWNhYQ",
+    "fingerprint": "product manager markets technology|jpmorganchase|-xt646t",
+    "title": "Product Manager, Markets Technology",
+    "company": "JPMorganChase",
+    "location": "Jersey City, New Jersey",
+    "locations": [
+      "Jersey City, New Jersey"
+    ],
+    "remote": false,
+    "posted": "2026-12-27T23:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://builtin.com/job/product-manager-markets-technology/13982686",
+    "source": "Built In",
+    "score": 17,
+    "reasons": [
+      "Positioning fit (platform)",
+      "AI signal (AI, LLM, ML)",
+      "Resume fit ~24%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-28T21:53:02.873Z"
+  },
+  {
     "id": "cncyVWdIM01HWVFFb1Q0cEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkUxU2paTmMwZDNiRWxyVEdOc04yaHNaMEozVFhWUWVVUTBhV3R2T1ZWemNYbGZUMnB4WkZvMmVsUndjVEZ2YlRWS1ZqZFpZV3hoT0RkVVgyMUVWa0ZaVDNwM2FYZGpaMGhGYlRZMk1VUnpVVGxvU1U1NlRWaFdZMkpOVlRkWlUyOU5UMFpHYm1oQ04yeG1aazVHY0ZnNWRqTkdVVFYzYWxnNVJWSlRVMDFET1RsMWJuY1NGM1JWTUhoaE9GaE9UWEZYZW0xMGExQjRZVjlNYlZGbkdpSkJTRTR3UlRkSWNHcEZYMnBxUjFOcVVUWXhSVFpQUWpsMFJsQlJaMTlCVHpoMzpkNGM4NTUzNA",
     "fingerprint": "product manager|yaskawa america inc|-9l5re6",
     "title": "Product Manager",
@@ -4850,76 +4923,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-18T19:49:58.330Z"
-  },
-  {
-    "id": "MTVJd25aNC10b3puMDNobUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEZzYVZobk0zTjFlbFJtWjJKeVVqaE5SWEl4UjFFNU55MUpaazR0VG05eE5YVjVSMkozY1d0elMzQmtZalJoVkVoYWNURXlhbk4zVVRsUVdXMXViVVk0ZUVFME5Fa3hWa2RCTUVwV1FtOVJVRlp6YzBsWGNURkRYMjVKTlV0U1VFNUdiMVpxZVZZemVISXlhR05GV1d4SkxVTkRTbWsxUVhWeGMwRkpRell5ZVd4ZlZuRVNGMWhuU0MxaGNIcGxTMHRwUzIxTVVWQnVOSFk1TkVGdkdpSkJTRTR3UlRkR2RGWTVaM2hEZGpsb1JXMDJPWFZMVlZoQmNEQkNiVEF6TUU5bjpkNGM4NTUzNA",
-    "fingerprint": "product manager|haystack|42gbyc",
-    "title": "Product Manager",
-    "company": "Haystack",
-    "location": "Rose Hill, Virginia",
-    "locations": [
-      "Rose Hill, Virginia"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T08:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-at-haystack-4491807819",
-    "source": "LinkedIn",
-    "score": -4,
-    "reasons": [
-      "AI signal (AI, machine learning)",
-      "Resume fit ~14%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-18T19:49:58.330Z"
-  },
-  {
-    "id": "RnJCaFFvMzRUSjZKNURXTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFZzU25KTWNqaHpWVmxOTFV4d01WUnhkall3TVhkQlpIaHVZWEIzY1hWT05rTTBkbVpaUjE5c2NpMVVkVlZLZGtoWFkwaHhkMTh0UzBwd2EwcGhkRUpaWmpOWWVqWjFaRXQyTlZCQlUxSTFUWEpIYm10Mk9XdENWM1IwUVhkclpsZE9PRlZ2UWxkMWMxZExNMnRMTTNsQ2MzazBOVFJyVmxkQ2IySlJPRU4yVkhKckxWTVNGM3BNWWpoaGIzWnpUa3hwWm5CMFVWQXpXWFk0YTBGTkdpSkJTRTR3UlRkR09YUnhha3RsTm5JeE56ZG9lbGRtWW01Q1lWWlpOVVZ5T0c5QjpmMzU5YjAzYg",
-    "fingerprint": "mainframe product manager|signature it world inc|rngf6q",
-    "title": "Mainframe Product Manager",
-    "company": "Signature IT World Inc",
-    "location": "Sacate, Arizona",
-    "locations": [
-      "Sacate, Arizona"
-    ],
-    "remote": false,
-    "posted": "2026-11-16T22:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/mainframe-product-manager-at-signature-it-world-inc-4490148429",
-    "source": "LinkedIn",
-    "score": 7,
-    "reasons": [
-      "Positioning fit (platform)",
-      "AI signal (AI, ML)",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.699Z"
-  },
-  {
-    "id": "eC1EQXNKa2ExeFYzU0VweUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWE5wUkZCMFJXTlVaWEIxUTJrd1JFWlVOR05IUTJ3eWJGbFhSemRyY25oSmQwRlBiRWhFY25KeFNVaHRRazlzWVhVeFNVOTZZV3hIUjJkamRGQmZOazV3V0c5NFdGcEZWVTVCTW5ndE1YQm1ha2QwWkVkTk4wRm9hR2hRUm5aS1MySklkMGhETW1Gc1lVRndSbFF0ZW1GemNERnhPVGhtTlhSNVZWUkROWGxKYzNCUFNUVVNGM3BNWWpoaGIzWnpUa3hwWm5CMFVWQXpXWFk0YTBGTkdpSkJTRTR3UlRkSFFXVTRTMHhLUVd0Qk5VUkhkVTVrT1ZkR2VEUk1XVlYxWldwQjowYzMyZmQ2Ng",
-    "fingerprint": "fundraising salesforce data 360 product manager|american red cross|-lrmera",
-    "title": "Fundraising Salesforce Data 360 Product Manager",
-    "company": "American Red Cross",
-    "location": "Sacate, Arizona",
-    "locations": [
-      "Sacate, Arizona"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T05:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/fundraising-salesforce-data-360-product-manager-at-american-red-cross-4490990988",
-    "source": "LinkedIn",
-    "score": 8,
-    "reasons": [
-      "Positioning fit (operations, network, enterprise)",
-      "AI signal (AI)",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-17T20:19:25.698Z"
   }
 ]
