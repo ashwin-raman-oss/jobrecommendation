@@ -1,5 +1,180 @@
 [
   {
+    "id": "SENMR3pLYURIV09DcktxREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTl0VkRWSE1uSlBibWgyWTJKRVVqWkpiMTgwYTBWWWEyZGxNakJHV0RKQlNtTXRTbGQyVjBaQ1REQldRa000YmxoSVoyUkljMHhCUWpoMGFqaE1RbVkzY0RGMVYwUmxRbUZFY1MxQmNuRnRXaTFKUzJ4b1RFWXRaRXhWT0hCSFMzQktTakZ4U2xwNmR6TmhPWEZTYVdaTVNqSkRSbEpCZDFwd0xYaE9la3czU25KVGJsb1NGMUJCYnpCaE5VYzRSbVJwWW5KMVJWQjVjM0ZLTFVGekdpSkJTRTR3UlRkSVVFeElYMWxMVDFaaU5FRXpTamxIYUZGbWFWOXZRazFoVVc5bjpkOTA5Yjg3Zg",
+    "fingerprint": "product manager fresno ca|mission foods|qnu02c",
+    "title": "Product Manager - Fresno, CA",
+    "company": "Mission Foods",
+    "location": "Fresno, California",
+    "locations": [
+      "Fresno, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-29T00:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-fresno-ca-at-mission-foods-4505043660",
+    "source": "LinkedIn",
+    "score": -3,
+    "reasons": [
+      "Positioning fit (operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~9%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-29T19:30:05.846Z"
+  },
+  {
+    "id": "NE53REp0ZUhma1FtcTZWM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXBrZW5sRGNEbHZWeko1Y2pabWFsaExlbUZ3WVZwNlFqaGpSRlJFUWtWeWQycGplRU5TZVRrelYyMVNRVEpPV1dsS1duTklOSFpTUTBWck5IWm1VWFZyVVd4MmFVVmxTWEJxWHkxcFgzRTJWbEp4TkhseFUwMHpZa05GYTFaWGNtMW5lRVZrUW1SblJGaG5iMHd5VmxkaE1UaFlWM1ZqZEhKeVdsRklVa04yVVhwSVpsQVNGMUJCYnpCaE5VYzRSbVJwWW5KMVJWQjVjM0ZLTFVGekdpSkJTRTR3UlRkSVExY3dhM05KVlVZelQwMU1Sa3BEYW0wNFZtcElOV3RtY3pOUjo0MzQzYWNlYQ",
+    "fingerprint": "lead group product manager search logs data platform|google|4qfp4y",
+    "title": "Lead Group Product Manager, Search Logs Data Platform",
+    "company": "Google",
+    "location": "Mountain View, California",
+    "locations": [
+      "Mountain View, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-29T08:00:00.000Z",
+    "salaryMin": 240000,
+    "salaryMax": 333000,
+    "url": "https://www.indeed.com/viewjob?jk=45c56c6e2c0f4b9e",
+    "source": "Indeed",
+    "score": 121,
+    "reasons": [
+      "Target company (Google)",
+      "Senior/Group title",
+      "Positioning fit (platform)",
+      "AI signal (AI, machine learning, ML)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~26%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-29T19:30:05.845Z"
+  },
+  {
+    "id": "Y3R0UEtTVGFocmpiUHRXNEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGRVYjNabVEydFZRWHBZT0ZseGF6ZHhWVVZMU1hOQ1pETTVlREptUlVSbGMzWTRSblJXWWxSWmNqQm5RVTlTZFdWNWRtMVhVRFV5VmtaTldERmtSMnRwZVVKUExXNXJORVpQVjFBeVQyZGlObGxPWVd4S2QwbExNVXByV2xGaFQybHBTVTUwV0dsTGR6ZFFiR0ZTU2tKaVptNU1Uek5qTFMxNVdWVlBWVFF4UnpKVU56QVNGMUJCYnpCaE5VYzRSbVJwWW5KMVJWQjVjM0ZLTFVGekdpSkJTRTR3UlRkSWFWRktVVWxJWm1oMmFYTkllRFpGTUZCdWQxQm1NWEpUVjJsMzo4MjA3NTkwMg",
+    "fingerprint": "group product manager commerce shopping core quality lead|google|ctwp2b",
+    "title": "Group Product Manager, Commerce, Shopping Core Quality Lead",
+    "company": "Google",
+    "location": "Pittsburgh, Pennsylvania",
+    "locations": [
+      "Pittsburgh, Pennsylvania"
+    ],
+    "remote": false,
+    "posted": "2026-12-29T14:00:00.000Z",
+    "salaryMin": 240000,
+    "salaryMax": 333000,
+    "url": "https://www.indeed.com/viewjob?jk=b077447008a8c8cf",
+    "source": "Indeed",
+    "score": 104,
+    "reasons": [
+      "Target company (Google)",
+      "Senior/Group title",
+      "Positioning fit (marketplace, platform)",
+      "AI signal (AI, machine learning, ML)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~17%"
+    ],
+    "fetchedAt": "2026-12-29T19:30:05.844Z"
+  },
+  {
+    "id": "SWF0WEtJRTIzeFJSVUJReEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTlCT0U5aGVDMVNlWFJ4VWpWRlkycDJZM2xyU0hOUE5GbFhZMFJ2WkU1YVZrZHhMV0ZpVmtwUVFYQk1TM1p0YkdaMVVIQnhkV2xXWlc1WFdHUlJMVkJNV2w5YVkyeHNUbFEwTmtsWmRtcG5aa2RZV1dwdWFrUkxVbkZ3TkhKNVgwdHNkbnBRVkhGUGRHMXZPRE0xU0dkSWJHNTBZblZGYW1wUE16WmZaSFpDUlhCbmJVY1NGMDFuYnpCaFgweHNSbVZJWXpKeWIxQTNOa2MyTFZGUkdpSkJTRTR3UlRkRlVFbHJVbm81YWxsYVh6TjRSRTFLZVdKcFdsaDJiblJDU210UjplNmU3M2FiMg",
+    "fingerprint": "product manager hybrid|reachmobi|-1y68oq",
+    "title": "Product Manager - HYBRID",
+    "company": "ReachMobi",
+    "location": "Bonita Springs, Florida",
+    "locations": [
+      "Bonita Springs, Florida"
+    ],
+    "remote": false,
+    "posted": "2026-12-29T00:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://builtin.com/job/product-manager-hybrid/14006311",
+    "source": "Built In",
+    "score": 6,
+    "reasons": [
+      "AI signal (AI, RAG)",
+      "Resume fit ~23%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-29T19:30:05.842Z"
+  },
+  {
+    "id": "cnA1UERGLWVva2VhRVRMYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3MwWlROVVNsRnRhUzFQY1dsNVJHNDBPV3RRV0MxR1oxZDZXbmhNVW1oTE9IbDBhREJ5ZDJ4bk0wOU9jMGhuVURaTVRWcHdSblZmVVZJd1IwWndlR2c0VlVaMVVFY3hXRkExTldOSVQzaEtURkJmVkU1bVlsSnNiMk5GUlZWQk1uWjBRVW96VmtWQ1pVWmZaR1UyVHpGelVETjZNRGsyVUZsTVRYUjRVbmxHZFVwSmVHTVNGMDFuYnpCaFgweHNSbVZJWXpKeWIxQTNOa2MyTFZGUkdpSkJTRTR3UlRkR09FZFpXSHBDZVROdWRucFBlVEZqWXpoMmJtWktiVVoxYlZobjpkZjBkM2Q3OQ",
+    "fingerprint": "product manager group insurance policy administration w2 fulltime|saransh inc|evq3fn",
+    "title": "Product Manager - Group Insurance & Policy Administration W2 Fulltime",
+    "company": "Saransh Inc",
+    "location": "Charlotte, North Carolina",
+    "locations": [
+      "Charlotte, North Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-28T22:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-group-insurance-policy-administration-w2-fulltime-at-saransh-inc-4506871401",
+    "source": "LinkedIn",
+    "score": 34,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (operations, vendor)",
+      "AI signal (AI, LLM, GPT)",
+      "Resume fit ~21%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-29T19:30:05.842Z"
+  },
+  {
+    "id": "ZDVQV05zRjloQU9sZGJieUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXRFZVRKa1owdFhUV0ZEYzNCUWFUZFBUMkpqY1dOaE1XUnRiRTVYTmxReFgySjBOSGQyTUZCcE4zTTBjR05QUzBGalQzQk5hVEpSYTJGeFZrNXJhMmhtVDNVM1pEWjFiMnRKWlVJNWJ6VkNValJvTldKZlowZHdVRVI2TFRSWFFWUTBaMWgxU25aa05YTndWbWxCZDNwNGFsQk1iMlpDVldOT1FqWnFMV3hNTlVobmVFWVNGMDFuYnpCaFgweHNSbVZJWXpKeWIxQTNOa2MyTFZGUkdpSkJTRTR3UlRkR2JGOVVMUzFhUzBFMWRWSkRaM0JIV0dSNVNWSjZPRWhaTlVoQjo0YTZmZTY0NQ",
+    "fingerprint": "staff product manager e commerce sunnyvale|walmart|-4r8amw",
+    "title": "Staff, Product Manager | E-Commerce | Sunnyvale",
+    "company": "Walmart",
+    "location": "Sunnyvale, California",
+    "locations": [
+      "Sunnyvale, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-29T00:00:00.000Z",
+    "salaryMin": 143000,
+    "salaryMax": 286000,
+    "url": "https://www.indeed.com/viewjob?jk=abe91e38705cfe16",
+    "source": "Indeed",
+    "score": 68,
+    "reasons": [
+      "Positioning fit (platform, B2B)",
+      "AI signal (AI, LLM, ML)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~23%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-29T19:30:05.841Z"
+  },
+  {
+    "id": "eG50bjJrZFR0SUNZaDh4YkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhxUzNSWVgzcGpWV3c0YlZOS2RrTkdhblIwVDJVM1lYZFFNMW94TjAweE9GbzNPWE5hUVcxUGVHOVphRFpzVkhKMVNVUnhTR2xETVZoNk4yTk5jalU1ZEcxc1REWklabWhxZUUxa1lUQk1PRzlqU3kwNVkxSklhR1J4TXpSdlNYWlJaek13YVZwWllTMUhSbFZqWlU1TVlXdG5UbTV1Y0dWeGRsQnhZVWRHTlRGcFMyb1NGMDFuYnpCaFgweHNSbVZJWXpKeWIxQTNOa2MyTFZGUkdpSkJTRTR3UlRkRk4yUmpOVXh6VWtsR1ZFNVNlWFZTYkd4cFRHaGFiMVpSTjBaQjo4OTVjZmEwMA",
+    "fingerprint": "senior product manager payments merchant onboarding|photon|-1p4lx4",
+    "title": "Senior Product Manager - Payments, Merchant Onboarding",
+    "company": "Photon",
+    "location": "Berkeley Heights, New Jersey",
+    "locations": [
+      "Berkeley Heights, New Jersey"
+    ],
+    "remote": false,
+    "posted": "2026-12-29T03:00:00.000Z",
+    "salaryMin": 70000,
+    "salaryMax": 140000,
+    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-payments-merchant-onboarding-at-photon-4505829794",
+    "source": "LinkedIn",
+    "score": 64,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, B2B, operations)",
+      "AI signal (AI)",
+      "Resume fit ~25%",
+      "Priority location (Chicago/Bay Area)"
+    ],
+    "fetchedAt": "2026-12-29T19:30:05.839Z"
+  },
+  {
     "id": "S0Zac3RuYUJUMnIzZi1vSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2RLTkhOblgxSnJhVEJFWmtneFJIUmxlbFU1VXpWcFEzUkhTbkYxVkZjeE9ITnhibVZCWjA1WlJGODJkbmRaYzFJd1VFazJZM3B2UzJKSVFqRjVhbVZyY21Vd1kybFNjbmR5YlU1T09FRk5YM2RSTjAweU1XRlhNM2R4UW5BdFpIcHdVVEZET1d4RVZpMTBOVUZLYlVoNmNUSllia2MxWjA1eFJsb3hRVEEwTjJGd2N6UVNGMDQ1YjNsaE9UTkdRbGw1WVdoMlkxQm5OblZaYlZGRkdpSkJTRTR3UlRkSFoxUkplR2RqUnpadVEybGxaM1ZwYVRWU1ZTMVVNRkJuTUhoUjo5MjYxODU1Nw",
     "fingerprint": "product manager agentic commerce|teleperson inc|-er2wp2",
     "title": "Product Manager, Agentic Commerce",
@@ -4750,178 +4925,5 @@
       "Visibility location"
     ],
     "fetchedAt": "2026-11-19T19:51:05.468Z"
-  },
-  {
-    "id": "M0diSjQtUllWUkxjNXFhVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTVsT1hWWWNGbzVhRUowUjAxeFVFZExhazB5UlZWak1EZGxhMjVaU2xwT2NHaGtlV000Y2t4WWFFMVBja1puU1hKMk1FRktSMU5ITWxKdmJuZFFWM1ppYWxCZmNVbGFZbVk1TkVsa1dGUjFkMHB3VDNwVVUyUkJjbEZoVFdZdFVtaDROMWhWV0ZNek5scFhNMnRHZUdWd2NWVndjMmx5TkVoSlQxWnVZVUpoT1VSMllVRVNGMGxHVUY5aGRIWnlSVnBwYm5GMGMxQjBURzF2TkVGVkdpSkJTRTR3UlRkSFNGSkNkbUpPWlhwaVJtbFJOVkpyVFZWdVkzbHNjV2hYTWxWbjphMjc0N2ZmMw",
-    "fingerprint": "sr product manager|hearst magazines|ey920u",
-    "title": "Sr Product Manager",
-    "company": "Hearst Magazines",
-    "location": "Des Moines, Iowa",
-    "locations": [
-      "Des Moines, Iowa"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T23:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://builtin.com/job/sr-product-manager/12330322",
-    "source": "Built In",
-    "score": 9,
-    "reasons": [
-      "Positioning fit (vendor)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~17%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.467Z"
-  },
-  {
-    "id": "SzRKY0Z0SGsxbHBJUkpfLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3h4TkZZeVNXNU9VbVZ1TkRGb2VrZ3RXbFZyY0V0M2FXaE9UR3RyYWpWQlgxSjRUbVZxVEMxZlluTXhibFpyYmtoVVRYcG5TbGh3ZDFKbWIyMTNZMnhvYkZJd09WWnFVazF3WWxFek0wNVJRakZpVTFWcE1XWjZZbVJ4VFVaVGJWRkRPVlV4ZGkxcFNsRTBZVEJzYlV0NVNXVjJWMnM0V1RGS09ISTNOMlJrWTNkR04wc1NGMGxHVUY5aGRIWnlSVnBwYm5GMGMxQjBURzF2TkVGVkdpSkJTRTR3UlRkR1pteGlTRGxDU0VaS1EzSlZSMU5aZG5aWGMyczROM2M1WjNaMzowYzJjZWFjNw",
-    "fingerprint": "senior product manager|google|q97k8s",
-    "title": "Senior Product Manager",
-    "company": "Google",
-    "location": "Kirkland, Washington",
-    "locations": [
-      "Kirkland, Washington"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T00:00:00.000Z",
-    "salaryMin": 192000,
-    "salaryMax": 278000,
-    "url": "https://www.indeed.com/viewjob?jk=5fcc28adbd1900ad",
-    "source": "Indeed",
-    "score": 103,
-    "reasons": [
-      "Target company (Google)",
-      "Senior/Group title",
-      "Positioning fit (operations, enterprise)",
-      "AI signal (AI, LLM, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~16%"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.466Z"
-  },
-  {
-    "id": "b0VVMzJnQndBV09feWlvdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2xmYWxkeFNubGljbFExTmpaeFZtcDBlRFp1UjJoelJsTm1NbUpwU1VkMGFqZHBTV3RxWVhKVVNUaFFUblE1TlRWRGMxOXdTa1Z5VFdodmQzSlRkbmt0TVdKQ1QyWkZVME01TTA5eFMwVkxaWFE0Ulc5Tk1FeDZTMjVhY1U5Q1JETkRRMlEyUlUxYU5FbHFOSGMxZFhsck1rVlFaRmR2V0RZMmNsSjZjV2Q2YkdnM2NUUVNGMXBCU0MxaGNrUkpSMG90VDNObFRWQjJORE5qZFVGckdpSkJTRTR3UlRkSU4yRlRXVWxLYlZadU9YSXhVRWROVlhrdFprbGtkREJpVm1sUjpmMjI3ZTU2ZQ",
-    "fingerprint": "group product manager clair|relativity|-b7tucy",
-    "title": "Group Product Manager - claiR",
-    "company": "Relativity",
-    "location": "Oak Grove, North Carolina",
-    "locations": [
-      "Oak Grove, North Carolina"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/group-product-manager-clair-at-relativity-4491737159",
-    "source": "LinkedIn",
-    "score": 36,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, LLM, agent)",
-      "Resume fit ~24%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-18T19:49:58.334Z"
-  },
-  {
-    "id": "R21rZ1ZoRHJVOHB5WTBERUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUY1WkZsWk9EaEhibXRtUld4WFN5MDRWRzlFV0UxUGJWOWZSMHRoV0U5MmR6azBaVTVqWDNWQmNWcE5heTFoYlhSdE9XWlZlR3hFYmpoaGJ6UkZkVVZRVW05V04xcGZOMGxSZGpKSVpHVkhaa3gxZUZoM1NVaHNMV2huTFhCVVpEUjRRbGxoZDBoSmRtOWpTbkJDTFVSV1kxUkZUREkwWkdkdFJXZFpjbEZFY2twc1Z6a1NGMWxCU0MxaGJ6TlBRalJ5UW5KMVJWQjZTalpPTkVGM0dpSkJTRTR3UlRkSE1UaHFTelpaUTFCWWMwMVRaRlozVEhCSmNrNW1XbVp5UzNWbjoyZjA3N2Y0NQ",
-    "fingerprint": "senior global product manager|air liquide|-iikw6d",
-    "title": "Senior Global Product Manager",
-    "company": "Air Liquide",
-    "location": "Branchburg, New Jersey",
-    "locations": [
-      "Branchburg, New Jersey"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T02:00:00.000Z",
-    "salaryMin": 131000,
-    "salaryMax": 164000,
-    "url": "https://www.indeed.com/viewjob?jk=5d714216bc39cfc2",
-    "source": "Indeed",
-    "score": 15,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (operations, supply)",
-      "AI signal (AI)",
-      "Resume fit ~18%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-18T19:49:58.333Z"
-  },
-  {
-    "id": "ejJqMTVWaWp5YUV5U291T0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVVJZYTFaSmFEWlRZMDVuZGxObFJFRlZlVGRoV2tVeGQyOWhiRWRXUjBVeVRHMVFOMDlXTkdwTk1GTXRiMmxtZVhWWlRIWnFla2cwUTNCVGRHeEVRVGxoUWpCbmVsOUZhMkZ5Vm1KQlZtMU1ORUZMVlMxQ1YxWnFUVk5pZFhGalpVMXBSMTlQVEVOVmRIQlVaVjlRUlZOMFREZDZiWGRuV0dodE16Y3pWSEJWT0VwRk1FRVNGMWxCU0MxaGJ6TlBRalJ5UW5KMVJWQjZTalpPTkVGM0dpSkJTRTR3UlRkSGEzQkhWMXBGTFVOeVpGWTViSFpxUzJVNVREZ3hWSFUzVjJGUjpiYzE3Y2E0ZA",
-    "fingerprint": "senior product manager retail onboarding|delta airlines|omktz8",
-    "title": "Senior Product Manager, Retail Onboarding",
-    "company": "Delta Airlines",
-    "location": "Atlanta, Georgia",
-    "locations": [
-      "Atlanta, Georgia"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T01:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.indeed.com/viewjob?jk=f992edb9359a83c2",
-    "source": "Indeed",
-    "score": 35,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations, enterprise)",
-      "AI signal (AI, ML, agent)",
-      "Resume fit ~18%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-18T19:49:58.332Z"
-  },
-  {
-    "id": "QTJCckVNQTRfVmxVOURQckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWN4VUhJM1NWSldNSE14ZEZZMWFWODRkeTFSV0Uxd1NteG9NRVZCTVdoQk56ZEVWRXMzZVRVM00wMUpWbmhRTVc1RFpuQlBhVGh5V0RCNGNUQjBkV1YzVERKWFJ6azNObWxNUkY5d1pFdzJXRVExV2pGdWFVOWFkREYzYkRWSGNVdFZSVXR6UVdkUlRYVm5SRFJzUm5seE5rNURUemxDZVdKRlNGTk5jbGhKUWxwaGJVY1NGMWhuU0MxaGNIcGxTMHRwUzIxTVVWQnVOSFk1TkVGdkdpSkJTRTR3UlRkR1EwZ3ROVk5SWXpnMmFEZDVibTVyTFRCcU9FNDJVVjlEVGxaQjpmMTFhOTUzNQ",
-    "fingerprint": "it product manager|affirm|-4czocs",
-    "title": "IT Product Manager",
-    "company": "Affirm",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-17T21:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/it-product-manager-at-affirm-4491439103",
-    "source": "LinkedIn",
-    "score": 50,
-    "reasons": [
-      "Positioning fit (platform, vendor, network)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~16%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-18T19:49:58.331Z"
-  },
-  {
-    "id": "LUphQ0dkc1FqS0dKLTVoaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalYzTFdwUE9VWTJNSGwxUzFkR1NtUTFaVlU0VVhwRE1XOUhOMHgyYUhocGNsQTBhVWRTTVZjMmVWUklOQzEyTUVkeFMxUmhkWEpLYW5FeE5WOHdSV2x4WkZKR1dVcDNVVUpZYm5KdGFYbFZTM0ZvUTFCM2RFSnhSemRUVjJ4cFIzTm5SSEpKZW1ZMU1VNUdWVTFTZFU0NVUxUnhRMGhuYTFoR1h6SkdiRFJoTlVoYWVFOFNGMWhuU0MxaGNIcGxTMHRwUzIxTVVWQnVOSFk1TkVGdkdpSkJTRTR3UlRkR1MwZFlVVXd5U1cxVlFrOVBjRkZzT0ROaE1XUllSVkl5V1ZKQjoyMmJkNjJjNQ",
-    "fingerprint": "product manager ai enablement strategy|american eagle outfitters|-5w3dm4",
-    "title": "Product Manager - AI Enablement & Strategy",
-    "company": "American Eagle Outfitters",
-    "location": "Pittsburgh, Pennsylvania",
-    "locations": [
-      "Pittsburgh, Pennsylvania"
-    ],
-    "remote": false,
-    "posted": "2026-11-17T20:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.indeed.com/viewjob?jk=b87ac9e75ae496bf",
-    "source": "Indeed",
-    "score": 25,
-    "reasons": [
-      "Positioning fit (platform, operations, vendor)",
-      "AI signal (AI, LLM, ML)",
-      "Resume fit ~22%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-18T19:49:58.330Z"
   }
 ]
