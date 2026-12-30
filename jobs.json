@@ -1,5 +1,77 @@
 [
   {
+    "id": "VklGWFc2alVYLTVJaW5zb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWRZTlZwU1lsWlhaR2xOTW1SMk1YQnpZbEV3UVhVelgzUjNjazgyZVRBd1ZrWk5UVE5OVlRocWEyRjJRekpvTTBGdExYQkhkazlWY21sWGNsUmxUeloxYzJZMFVUQmplVlkyU1UwemNtTnRZa1pKTm5JNWVWZFZVMkUyZFRkd1QyTmFkbEV3TFRWWVVEUlBlbTFKVFRaUFMxQmpZbEZyZUMwMk4xQk1UbkZzUWxOS1dIa1NGelJLUVRGaE5FaFRSMDVUZG1sTVRWQXhkaTF0TWtGUkdpSkJTRTR3UlRkR01FSmFUa05mYUc1MmEyeHZlRTFUWTNSR05VWjJUbWQzTTFwMzo5Mjk4ZjkxNA",
+    "fingerprint": "product manager global trade management|avathon|-i0q0si",
+    "title": "Product Manager, Global Trade Management",
+    "company": "Avathon",
+    "location": "Pleasanton, California",
+    "locations": [
+      "Pleasanton, California"
+    ],
+    "remote": false,
+    "posted": "2026-12-30T00:00:00.000Z",
+    "salaryMin": 140000,
+    "salaryMax": 180000,
+    "url": "https://www.indeed.com/viewjob?jk=3dd1470ecef87e20",
+    "source": "Indeed",
+    "score": 35,
+    "reasons": [
+      "Positioning fit (platform, B2B, operations)",
+      "AI signal (AI, machine learning, agent)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~22%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-30T23:16:57.240Z"
+  },
+  {
+    "id": "SlBHdHVaYmFXdE1XOWZDdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWHBPV0ZkMlZ6Sk1lbFozVlVkNVgwdHZSekJPVTNsUmIyTk1aVWhIVldobFJtaEhSVEl0WVMwMWJWWXdTMUJyVTBkdU1XOUZTbHBVTmxCVU1qVnRNRXBzYkZSaFRqSmFkbnBsUVRkWVZrWXlTSEJXYm5WdlVqaE5WVEJLZEdOdldHaEZWRWxFYmxodU1ubzJWbGxaTFVWTVRXTkthREpHUjNVd1dWTkthRU5GUTIxQ2FUVVNGelJLUVRGaE5FaFRSMDVUZG1sTVRWQXhkaTF0TWtGUkdpSkJTRTR3UlRkSExWSXRXSEZ1TFZoRGNsZzFlblp6YmpNdFNGTlJMVU5ZY0UxUjo5Nzk2YzYxMA",
+    "fingerprint": "product manager north america remote|hitachi|tiwvb1",
+    "title": "Product Manager, North America - Remote",
+    "company": "Hitachi",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2026-12-30T00:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://builtin.com/job/product-manager-north-america-remote/11007864",
+    "source": "Built In",
+    "score": 32,
+    "reasons": [
+      "AI signal (AI)",
+      "Resume fit ~17%",
+      "Remote"
+    ],
+    "fetchedAt": "2026-12-30T23:16:57.239Z"
+  },
+  {
+    "id": "OFowbVlnMkRmV2RSNEtUVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGRpTmxrd0xVbFBibU5IUmxsT1ZHMVViakpWWDNoeFgxbElXa2RqVVdseVJUWnpUemhSYzFScWJHaEljWGx1VWt0b1puRTVSbkJEVVZRdFFVUnBaWEUzV21rdFRHeFNkMGRyTVhOaFNsZEljVEozVjNJNWMzWk1PVzB5VmpVM2JEUnFWVkpDWTBwRGQyTnpOVXBwTFdGTk4yWkRZbkF0WW1kRFFuTm1WV0U1WDBaMllVd1NGelJLUVRGaE5FaFRSMDVUZG1sTVRWQXhkaTF0TWtGUkdpSkJTRTR3UlRkSFdtRnBaRzVUUW1KR1FuRmFOVmRuUWtReFV6RTJOalJ2VkZwbjpmOGY2NWIyMg",
+    "fingerprint": "product manager food manufacturing|mission foods|bg27lv",
+    "title": "Product Manager, Food Manufacturing",
+    "company": "Mission Foods",
+    "location": "Plainfield, Indiana",
+    "locations": [
+      "Plainfield, Indiana"
+    ],
+    "remote": false,
+    "posted": "2026-12-30T18:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-manager-food-manufacturing-at-mission-foods-4505700301",
+    "source": "LinkedIn",
+    "score": -4,
+    "reasons": [
+      "Positioning fit (operations)",
+      "AI signal (AI, RAG)",
+      "Resume fit ~9%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-30T23:16:57.238Z"
+  },
+  {
     "id": "SENMR3pLYURIV09DcktxREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTl0VkRWSE1uSlBibWgyWTJKRVVqWkpiMTgwYTBWWWEyZGxNakJHV0RKQlNtTXRTbGQyVjBaQ1REQldRa000YmxoSVoyUkljMHhCUWpoMGFqaE1RbVkzY0RGMVYwUmxRbUZFY1MxQmNuRnRXaTFKUzJ4b1RFWXRaRXhWT0hCSFMzQktTakZ4U2xwNmR6TmhPWEZTYVdaTVNqSkRSbEpCZDFwd0xYaE9la3czU25KVGJsb1NGMUJCYnpCaE5VYzRSbVJwWW5KMVJWQjVjM0ZLTFVGekdpSkJTRTR3UlRkSVVFeElYMWxMVDFaaU5FRXpTamxIYUZGbWFWOXZRazFoVVc5bjpkOTA5Yjg3Zg",
     "fingerprint": "product manager fresno ca|mission foods|qnu02c",
     "title": "Product Manager - Fresno, CA",
@@ -4847,83 +4919,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-19T19:51:05.471Z"
-  },
-  {
-    "id": "RWFWczZJN3lIWWxndXg4ZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2cxV1VkWmFsWldZVTlTTURoR1dXeEhUekJKZWtsT2F6Y3RUbDlNYkdkZllTMU9aR05VVVRSaWEwbHhaREY2ZDJWT1JHeHVhV1F3T1ZCZk5FRndlak10T1dNNVlraGpTMkZmYXpSQmRXaGFjVk5OU1ZJMFRFSlFXVFU1ZEMxUFJtaFpXbFpWZFVaaGIxTXpUM0kyTjNCd1kyZHZSREIzU204NFJ6bDBjMnRHVVRWQ1NGVVNGMHBzVUY5aGNGQnJTVGRFYVhkT05GQnZZVTluZDBGWkdpSkJTRTR3UlRkRllqRlFUREpHY1doWU9Fa3pjRUp3TlVjMmJIY3pPVnAzU0hGbjo4YWNmM2M3OA",
-    "fingerprint": "convergesports commercialization group product manager products platforms|deloitte|cpmgnw",
-    "title": "ConvergeSPORTS - Commercialization Group Product Manager - Products & Platforms",
-    "company": "Deloitte",
-    "location": "St. Louis, Missouri",
-    "locations": [
-      "St. Louis, Missouri"
-    ],
-    "remote": false,
-    "posted": "2026-11-19T06:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/convergesports-commercialization-group-product-manager-products-platforms-at-deloitte-4492407078",
-    "source": "LinkedIn",
-    "score": 28,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, network)",
-      "AI signal (AI, RAG)",
-      "Resume fit ~20%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.470Z"
-  },
-  {
-    "id": "ZkM1anJFQWNQNnpjendvTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3RLVEVWSWRIRm1TWGd6UW1oSlZHZzJWbEJRZDIxS2VWcHRhRkpoT1V4M1RtUklTazVCYUY5UlZrMUVXV0kxTTA1cllqRmZkM3BpWTFONWN6UmtUelJUVTE5a1dXVTFabTVqY0VkaWQydElkbVkzUldwTldsVldlV1UyTmtvMldFcERVMWt4VWtWQk5HZGxlbEpZWW5SRWMycHhTbE5rUW1kQ1VtcDBaMjFHVTJWV1VXRVNGMHBzVUY5aGNGQnJTVGRFYVhkT05GQnZZVTluZDBGWkdpSkJTRTR3UlRkRmExcGxObWRmYmw5RWFXWndTRnB5ZGtobGRHWnRkRFoyU1haMzpjNjMyN2ZiMA",
-    "fingerprint": "group product manager youtube live discovery lead|youtube|-jrdmol",
-    "title": "Group Product Manager, YouTube Live Discovery Lead",
-    "company": "YouTube",
-    "location": "Mountain View, California",
-    "locations": [
-      "Mountain View, California"
-    ],
-    "remote": false,
-    "posted": "2026-11-19T13:00:00.000Z",
-    "salaryMin": 240000,
-    "salaryMax": 333000,
-    "url": "https://www.indeed.com/viewjob?jk=5b90dd9798db247f",
-    "source": "Indeed",
-    "score": 70,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform)",
-      "AI signal (AI, machine learning, ML)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~16%",
-      "Priority location (Chicago/Bay Area)"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.469Z"
-  },
-  {
-    "id": "M09UeUJnZ0xZelYyTl9vSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbmxHZUVKWmNqWTBUMFZIZVd4a1ZqaHFaSFY1TlRkalRYVkxOVmRRYlhsMFJrRkxWRUpUUjJ0R1NVTktkalJuZWpWTE1HNVNOVk5HYnpabE1HOWliMTloV1VvMFkyVlpaVTF5VjJGRFFVRmtRa0ZmT1RRd1VYcENjamx3Ukd0VFUxcEJNR3hZWTFsVFpXVkJWVmhuVlRBM1RIVjBOM2xGYUd0eFZreFJibEpRUmpodmVtWVNGMGxHVUY5aGRIWnlSVnBwYm5GMGMxQjBURzF2TkVGVkdpSkJTRTR3UlRkR1ZWOUpSMjFJTm5FMFQwRkJWRmhyT0ZKbmFtaHJhVVEwZEhoUjplNTU4NWY2OQ",
-    "fingerprint": "senior product manager technical amazon customer service social|amazon com services llc|-qqcg2j",
-    "title": "Senior Product Manager - Technical, Amazon Customer Service - Social",
-    "company": "Amazon.com Services LLC",
-    "location": "Seattle, Washington",
-    "locations": [
-      "Seattle, Washington"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T21:00:00.000Z",
-    "salaryMin": 151000,
-    "salaryMax": 205000,
-    "url": "https://www.indeed.com/viewjob?jk=24902fd57fe8c82d",
-    "source": "Indeed",
-    "score": 110,
-    "reasons": [
-      "Target company (Amazon)",
-      "Senior/Group title",
-      "Positioning fit (platform, operations)",
-      "AI signal (AI, ML, RAG)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~17%",
-      "Visibility location"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.468Z"
   }
 ]
