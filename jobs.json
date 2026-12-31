@@ -1,5 +1,55 @@
 [
   {
+    "id": "aldmLUhoYTBwcVhCU2FaTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3Q1UTJ4NFFqbDZkWEEyVkRsS1luUjZZVmhvZURSemVrMXNZV3BCY21KcVZHaHpRbFZqU1V0bVZtNWlabmhDWWtOVU16azVhSFpDV0dkTlVFMVdjR05sVTJkb1VGcG1OMnBoYW1oTGNXVk1jV2g2TVZGdVNEVXhlRWxQZGxkSmJEZzRSblZ2TTJRNVozZHlWVmxLTUV0Nk5XODBVa2w1Y3pSek5XeHZObUYzYVhGbGFrY1NGMUkyY3pKaE4wc3lRazFIWmpWT2IxQnRPVzF5YjFGWkdpSkJTRTR3UlRkSFdFOVdYMHBHVjNWU1NGODRhMnBKZVVoSFJuVkVURXd5Y0ZKQjpmMjI3ZTU2ZQ",
+    "fingerprint": "group product manager clair|relativity|-b7tucy",
+    "title": "Group Product Manager - claiR",
+    "company": "Relativity",
+    "location": "Hopewell, Florida +1 more",
+    "locations": [
+      "Hopewell, Florida",
+      "Oak Grove, North Carolina"
+    ],
+    "remote": false,
+    "posted": "2026-12-31T09:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/group-product-manager-clair-at-relativity-4491741007",
+    "source": "LinkedIn",
+    "score": 36,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI, LLM, agent)",
+      "Resume fit ~24%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-31T19:22:01.156Z"
+  },
+  {
+    "id": "WmFKd0FkSkpyb3B0dUZ2NEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamQwYTB4S2FERmZZVGRpVkRSeGJIQkRZMGs1TUhCdlMwcGZTWFptUlhKU01sZEtNVFl4YWs0M05UZHRVemg2V21nemRVTkNVMlp3Um5Bd1NHd3dZakpKZVRNMVExVjZZMmwwTTNwNmVFWnBiR0Z4UldsUlNtdExObTR3VVVGa05rbFlaVTA0YmpKbllXdDViVkE1YzB4M2JGZFdNMjR0ZEROWFltTm1jWGxrUnkxR1pVZ1NGMUkyY3pKaE4wc3lRazFIWmpWT2IxQnRPVzF5YjFGWkdpSkJTRTR3UlRkSVJsbFlWVjlwVVZSbWNWWkZkRzFvUWxOeWRqTjVNVkpSWXpkbjplOWM2MGQwOQ",
+    "fingerprint": "product analyst product manager data services api|consultnet technology services and solutions|-qr1gf9",
+    "title": "Product Analyst / Product Manager – Data Services & API",
+    "company": "ConsultNet Technology Services and Solutions",
+    "location": "Rockville, Maryland",
+    "locations": [
+      "Rockville, Maryland"
+    ],
+    "remote": false,
+    "posted": "2026-12-31T11:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/product-analyst-product-manager-%E2%80%93-data-services-api-at-consultnet-technology-services-and-solutions-4507597182",
+    "source": "LinkedIn",
+    "score": 23,
+    "reasons": [
+      "Positioning fit (platform, enterprise)",
+      "AI signal (AI, machine learning, RAG)",
+      "Resume fit ~25%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2026-12-31T19:22:01.155Z"
+  },
+  {
     "id": "VklGWFc2alVYLTVJaW5zb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWRZTlZwU1lsWlhaR2xOTW1SMk1YQnpZbEV3UVhVelgzUjNjazgyZVRBd1ZrWk5UVE5OVlRocWEyRjJRekpvTTBGdExYQkhkazlWY21sWGNsUmxUeloxYzJZMFVUQmplVlkyU1UwemNtTnRZa1pKTm5JNWVWZFZVMkUyZFRkd1QyTmFkbEV3TFRWWVVEUlBlbTFKVFRaUFMxQmpZbEZyZUMwMk4xQk1UbkZzUWxOS1dIa1NGelJLUVRGaE5FaFRSMDVUZG1sTVRWQXhkaTF0TWtGUkdpSkJTRTR3UlRkR01FSmFUa05mYUc1MmEyeHZlRTFUWTNSR05VWjJUbWQzTTFwMzo5Mjk4ZjkxNA",
     "fingerprint": "product manager global trade management|avathon|-i0q0si",
     "title": "Product Manager, Global Trade Management",
@@ -4869,55 +4919,5 @@
       "Resume fit ~25%"
     ],
     "fetchedAt": "2026-11-19T19:51:05.473Z"
-  },
-  {
-    "id": "dGxRX0U0bkpOT056RVh1VUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEp6UjE4d09GbFZRekpmYlRoTVdXNDJRbFF5WlZaelkwOUNaRjlJTTAxVVFWRnhkek5IWkdKWldqZzNjMW95ZURWdVZVTlZha1pMZEcxSFpqZEdiVGhDVW1kd1VVa3liRkphWkZsNU5qaFhhbUowVDJOeE1HOWxSelZ0TTBzMVZXSjNRbU10U1d0Rk9XVmxZemxGYlhOUVNUazNTRnBxTFc0eVdYRnlaM1psWDNOQ1kxVVNGMHBzVUY5aGNGQnJTVGRFYVhkT05GQnZZVTluZDBGWkdpSkJTRTR3UlRkSE5WSXRSSGRuUzNZeGVUbDFVbmxwVjJGVVRHOTVXbEZuU0dsbjowYzJjZWFjNw",
-    "fingerprint": "senior product manager|pinnacle live|-vhtadc",
-    "title": "Senior Product Manager",
-    "company": "Pinnacle Live",
-    "location": "Not specified",
-    "locations": [
-      "Not specified"
-    ],
-    "remote": true,
-    "posted": "2026-11-18T21:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/senior-product-manager-at-pinnacle-live-4492096601",
-    "source": "LinkedIn",
-    "score": 54,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, operations)",
-      "AI signal (AI)",
-      "Resume fit ~15%",
-      "Remote"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.472Z"
-  },
-  {
-    "id": "aTIxR1lXUG1GUWs1MHVtVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEpyTVVzM1VIUkNhalEwUW5CS1pEWnFTRzVzUjNoSk1ITkhSbnBHYlcxTk5URlBRMEpOZVhJNGExWldlamQwTW1VNFNtMW5NR2syYmpSamNXdG5hMmRDVG5kM1ZuSlZUWGx4Y0dNMGNVMHRiM0psVG5kbVpHRllWMWRNYVRoUGIwaHlOMEZhT0VoTUxXdzNkVk5QV0V4emJtTm5SMmRGUkVFM1lXcDFVemhuUWpRdE5UY1NGMHBzVUY5aGNGQnJTVGRFYVhkT05GQnZZVTluZDBGWkdpSkJTRTR3UlRkR2RWVm5SeTFqWW14Q1kyaGlNbEpYTTA1UGVGSldZakE0TUVsQjpmNTQ3MWQ3OA",
-    "fingerprint": "senior group product manager omni commerce payments|u s bank national association|-kr7623",
-    "title": "Senior Group Product Manager - Omni-Commerce Payments",
-    "company": "U.S. Bank National Association",
-    "location": "Knoxville, Tennessee",
-    "locations": [
-      "Knoxville, Tennessee"
-    ],
-    "remote": false,
-    "posted": "2026-11-19T04:00:00.000Z",
-    "salaryMin": 148495,
-    "salaryMax": 174700,
-    "url": "https://www.indeed.com/viewjob?jk=285253232e92801c",
-    "source": "Indeed",
-    "score": 24,
-    "reasons": [
-      "Senior/Group title",
-      "Positioning fit (platform, enterprise)",
-      "AI signal (AI, ML, RAG)",
-      "Resume fit ~16%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.471Z"
   }
 ]
