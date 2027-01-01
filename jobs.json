@@ -1,5 +1,56 @@
 [
   {
+    "id": "dVB2WllNalhkY3hqN1BRQ0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZV0ZIU1hVeGRubENXbFl6WkdaRGR6RllOMUJwT0ZrMU1WbGhlVlJXWDJKSmJHWjJZbFZLT1c5T1RDMHljSFZsYW05bmNsaGhhMEZDYlhkSFRqaGhhVUkzYzE5RFNIVTROaTA0WVdzMGQxQmFOSHBzT1VKMFYxQmpURkpYVjFsYVVGZEpNRE5MVTBVNFZVaFBSVWgxUjFwV1JDMDVaRUp3V0hWVWNGQm5XRmxsUW1zelUzRVNGazVmZHpOaExYZHFNWEY2YXpKbkxXMXVYMDgxUkVFYUlrRklUakJGTjBVeWRXbExSRVZMVldGT2RrVTBaV1ozTFU1SlprSkRUamxtT1hjOmI4MTgyZjI1",
+    "fingerprint": "sr product manager travel programs data products|engine|j7dbv1",
+    "title": "Sr. Product Manager, Travel Programs Data Products",
+    "company": "Engine",
+    "location": "Not specified",
+    "locations": [
+      "Not specified"
+    ],
+    "remote": true,
+    "posted": "2027-01-01T14:00:00.000Z",
+    "salaryMin": null,
+    "salaryMax": null,
+    "url": "https://www.linkedin.com/jobs/view/sr-product-manager-travel-programs-data-products-at-engine-4501058721",
+    "source": "LinkedIn",
+    "score": 78,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (platform, B2B, supply)",
+      "AI signal (AI, LLM, agent)",
+      "Resume fit ~23%",
+      "Remote"
+    ],
+    "fetchedAt": "2027-01-01T19:19:36.924Z"
+  },
+  {
+    "id": "N2ViTWExekgxNEVRUGVIUkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZWGxFZUhKVlJucFRTbWR6ZGtwd1dqWmpWMnBrUzNkMmVrMWxTMHBzU0dwUU56SmlZVmxmZUcxVGQzaFRja0Z2U2tWb1JsVkxRVE00VFhrd2REazFTRGxZYVVkNmMzRXlRalptZGxGS1lWSjRXRTVmZVdkWVJFVkZhMWhqVDB3eE5rVmxPRXBaUjFGbmVXZzJVV2Q1WldneGNHUk1TVUpFUjNGeWRWOVpRbkphTUd4cWRsY1NGazVmZHpOaExYZHFNWEY2YXpKbkxXMXVYMDgxUkVFYUlrRklUakJGTjBoNFVqQkpaemg1Y25CUWFGRkxlVTVxTjFWeVVESTRZVGRyWm5jOjYxZmQ2ZmE1",
+    "fingerprint": "senior product manager enterprise digital products|cgi group inc|-evn5mr",
+    "title": "Senior Product Manager â   Enterprise Digital Products",
+    "company": "CGI Group, Inc.",
+    "location": "Hartford, Connecticut",
+    "locations": [
+      "Hartford, Connecticut"
+    ],
+    "remote": false,
+    "posted": "2027-01-01T06:00:00.000Z",
+    "salaryMin": 82600,
+    "salaryMax": 199000,
+    "url": "https://www.indeed.com/viewjob?jk=31098eee76c2dc5d",
+    "source": "Indeed",
+    "score": 24,
+    "reasons": [
+      "Senior/Group title",
+      "Positioning fit (enterprise)",
+      "AI signal (AI)",
+      "Comp disclosed ≥ $175K",
+      "Resume fit ~16%",
+      "Outside target markets"
+    ],
+    "fetchedAt": "2027-01-01T19:19:36.922Z"
+  },
+  {
     "id": "aldmLUhoYTBwcVhCU2FaTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3Q1UTJ4NFFqbDZkWEEyVkRsS1luUjZZVmhvZURSemVrMXNZV3BCY21KcVZHaHpRbFZqU1V0bVZtNWlabmhDWWtOVU16azVhSFpDV0dkTlVFMVdjR05sVTJkb1VGcG1OMnBoYW1oTGNXVk1jV2g2TVZGdVNEVXhlRWxQZGxkSmJEZzRSblZ2TTJRNVozZHlWVmxLTUV0Nk5XODBVa2w1Y3pSek5XeHZObUYzYVhGbGFrY1NGMUkyY3pKaE4wc3lRazFIWmpWT2IxQnRPVzF5YjFGWkdpSkJTRTR3UlRkSFdFOVdYMHBHVjNWU1NGODRhMnBKZVVoSFJuVkVURXd5Y0ZKQjpmMjI3ZTU2ZQ",
     "fingerprint": "group product manager clair|relativity|-b7tucy",
     "title": "Group Product Manager - claiR",
@@ -4870,54 +4921,5 @@
       "Outside target markets"
     ],
     "fetchedAt": "2026-11-20T19:29:49.492Z"
-  },
-  {
-    "id": "dHh5M3lVbG5OQWZhSXd3akFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVU5DV2pSeGR6SjBiMW94YTJaNmRHUnVla2w0VDFob2VVZzJXRTlaYVU1ME9EWmFVRUZYWjBOYU56QkZRbEJMV2pWRVkyNUVURGhUUTFwMlowMVZibEZtUmtkSlFuUTRRbEl4YjJwQlJuaGtZMjlKUTNWMExXTjZkRFJaT1RGcWRucE5WSEY2YkZaRFdVUmFXVWxHWDFSS016SjFhR3B5YmkxQ1EyMWtjak5PUlVjNGJrOFNGM0JhT0VGaE9YcDBSWFZwVmpWUFRWQjNjbXBIYTFGdkdpSkJTRTR3UlRkRlRGQkRjMGhETFhoTlNrOUllR1JTVUhaclIzUXdTRmRJT1VKQjpkNDgxYmJhYg",
-    "fingerprint": "product manager strategy 3 proddev product management|archer|afu9td",
-    "title": "Product Manager/Strategy 3-ProdDev (Product Management)",
-    "company": "Archer",
-    "location": "Nashville, Tennessee",
-    "locations": [
-      "Nashville, Tennessee"
-    ],
-    "remote": false,
-    "posted": "2026-11-20T06:00:00.000Z",
-    "salaryMin": 91400,
-    "salaryMax": 187000,
-    "url": "https://www.linkedin.com/jobs/view/product-manager-strategy-3-proddev-product-management-at-archer-4492559377",
-    "source": "LinkedIn",
-    "score": 31,
-    "reasons": [
-      "Positioning fit (platform, operations, SaaS)",
-      "AI signal (AI, LLM, agent)",
-      "Comp disclosed ≥ $175K",
-      "Resume fit ~19%",
-      "Outside target markets"
-    ],
-    "fetchedAt": "2026-11-20T19:29:49.491Z"
-  },
-  {
-    "id": "MkFWUy1HbWRKNWszdFR4YkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVnBUWW5GVVpIaDJTalZsYldKU1EwaDBXVTFtTW1KTGVVWTFVWGxKVEhaUlVYZDRRa0prT0VvMGRuTlFZMTlWT1ZCbFkxRm5Za2hrY25GamRqRlZkWE51Wm0xc2VrWTRVa2M0TnpscFN6Qm5iazVpUlU5WVNUSlBNM295VnkxRldrbFdOMDFaZWpoSE5uWjBTbFZKUkRKMFpHTnJWekZ1WlZockxUbHJhRzVuYjFaNU1qZ1NGMHBzVUY5aGNGQnJTVGRFYVhkT05GQnZZVTluZDBGWkdpSkJTRTR3UlRkSFlsRk1iMEpzVTBNelEyUnhaMjVQZUdjM2FraHhRbEZ5WHpKUjphMzFkYjYzOQ",
-    "fingerprint": "principal product manager data platform data catalog|liveramp|-yb7vvn",
-    "title": "Principal Product Manager, Data Platform & Data Catalog",
-    "company": "LiveRamp",
-    "location": "Little Rock, Arkansas",
-    "locations": [
-      "Little Rock, Arkansas"
-    ],
-    "remote": false,
-    "posted": "2026-11-18T00:00:00.000Z",
-    "salaryMin": null,
-    "salaryMax": null,
-    "url": "https://www.linkedin.com/jobs/view/principal-product-manager-data-platform-data-catalog-at-liveramp-4491878569",
-    "source": "LinkedIn",
-    "score": 93,
-    "reasons": [
-      "Target company (Ramp)",
-      "Positioning fit (platform, operations, network)",
-      "AI signal (AI, ML, RAG)",
-      "Resume fit ~25%"
-    ],
-    "fetchedAt": "2026-11-19T19:51:05.473Z"
   }
 ]
